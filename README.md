@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-按功能整理的软件与字体清单，共收录 335 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 336 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 ## 分类
 
@@ -12,7 +12,7 @@
   - [截图](#截图) · 13 项
   - [录屏](#录屏) · 4 项
 - [剪贴板](#剪贴板) · 4 项
-- [文件搜索与启动](#文件搜索与启动) · 8 项
+- [文件搜索与启动](#文件搜索与启动) · 9 项
 - [识别与翻译](#识别与翻译) · 10 项
 - [局域网传输](#局域网传输) · 3 项
 - [远程桌面](#远程桌面) · 5 项
@@ -106,6 +106,7 @@
 - [Win顺（WinShun）](https://github.com/LingCore/WinShun) - Windows 快速搜索启动器，支持拼音搜索文件、Word/Excel/PDF 全文搜索、剪贴板历史与插件。 `Windows` `MIT`
 - [SwiftList](https://github.com/SwiftList/SwiftList) - 毫秒级本地文件搜索与启动工具。 `Windows` `MIT`
 - [PopDrop](https://github.com/hiforrest/PopDrop) - 按快捷键呼出置顶文件面板，集中查看、打开和拖放多个目录中的最新文件。 `Windows`
+- [Qx](https://github.com/mcxen/qx) - 基于 Tauri 的轻量应用启动器，可快速检索并启动程序。 `跨平台` `Source-Available`
 - [Listary](https://www.listary.com/) - 搜索文件、快速跳转。 `Windows`
 
 ### [识别与翻译](lists/recognition-translation.md)
