@@ -4,7 +4,9 @@ Star counts only exist inside shields.io badge images, so ordering cannot be
 derived from the Markdown alone. This script queries stargazerCount through
 GraphQL in batches, then rewrites each subcategory table as stars descending.
 Rows without a GitHub repository (official-site links or the invalid badge)
-keep their original order and move to the bottom of the table.
+keep their original order and move to the bottom of the table. Repositories
+GitHub cannot resolve are reported and treated the same way instead of failing
+the run.
 
 Usage:
     python scripts/sort_entries.py            # rewrite lists in place
@@ -62,8 +64,8 @@ def gh(*args: str) -> subprocess.CompletedProcess:
     )
 
 
-def fetch_stars(repos: list[str], batch_size: int) -> dict[str, int]:
-    """Return owner/repo -> stars, retrying a batch before giving up."""
+def fetch_stars(repos: list[str], batch_size: int) -> tuple[dict[str, int], list[str]]:
+    """Return owner/repo -> stars and repositories GitHub could not resolve."""
     stars: dict[str, int] = {}
     unresolved: list[str] = []
     for start in range(0, len(repos), batch_size):
@@ -95,12 +97,7 @@ def fetch_stars(repos: list[str], batch_size: int) -> dict[str, int]:
                 unresolved.append(repo)
                 continue
             stars[repo] = int(node.get("stargazerCount") or 0)
-    if unresolved:
-        raise RuntimeError(
-            f"{len(unresolved)} repositories could not be queried: "
-            + ", ".join(unresolved[:5])
-        )
-    return stars
+    return stars, unresolved
 
 
 def sort_key(line: str, stars: dict[str, int]) -> tuple[int, int]:
@@ -167,11 +164,13 @@ def main() -> int:
     files = read_lists()
     repos = repos_in(files)
     print(f"{len(repos)} repositories in {len(files)} list files")
-    try:
-        stars = fetch_stars(repos, args.batch_size)
-    except RuntimeError as error:
-        print(error, file=sys.stderr)
-        return 2
+    stars, unresolved = fetch_stars(repos, args.batch_size)
+    if unresolved:
+        print(
+            f"{len(unresolved)} repositories could not be queried and are skipped: "
+            + ", ".join(unresolved[:5]),
+            file=sys.stderr,
+        )
 
     check = args.check or args.dry_run
     changed, messages, dirty = reorder(files, stars, check)
@@ -196,11 +195,13 @@ def main() -> int:
             "",
             f"- repositories: {len(repos)}",
             f"- reordered rows: {changed}",
+            f"- unqueryable repositories: {len(unresolved)}",
             "",
             "## Tables",
             "",
             *(messages or ["- none"]),
             "",
+            *(["## Unqueryable repositories", "", *[f"- {repo}" for repo in unresolved], ""] if unresolved else []),
         ]
         args.log.write_text("\n".join(lines), encoding="utf-8", newline="\n")
 
