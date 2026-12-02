@@ -22,6 +22,7 @@ CATEGORIES = [
     ("AI 工具", "lists/ai.md"),
     ("多媒体", "lists/media.md"),
     ("文档与阅读", "lists/documents.md"),
+    ("健康", "lists/health.md"),
 ]
 ENTRY = re.compile(r"^\|\s*(\[[^\]]+\]\([^)]+\))\s*\|[^|]*\|[^|]*\|[^|]*\|(.*)\|\s*$")
 BACK_TO_TOC = "[↑ 回到目录](#分类)"

@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-按功能整理的软件与字体清单，共收录 336 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 337 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 ## 分类
 
@@ -57,6 +57,7 @@
 - [文档与阅读](#文档与阅读) · 22 项
   - [PDF、电子书与文档](#pdf电子书与文档) · 13 项
   - [笔记与 Markdown](#笔记与-markdown) · 9 项
+- [健康](#健康) · 1 项
 
 ## 软件与字体清单
 
@@ -532,6 +533,12 @@
 - [Glim](https://github.com/glimapp/glim) - macOS 文件查看器，支持 Markdown、源代码、Git 差异、PDF 与电子书阅读。 `macOS` `MIT`
 - [Vellora](https://github.com/mirad-tech/vellora) - Windows Markdown 阅读与编辑器，支持渲染预览、源码模式、目录导航与搜索替换。 `Windows` `MIT`
 - [Typora](https://typora.io/) - 跨平台 Markdown 编辑器，所见即所得。 `跨平台`
+
+### [健康](lists/health.md)
+
+[↑ 回到目录](#分类)
+
+- [openGym](https://github.com/DuarteSantos8/openGym) - 健身与自重训练记录工具，支持训练计划、记录与肌群统计，可自托管或在手机端使用。 `跨平台` `AGPL-3.0`
 
 ## 相关资源
 
