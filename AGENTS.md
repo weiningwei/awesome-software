@@ -6,7 +6,6 @@ This repository is a curated Markdown directory rather than an executable applic
 
 - `README.md` is the generated, badge-free index of every software entry, grouped by category and subcategory.
 - `lists/*.md` contains the editable software entries, organized by functional category and subcategory.
-- `lists/android.md` contains the editable list of Android applications.
 - `scripts/build_readme.py` regenerates the README index from the category files in `lists/`.
 - `CONTRIBUTING.md` is the authoritative reference for entry format, badges, categorization, and quality standards.
 - `LICENSE` describes the license for the curated content; `.gitignore` contains repository exclusions.
