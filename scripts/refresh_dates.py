@@ -30,6 +30,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LISTS = sorted((ROOT / "lists").glob("*.md"))
+STAMP = ROOT / "LAST_REFRESH.txt"
 
 STATIC_DATE = re.compile(
     r"!\[(?:Date|GitHub Release Date)\]\(https://img\.shields\.io/badge/\d{4}--\d{2}--\d{2}-[0-9a-fA-F]{6}\)"
@@ -210,6 +211,15 @@ def rewrite(
     return changed, without_date, changes
 
 
+def write_stamp() -> None:
+    """Record the UTC date of this refresh so the README can show it."""
+    STAMP.write_text(
+        datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S") + "\n",
+        encoding="utf-8",
+        newline="\n",
+    )
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -240,6 +250,8 @@ def main() -> None:
     dates, failed = collect_dates(repos, args.mode, args.batch_size)
     missing = [repo for repo in repos if repo not in dates and repo not in failed]
     changed, without_date, changes = rewrite(args.style, dates, files, args.dry_run, failed)
+    if not args.dry_run:
+        write_stamp()
     verb = "would change" if args.dry_run else "changed"
     summary = [
         f"repositories: {len(repos)}",

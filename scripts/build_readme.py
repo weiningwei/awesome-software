@@ -8,6 +8,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
+STAMP = ROOT / "LAST_REFRESH.txt"
 CATEGORIES = [
     ("截图与录屏", "lists/screenshot-recording.md"),
     ("剪贴板", "lists/clipboard.md"),
@@ -32,6 +33,14 @@ def slug(text: str) -> str:
     """Approximate GitHub's heading anchor format (lowercase, punctuation dropped, spaces hyphenated)."""
     text = re.sub(r"[^\w\- ]", "", text.lower().strip(), flags=re.UNICODE)
     return text.replace(" ", "-")
+
+
+def last_refresh() -> str:
+    """UTC date of the most recent release-date refresh, if recorded."""
+    try:
+        return STAMP.read_text(encoding="utf-8").strip()
+    except FileNotFoundError:
+        return ""
 
 
 def index_lines(path: str) -> tuple[list[str], int, list[tuple[str, int]]]:
@@ -71,12 +80,18 @@ def build() -> str:
         "",
         "> 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。",
         "",
-        f"按功能整理的软件与字体清单，共收录 {total} 项。首页列出全部条目；"
-        "目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。",
-        "",
-        "## 分类",
-        "",
     ]
+    if stamp := last_refresh():
+        output.extend((f"> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：{stamp} UTC。", ""))
+    output.extend(
+        [
+            f"按功能整理的软件与字体清单，共收录 {total} 项。首页列出全部条目；"
+            "目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。",
+            "",
+            "## 分类",
+            "",
+        ]
+    )
     for name, path, _, count, subs in sections:
         anchor = name.lower().replace(" ", "-")
         output.append(f"- [{name}](#{anchor}) · {count} 项")
