@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STAMP = ROOT / "LAST_REFRESH.txt"
+# Order follows everyday usage frequency; insert new categories next to related ones.
 CATEGORIES = [
     ("截图与录屏", "lists/screenshot-recording.md"),
     ("剪贴板", "lists/clipboard.md"),
