@@ -18,23 +18,25 @@
 - [识别与翻译](#识别与翻译) · 10 项
 - [局域网传输](#局域网传输) · 3 项
 - [远程桌面](#远程桌面) · 5 项
-- [系统工具](#系统工具) · 106 项
-  - [压缩与解压](#压缩与解压) · 3 项
-  - [文件管理](#文件管理) · 3 项
-  - [系统监控](#系统监控) · 6 项
-  - [使用统计](#使用统计) · 3 项
+- [桌面与输入](#桌面与输入) · 30 项
   - [桌面美化](#桌面美化) · 14 项
   - [窗口与桌面工具](#窗口与桌面工具) · 10 项
   - [输入法](#输入法) · 6 项
-  - [自动化与广告跳过](#自动化与广告跳过) · 4 项
-  - [系统优化](#系统优化) · 9 项
-  - [清理与卸载](#清理与卸载) · 17 项
+- [系统工具](#系统工具) · 26 项
+  - [压缩与解压](#压缩与解压) · 3 项
+  - [文件管理](#文件管理) · 3 项
   - [包管理器](#包管理器) · 8 项
   - [启动盘制作](#启动盘制作) · 3 项
-  - [网络代理](#网络代理) · 11 项
   - [激活](#激活) · 4 项
   - [安卓应用运行](#安卓应用运行) · 3 项
   - [手机投屏](#手机投屏) · 2 项
+- [系统维护](#系统维护) · 39 项
+  - [系统监控](#系统监控) · 6 项
+  - [使用统计](#使用统计) · 3 项
+  - [系统优化](#系统优化) · 9 项
+  - [清理与卸载](#清理与卸载) · 17 项
+  - [自动化与广告跳过](#自动化与广告跳过) · 4 项
+- [网络代理](#网络代理) · 11 项
 - [下载](#下载) · 26 项
   - [通用下载器](#通用下载器) · 11 项
   - [视频与流媒体下载](#视频与流媒体下载) · 12 项
@@ -146,34 +148,11 @@
 - [AirHand](https://github.com/sqlpxc/airhand) - 基于 QUIC 传输的跨平台远程桌面工具，支持硬件编解码，最高 120 fps。 `跨平台` `MIT`
 - [SubnetDesk](https://github.com/zibo-chen/SubnetDesk) - 基于 RustDesk 的局域网远程桌面工具，仅在本地网络内直连，不经公网中转。 `跨平台` `AGPL-3.0`
 
-### [系统工具](lists/system.md)
+### [桌面与输入](lists/desktop-input.md)
 
 [↑ 回到目录](#分类)
 
-#### [压缩与解压](lists/system.md#压缩与解压)
-
-- [NanaZip](https://github.com/M2Team/NanaZip) - 面向 Windows 11 的 7-Zip 衍生版本，提供现代化右键菜单与更多压缩格式支持。 `Windows` `MIT`
-- [7zip](https://www.7-zip.org/) - 压缩与解压工具，支持 7z、ZIP 与 RAR 等格式。 `跨平台`
-- [Bandizip](https://www.bandisoft.com/bandizip/) - 压缩包管理工具，支持自动解压与图片预览。 `Windows`
-#### [文件管理](lists/system.md#文件管理)
-
-- [Files](https://github.com/files-community/Files) - Windows 现代化文件管理器，支持标签页、多窗格与云盘集成。 `Windows` `MIT`
-- [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - 现代化的开源文件管理器，支持标签、分屏与扩展。 `跨平台` `GPL-3.0`
-- [Pulse](https://github.com/jimmgreen/pulse) - Windows 文件管理器，支持多窗格与可保存工作区、索引与拼音搜索、快速预览和批量重命名。 `Windows` `Apache-2.0`
-#### [系统监控](lists/system.md#系统监控)
-
-- [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) - 桌面悬浮窗，显示网速、CPU 与内存占用。 `Windows`
-- [memreduct](https://github.com/henrypp/memreduct) - 内存监视和清理工具。 `Windows` `GPL-3.0`
-- [Argus](https://github.com/Ray-lea/Argus) - 使用 Rust 与 GPUI 构建的 Windows 任务管理器，提供进程、性能与资源占用的实时视图。 `Windows` `AGPL-3.0`
-- [NexBox](https://github.com/MuLiuSaMa/NexBox) - 面向 PC 玩家的性能工具箱，集成硬件与帧率监控、游戏内叠加显示、系统优化和准心等辅助功能。 `Windows` `GPL-3.0`
-- [Monit](https://github.com/fzf404/Monit) - 可自定义的 macOS 桌面小组件。 `macOS` `MIT`
-- [Voltide](https://github.com/sdparklab/Voltide) - Windows 托盘工具，显示 2.4G 无线键鼠、耳机与手柄的电量，无需安装厂商软件。 `Windows` `MIT`
-#### [使用统计](lists/system.md#使用统计)
-
-- [Tai](https://github.com/Planshit/Tai) - 软件使用时长统计。 `Windows` `MIT`
-- [Work_Review](https://github.com/wm94i/Work_Review) - 本地工作轨迹记录器。 `Windows` `MIT`
-- [keyStats](https://github.com/debugtheworldbot/keyStats) - 统计键盘与鼠标的点击次数与移动距离。 `Windows` `MIT`
-#### [桌面美化](lists/system.md#桌面美化)
+#### [桌面美化](lists/desktop-input.md#桌面美化)
 
 - [BongoCat (ayangweb)](https://github.com/ayangweb/BongoCat) - 跨平台互动桌宠，根据键盘、鼠标或手柄操作同步猫咪动作，支持导入自定义模型。 `跨平台` `MIT`
 - [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) - Windows 任务栏透明与模糊效果工具。 `Windows` `GPL-3.0`
@@ -189,7 +168,7 @@
 - [WinRust](https://github.com/Lemxy/WinRust) - 用 Rust 编写的 Windows Shell 替代方案，包含任务栏、文件管理器、NTFS 搜索、任务管理器与磁盘清理。 `Windows` `Apache-2.0`
 - [openFences](https://github.com/weiweigogo/openFrence) - 轻量级 Windows 桌面图标分组管理工具，Stardock Fences 的开源替代。 `Windows` `MIT`
 - [Cursors](https://github.com/rohzzn/cursors) - Windows 鼠标指针切换工具，内置 60 套方案，支持导入本地光标包与社区光标库。 `Windows` `MIT`
-#### [窗口与桌面工具](lists/system.md#窗口与桌面工具)
+#### [窗口与桌面工具](lists/desktop-input.md#窗口与桌面工具)
 
 - [deskflow](https://github.com/deskflow/deskflow) - 局域网共享鼠标和键盘。 `跨平台` `GPL-2.0`
 - [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) - Windows 音量控制工具，可按应用调节音量。 `Windows`
@@ -201,7 +180,7 @@
 - [BetterTrumpet](https://github.com/xammen/BetterTrumpet) - Windows 音量控制工具，EarTrumpet 的增强分支，支持主题、媒体控制、音频配置档案与命令行。 `Windows` `MIT`
 - [RedDot](https://github.com/Autumn-one/RedDot) - 光标处显示中英文状态。 `Windows`
 - [InputTip](https://github.com/abgox/InputTip) - 输入法状态管理工具。 `Windows` `AGPL-3.0`
-#### [输入法](lists/system.md#输入法)
+#### [输入法](lists/desktop-input.md#输入法)
 
 - [雾凇拼音](https://github.com/iDvel/rime-ice) - Rime 输入法配置方案，提供全拼与双拼方案及长期维护的简体中文词库。 `跨平台` `GPL-3.0`
 - [青简](https://github.com/qingjian-team/qingjian) - 用 Rust 开发的拼音输入法，在候选词旁显示所学习语言的译词。 `跨平台` `GPL-3.0`
@@ -209,13 +188,70 @@
 - [语燕输入法](https://github.com/gurecn/YuyanIme) - 基于 Rime 引擎的 Android 中文输入法，支持九宫格、全键、双拼、手写与悬浮键盘。 `Android` `BSD-3-Clause`
 - [水杉输入法](https://github.com/metasequoiaime/msime-windows) - 面向 Windows 10/11 的开源中文输入法，采用 TSF 框架实现。 `Windows` `GPL-3.0`
 - [WindInput](https://github.com/huanfeng/WindInput) - 轻量、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼和双拼。 `跨平台` `MIT`
-#### [自动化与广告跳过](lists/system.md#自动化与广告跳过)
 
-- [gkd](https://github.com/gkd-kit/gkd) - 基于无障碍服务的 Android 全局手势自动化工具。 `Android` `GPL-3.0`
-- [Android-Touch-Helper](https://github.com/zfdang/Android-Touch-Helper) - 安卓系统开屏广告自动跳过助手。 `Android` `MIT`
-- [SKIPs](https://github.com/GuoXiCheng/SKIP) - 自动跳过应用开屏广告。 `Android` `GPL-3.0`
-- [TapClick](https://github.com/LGH1996/TapClick) - Android 自动化点击工具。 `Android` `GPL-3.0`
-#### [系统优化](lists/system.md#系统优化)
+### [系统工具](lists/system.md)
+
+[↑ 回到目录](#分类)
+
+#### [压缩与解压](lists/system.md#压缩与解压)
+
+- [NanaZip](https://github.com/M2Team/NanaZip) - 面向 Windows 11 的 7-Zip 衍生版本，提供现代化右键菜单与更多压缩格式支持。 `Windows` `MIT`
+- [7zip](https://www.7-zip.org/) - 压缩与解压工具，支持 7z、ZIP 与 RAR 等格式。 `跨平台`
+- [Bandizip](https://www.bandisoft.com/bandizip/) - 压缩包管理工具，支持自动解压与图片预览。 `Windows`
+#### [文件管理](lists/system.md#文件管理)
+
+- [Files](https://github.com/files-community/Files) - Windows 现代化文件管理器，支持标签页、多窗格与云盘集成。 `Windows` `MIT`
+- [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - 现代化的开源文件管理器，支持标签、分屏与扩展。 `跨平台` `GPL-3.0`
+- [Pulse](https://github.com/jimmgreen/pulse) - Windows 文件管理器，支持多窗格与可保存工作区、索引与拼音搜索、快速预览和批量重命名。 `Windows` `Apache-2.0`
+#### [包管理器](lists/system.md#包管理器)
+
+- [mise](https://github.com/jdx/mise) - 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT`
+- [UniGetUI](https://github.com/marticliment/UniGetUI) - 统一管理 winget/Chocolatey/Scoop 等多种包管理器的图形界面。 `Windows` `MIT`
+- [winget](https://github.com/microsoft/winget-cli) - 微软官方 Windows 包管理器。 `Windows` `MIT`
+- [Scoop](https://github.com/ScoopInstaller/Scoop) - Windows 命令行包管理器，免管理员权限安装开发工具。 `Windows`
+- [Komi Store](https://github.com/komi-store/komi-store) - 应用商店，可浏览并一键安装 GitHub、Codeberg 与 Forgejo 上发布的软件。 `跨平台` `Apache-2.0`
+- [Chocolatey](https://github.com/chocolatey/choco) - Windows 命令行包管理器。 `Windows`
+- [Droid-ify](https://github.com/Droid-ify/client) - 基于 F-Droid 的现代化 Android 应用商店客户端。 `Android` `GPL-3.0`
+- [F-Droid](https://github.com/f-droid/fdroidclient) - 开源 Android 应用商店。 `Android` `GPL-3.0`
+#### [启动盘制作](lists/system.md#启动盘制作)
+
+- [Ventoy](https://github.com/ventoy/Ventoy) - 启动盘制作，无需格式化。 `跨平台` `GPL-3.0`
+- [rufus](https://github.com/pbatard/rufus) - 制作 Windows 与 Linux 启动 U 盘。 `Windows` `GPL-3.0`
+- [etcher](https://github.com/balena-io/etcher) - 跨平台镜像写入工具，用于制作启动盘。 `跨平台` `Apache-2.0`
+#### [激活](lists/system.md#激活)
+
+- [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) - Windows/Office 激活脚本（HWID/KMS38）。 `Windows` `GPL-3.0`
+- [HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) - Windows/Office KMS 激活工具。 `Windows`
+- [云萌](https://github.com/TGSAN/CMWTAT_Digital_Edition) - Windows 数字权利激活工具。 `Windows`
+- [DragonKMS](http://www.yishimei.cn/network/319.html) - Windows KMS 激活工具。 `Windows`
+#### [安卓应用运行](lists/system.md#安卓应用运行)
+
+- [WSABuilds](https://github.com/MustardChef/WSABuilds) - 提供集成 Google Play 与 Magisk 的 Windows Subsystem for Android 预编译版本，用于在 Windows 10 与 11 上运行安卓应用。 `Windows` `AGPL-3.0`
+- [Waydroid](https://github.com/waydroid/waydroid) - 基于容器在 Linux 上启动完整 Android 系统，并以桌面窗口运行安卓应用。 `Linux` `GPL-3.0`
+- [ApkStart](https://github.com/RoutineMiku/apkstart) - Windows 上的安卓应用运行器，双击 APK 即安装并以独立窗口运行，内置 QEMU 运行时。 `Windows` `MIT`
+#### [手机投屏](lists/system.md#手机投屏)
+
+- [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - 通过 USB 或 Wi-Fi 在电脑上实时显示并控制 Android 设备，支持键鼠映射与多设备管理。 `跨平台` `Apache-2.0`
+- [GameScrcpy](https://github.com/NuoRan/GameScrcpy) - 在 Windows 上用键盘、鼠标与手柄玩 Android 游戏，支持按键映射与 TypeScript 逻辑脚本。 `Windows` `Apache-2.0`
+
+### [系统维护](lists/maintenance.md)
+
+[↑ 回到目录](#分类)
+
+#### [系统监控](lists/maintenance.md#系统监控)
+
+- [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) - 桌面悬浮窗，显示网速、CPU 与内存占用。 `Windows`
+- [memreduct](https://github.com/henrypp/memreduct) - 内存监视和清理工具。 `Windows` `GPL-3.0`
+- [Argus](https://github.com/Ray-lea/Argus) - 使用 Rust 与 GPUI 构建的 Windows 任务管理器，提供进程、性能与资源占用的实时视图。 `Windows` `AGPL-3.0`
+- [NexBox](https://github.com/MuLiuSaMa/NexBox) - 面向 PC 玩家的性能工具箱，集成硬件与帧率监控、游戏内叠加显示、系统优化和准心等辅助功能。 `Windows` `GPL-3.0`
+- [Monit](https://github.com/fzf404/Monit) - 可自定义的 macOS 桌面小组件。 `macOS` `MIT`
+- [Voltide](https://github.com/sdparklab/Voltide) - Windows 托盘工具，显示 2.4G 无线键鼠、耳机与手柄的电量，无需安装厂商软件。 `Windows` `MIT`
+#### [使用统计](lists/maintenance.md#使用统计)
+
+- [Tai](https://github.com/Planshit/Tai) - 软件使用时长统计。 `Windows` `MIT`
+- [Work_Review](https://github.com/wm94i/Work_Review) - 本地工作轨迹记录器。 `Windows` `MIT`
+- [keyStats](https://github.com/debugtheworldbot/keyStats) - 统计键盘与鼠标的点击次数与移动距离。 `Windows` `MIT`
+#### [系统优化](lists/maintenance.md#系统优化)
 
 - [winutil](https://github.com/ChrisTitusTech/winutil) - Windows 系统管理工具。 `Windows` `MIT`
 - [Win11Debloat](https://github.com/Raphire/Win11Debloat) - PowerShell 脚本，用于移除 Windows 10/11 预装应用、禁用遥测并精简系统设置。 `Windows` `MIT`
@@ -226,7 +262,7 @@
 - [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) - 将游戏着色器提前编译进显卡驱动缓存，减少首次游玩时的编译卡顿。 `Windows` `GPL-3.0`
 - [defendnot](https://github.com/es3n1n/defendnot) - 通过 WSC API 禁用 Windows Defender 的工具。 `Windows` `Apache-2.0`
 - [Windows-Defender-Manager](https://github.com/TwoSevenOneT/Windows-Defender-Manager) - 用于停止 Windows Defender 的工具，兼容 Windows 10/11。 `Windows`
-#### [清理与卸载](lists/system.md#清理与卸载)
+#### [清理与卸载](lists/maintenance.md#清理与卸载)
 
 - [czkawka](https://github.com/qarmin/czkawka) - 多功能文件清理工具。 `跨平台`
 - [Bulk-Crap-Uninstaller/BCUninstaller](https://github.com/Klocman/Bulk-Crap-Uninstaller) - 支持批量卸载应用程序。 `Windows` `Apache-2.0`
@@ -245,22 +281,16 @@
 - [C盘管家](https://github.com/YGTQ3/disk-butler) - Windows 磁盘空间分析与清理工具，通过直读 NTFS MFT 秒级统计占用。 `Windows` `MIT`
 - [NcduWin](https://github.com/xiaodingfeng/ncdu-win-qt) - 基于 Qt 6 的磁盘空间分析工具，直接读取 NTFS MFT 快速扫描，提供 ncdu 风格文件列表与矩形树图，并支持重复文件查找与垃圾清理。 `Windows` `MIT`
 - [geek](https://geekuninstaller.com/) - 轻量级软件卸载工具，支持强制卸载与清理残留。 `Windows`
-#### [包管理器](lists/system.md#包管理器)
+#### [自动化与广告跳过](lists/maintenance.md#自动化与广告跳过)
 
-- [mise](https://github.com/jdx/mise) - 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT`
-- [UniGetUI](https://github.com/marticliment/UniGetUI) - 统一管理 winget/Chocolatey/Scoop 等多种包管理器的图形界面。 `Windows` `MIT`
-- [winget](https://github.com/microsoft/winget-cli) - 微软官方 Windows 包管理器。 `Windows` `MIT`
-- [Scoop](https://github.com/ScoopInstaller/Scoop) - Windows 命令行包管理器，免管理员权限安装开发工具。 `Windows`
-- [Komi Store](https://github.com/komi-store/komi-store) - 应用商店，可浏览并一键安装 GitHub、Codeberg 与 Forgejo 上发布的软件。 `跨平台` `Apache-2.0`
-- [Chocolatey](https://github.com/chocolatey/choco) - Windows 命令行包管理器。 `Windows`
-- [Droid-ify](https://github.com/Droid-ify/client) - 基于 F-Droid 的现代化 Android 应用商店客户端。 `Android` `GPL-3.0`
-- [F-Droid](https://github.com/f-droid/fdroidclient) - 开源 Android 应用商店。 `Android` `GPL-3.0`
-#### [启动盘制作](lists/system.md#启动盘制作)
+- [gkd](https://github.com/gkd-kit/gkd) - 基于无障碍服务的 Android 全局手势自动化工具。 `Android` `GPL-3.0`
+- [Android-Touch-Helper](https://github.com/zfdang/Android-Touch-Helper) - 安卓系统开屏广告自动跳过助手。 `Android` `MIT`
+- [SKIPs](https://github.com/GuoXiCheng/SKIP) - 自动跳过应用开屏广告。 `Android` `GPL-3.0`
+- [TapClick](https://github.com/LGH1996/TapClick) - Android 自动化点击工具。 `Android` `GPL-3.0`
 
-- [Ventoy](https://github.com/ventoy/Ventoy) - 启动盘制作，无需格式化。 `跨平台` `GPL-3.0`
-- [rufus](https://github.com/pbatard/rufus) - 制作 Windows 与 Linux 启动 U 盘。 `Windows` `GPL-3.0`
-- [etcher](https://github.com/balena-io/etcher) - 跨平台镜像写入工具，用于制作启动盘。 `跨平台` `Apache-2.0`
-#### [网络代理](lists/system.md#网络代理)
+### [网络代理](lists/network-proxy.md)
+
+[↑ 回到目录](#分类)
 
 - [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) - 基于 mihomo 内核的跨平台代理客户端，支持系统代理、TUN 模式与规则管理。 `Windows` `macOS` `Linux` `GPL-3.0`
 - [v2rayN](https://github.com/2dust/v2rayN) - 支持 Xray、sing-box 等内核的跨平台代理客户端。 `Windows` `macOS` `Linux` `GPL-3.0`
@@ -273,21 +303,6 @@
 - [ClashMi](https://github.com/KaringX/clashmi) - 基于 mihomo 内核的跨平台 Clash 客户端，覆盖 Windows、macOS、Linux、Android 与 iOS。 `Windows` `macOS` `Linux` `Android` `GPL-3.0`
 - [GUI.for.Clash](https://github.com/GUI-for-Cores/GUI.for.Clash) - 基于 Wails 与 Vue 3 的 mihomo 图形客户端，支持插件与自定义规则配置。 `Windows` `macOS` `Linux` `GPL-3.0`
 - [Pandora Box](https://github.com/snakem982/Pandora-Box) - 基于 mihomo 内核的跨平台代理客户端，支持订阅管理、配置切换与系统代理。 `Windows` `macOS` `Linux` `GPL-3.0`
-#### [激活](lists/system.md#激活)
-
-- [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) - Windows/Office 激活脚本（HWID/KMS38）。 `Windows` `GPL-3.0`
-- [HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) - Windows/Office KMS 激活工具。 `Windows`
-- [云萌](https://github.com/TGSAN/CMWTAT_Digital_Edition) - Windows 数字权利激活工具。 `Windows`
-- [DragonKMS](http://www.yishimei.cn/network/319.html) - Windows KMS 激活工具。 `Windows`
-#### [安卓应用运行](lists/system.md#安卓应用运行)
-
-- [WSABuilds](https://github.com/MustardChef/WSABuilds) - 提供集成 Google Play 与 Magisk 的 Windows Subsystem for Android 预编译版本，用于在 Windows 10 与 11 上运行安卓应用。 `Windows` `AGPL-3.0`
-- [Waydroid](https://github.com/waydroid/waydroid) - 基于容器在 Linux 上启动完整 Android 系统，并以桌面窗口运行安卓应用。 `Linux` `GPL-3.0`
-- [ApkStart](https://github.com/RoutineMiku/apkstart) - Windows 上的安卓应用运行器，双击 APK 即安装并以独立窗口运行，内置 QEMU 运行时。 `Windows` `MIT`
-#### [手机投屏](lists/system.md#手机投屏)
-
-- [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - 通过 USB 或 Wi-Fi 在电脑上实时显示并控制 Android 设备，支持键鼠映射与多设备管理。 `跨平台` `Apache-2.0`
-- [GameScrcpy](https://github.com/NuoRan/GameScrcpy) - 在 Windows 上用键盘、鼠标与手柄玩 Android 游戏，支持按键映射与 TypeScript 逻辑脚本。 `Windows` `Apache-2.0`
 
 ### [下载](lists/download.md)
 
