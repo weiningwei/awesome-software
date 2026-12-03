@@ -121,7 +121,7 @@
 - [pot-desktop](https://github.com/pot-app/pot-desktop) - 划词翻译与 OCR 工具，支持多种翻译接口。 `跨平台` `GPL-3.0`
 - [CopyTranslator](https://github.com/CopyTranslator/CopyTranslator) - 监听剪贴板的翻译工具，自动清理复制文本中的换行并即时翻译。 `跨平台` `GPL-2.0`
 - [Whisper](https://github.com/Const-me/Whisper) - 基于 Whisper 模型的 Windows 本地语音识别工具。 `Windows` `MPL-2.0`
-- [stranslate](https://github.com/zggsong/stranslate) - 即用即走的翻译与 OCR 工具。 `Windows` `MIT`
+- [STranslate](https://github.com/STranslate/STranslate) - 即用即走的翻译与 OCR 工具，支持划词翻译、截图识别与多翻译服务。 `Windows` `MIT`
 - [SmartSub](https://github.com/buxuku/SmartSub) - 基于本地 Whisper / FunASR 等模型的离线语音转字幕工具，支持字幕翻译、AI 配音与声音克隆、字幕烧录。 `跨平台` `MIT`
 - [OpenLess](https://github.com/Open-Less/openless) - 按住快捷键说话，松开后将 AI 润色的语音转写结果输入到当前应用。 `跨平台` `AGPL-3.0`
 - [TTime](https://github.com/InkTimeRecord/TTime) - 截图、划词、文字识别、AI、翻译软件。 `Windows`
