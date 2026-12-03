@@ -22,7 +22,7 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: Refresh release dates in every list
+      - name: Refresh release dates in every list and stamp LAST_REFRESH.txt
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/refresh_dates.py --log "$RUNNER_TEMP/refresh-dates.log"
@@ -32,10 +32,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/sort_entries.py --log "$RUNNER_TEMP/sort-stars.log"
 
-      - name: Regenerate README
+      - name: Regenerate README.md with new dates and star order
         run: python3 scripts/build_readme.py
 
-      - name: Publish run summary
+      - name: Append refresh and sort logs to the run summary
         if: always()
         run: |
           for log in refresh-dates sort-stars; do
@@ -44,7 +44,7 @@ jobs:
             fi
           done
 
-      - name: Commit changes
+      - name: Commit lists, README.md and LAST_REFRESH.txt
         run: |
           if git diff --quiet -- lists README.md LAST_REFRESH.txt; then
             echo "No release date or star order changed"
