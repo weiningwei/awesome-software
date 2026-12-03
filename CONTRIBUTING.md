@@ -9,7 +9,7 @@
 ```markdown
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
-| [软件名](仓库或主页链接) | ![GitHub Repo stars](https://img.shields.io/github/stars/owner/repo?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/owner/repo?label=&style=flat) | ![GitHub Release Date](https://img.shields.io/github/release-date/owner/repo?label=&display_date=published_at&style=flat) | 一句话简介。 `平台` `开源协议` |
+| [软件名](仓库或主页链接) | ![GitHub Repo stars](https://img.shields.io/github/stars/owner/repo?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/owner/repo?label=&style=flat) | ![Date](https://img.shields.io/badge/YYYY--MM--DD-1a7f37) | 一句话简介。 `平台` `开源协议` |
 ```
 
 ### 字段说明
@@ -37,7 +37,7 @@
 
 ✅ **正确**
 ```markdown
-| [LocalSend](https://github.com/localsend/localsend) | ![GitHub Repo stars](https://img.shields.io/github/stars/localsend/localsend?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/localsend/localsend?label=&style=flat) | ![GitHub Release Date](https://img.shields.io/github/release-date/localsend/localsend?label=&display_date=published_at&style=flat) | 局域网内跨设备文件传输工具。 `跨平台` `MIT` |
+| [LocalSend](https://github.com/localsend/localsend) | ![GitHub Repo stars](https://img.shields.io/github/stars/localsend/localsend?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/localsend/localsend?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--24-1a7f37) | 局域网内跨设备文件传输工具。 `跨平台` `MIT` |
 ```
 
 ❌ **错误**（问题：用列表项而非表格行、缺平台/协议、营销用语）
