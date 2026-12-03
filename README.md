@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-按功能整理的软件与字体清单，共收录 342 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 343 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 ## 分类
 
@@ -16,12 +16,12 @@
 - [识别与翻译](#识别与翻译) · 10 项
 - [局域网传输](#局域网传输) · 3 项
 - [远程桌面](#远程桌面) · 5 项
-- [系统工具](#系统工具) · 105 项
+- [系统工具](#系统工具) · 106 项
   - [压缩与解压](#压缩与解压) · 3 项
   - [文件管理](#文件管理) · 3 项
   - [系统监控](#系统监控) · 6 项
   - [使用统计](#使用统计) · 3 项
-  - [桌面美化](#桌面美化) · 13 项
+  - [桌面美化](#桌面美化) · 14 项
   - [窗口与桌面工具](#窗口与桌面工具) · 10 项
   - [输入法](#输入法) · 6 项
   - [自动化与广告跳过](#自动化与广告跳过) · 4 项
@@ -184,6 +184,7 @@
 - [Sam Toki Mouse Cursors](https://github.com/SamToki/Sam-Toki-Mouse-Cursors) - 适用于 Windows 的极简风格鼠标指针，包含多种指针方案。 `Windows` `CC BY-NC-SA 3.0`
 - [MiniDock](https://github.com/wang01116/MiniDock) - 轻量的 Windows 11 风格 Dock 栏，可固定应用、文件夹与网页，支持毛玻璃背景、悬停放大、窗口预览与应用组。 `Windows`
 - [Muelle](https://github.com/crafter-station/Muelle) - 仿 macOS 风格的 Windows 11 Dock 栏，支持毛玻璃效果、图标悬停放大与精灵动画。 `Windows` `MIT`
+- [WinRust](https://github.com/Lemxy/WinRust) - 用 Rust 编写的 Windows Shell 替代方案，包含任务栏、文件管理器、NTFS 搜索、任务管理器与磁盘清理。 `Windows` `Apache-2.0`
 - [openFences](https://github.com/weiweigogo/openFrence) - 轻量级 Windows 桌面图标分组管理工具，Stardock Fences 的开源替代。 `Windows` `MIT`
 - [Cursors](https://github.com/rohzzn/cursors) - Windows 鼠标指针切换工具，内置 60 套方案，支持导入本地光标包与社区光标库。 `Windows` `MIT`
 #### [窗口与桌面工具](lists/system.md#窗口与桌面工具)
