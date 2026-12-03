@@ -114,7 +114,7 @@
 [↑ 回到目录](#分类)
 
 - [Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) - 快速文件搜索和应用启动工具。 `Windows` `MIT`
-- [rubick](https://github.com/rubickCenter/rubick) - 基于 Electron 的插件化效率工具箱。 `跨平台` `MIT`
+- [Rubick](https://github.com/rubickCenter/rubick) - 基于 Electron 的插件化效率工具箱。 `跨平台` `MIT`
 - [GeekDesk](https://github.com/BookerLiu/GeekDesk) - 桌面快速启动工具。 `Windows` `Apache-2.0`
 - [Lertaro](https://github.com/Lertaro/Lertaro) - 全局文件搜索与生产力启动器，Listary 和 Everything 的开源替代。 `Windows` `MIT`
 - [Win顺（WinShun）](https://github.com/LingCore/WinShun) - Windows 快速搜索启动器，支持拼音搜索文件、Word/Excel/PDF 全文搜索、剪贴板历史与插件。 `Windows` `MIT`
@@ -129,8 +129,8 @@
 
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) - 本地语音平台，支持声音克隆、语音合成、视频配音、听写与转写。 `跨平台` `AGPL-3.0`
 - [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) - 离线 OCR 工具，支持截图识别与批量处理。 `跨平台` `MIT`
-- [buzz](https://github.com/chidiwilliams/buzz) - 离线转录和翻译音频。 `跨平台` `MIT`
-- [pot-desktop](https://github.com/pot-app/pot-desktop) - 划词翻译与 OCR 工具，支持多种翻译接口。 `跨平台` `GPL-3.0`
+- [Buzz](https://github.com/chidiwilliams/buzz) - 离线转录和翻译音频。 `跨平台` `MIT`
+- [Pot](https://github.com/pot-app/pot-desktop) - 划词翻译与 OCR 工具，支持多种翻译接口。 `跨平台` `GPL-3.0`
 - [CopyTranslator](https://github.com/CopyTranslator/CopyTranslator) - 监听剪贴板的翻译工具，自动清理复制文本中的换行并即时翻译。 `跨平台` `GPL-2.0`
 - [Whisper](https://github.com/Const-me/Whisper) - 基于 Whisper 模型的 Windows 本地语音识别工具。 `Windows` `MPL-2.0`
 - [STranslate](https://github.com/STranslate/STranslate) - 即用即走的翻译与 OCR 工具，支持划词翻译、截图识别与多翻译服务。 `Windows` `MIT`
@@ -142,7 +142,7 @@
 
 [↑ 回到目录](#分类)
 
-- [localsend](https://github.com/localsend/localsend) - 局域网跨设备文件传输工具，无需互联网连接。 `跨平台` `Apache-2.0`
+- [LocalSend](https://github.com/localsend/localsend) - 局域网跨设备文件传输工具，无需互联网连接。 `跨平台` `Apache-2.0`
 - [DashBeam](https://github.com/tonyantony300/dashbeam) - 局域网与跨网络文件传输工具，支持 mDNS 设备发现、链接分享与浏览器免安装接收。 `跨平台` `AGPL-3.0`
 - [LANDrop](https://github.com/LANDrop/LANDrop) - 跨平台局域网传输工具，自动发现设备并支持拖放发送。 `跨平台` `BSD-3-Clause`
 
@@ -180,7 +180,7 @@
 
 - [deskflow](https://github.com/deskflow/deskflow) - 局域网共享鼠标和键盘。 `跨平台` `GPL-2.0`
 - [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) - Windows 音量控制工具，可按应用调节音量。 `Windows` `MIT`
-- [twinkle-tray](https://github.com/xanderfrangos/twinkle-tray) - Windows 显示器亮度与对比度调节。 `Windows` `MIT`
+- [Twinkle Tray](https://github.com/xanderfrangos/twinkle-tray) - Windows 显示器亮度与对比度调节。 `Windows` `MIT`
 - [AltSnap](https://github.com/RamonUnch/AltSnap) - 按住 Alt 键移动与缩放窗口。 `Windows` `GPL-3.0`
 - [FxSound](https://github.com/fxsound2/fxsound-app) - Windows 音频增强工具，提供均衡器、低音与环绕声效果、动态压缩及自动音量均衡。 `Windows` `AGPL-3.0`
 - [Keyviz](https://github.com/zetaloop/keyviz) - 免费开源按键可视化工具，可实时显示按键和鼠标操作。 `跨平台` `GPL-3.0`
@@ -215,7 +215,7 @@
 
 - [mise](https://github.com/jdx/mise) - 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT`
 - [UniGetUI](https://github.com/marticliment/UniGetUI) - 统一管理 winget/Chocolatey/Scoop 等多种包管理器的图形界面。 `Windows` `MIT`
-- [winget](https://github.com/microsoft/winget-cli) - 微软官方 Windows 包管理器。 `Windows` `MIT`
+- [WinGet](https://github.com/microsoft/winget-cli) - 微软官方 Windows 包管理器。 `Windows` `MIT`
 - [Scoop](https://github.com/ScoopInstaller/Scoop) - Windows 命令行包管理器，免管理员权限安装开发工具。 `Windows` `Unlicense OR MIT`
 - [Komi Store](https://github.com/komi-store/komi-store) - 应用商店，可浏览并一键安装 GitHub、Codeberg 与 Forgejo 上发布的软件。 `跨平台` `Apache-2.0`
 - [Chocolatey](https://github.com/chocolatey/choco) - Windows 命令行包管理器。 `Windows` `Apache-2.0`
@@ -224,8 +224,8 @@
 #### [启动盘制作](lists/system.md#启动盘制作)
 
 - [Ventoy](https://github.com/ventoy/Ventoy) - 启动盘制作，无需格式化。 `跨平台` `GPL-3.0`
-- [rufus](https://github.com/pbatard/rufus) - 制作 Windows 与 Linux 启动 U 盘。 `Windows` `GPL-3.0`
-- [etcher](https://github.com/balena-io/etcher) - 跨平台镜像写入工具，用于制作启动盘。 `跨平台` `Apache-2.0`
+- [Rufus](https://github.com/pbatard/rufus) - 制作 Windows 与 Linux 启动 U 盘。 `Windows` `GPL-3.0`
+- [Etcher](https://github.com/balena-io/etcher) - 跨平台镜像写入工具，用于制作启动盘。 `跨平台` `Apache-2.0`
 #### [激活](lists/system.md#激活)
 
 - [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) - Windows/Office 激活脚本（HWID/KMS38）。 `Windows` `GPL-3.0`
@@ -272,12 +272,12 @@
 - [Windows-Defender-Manager](https://github.com/TwoSevenOneT/Windows-Defender-Manager) - 用于停止 Windows Defender 的工具，兼容 Windows 10/11。 `Windows`
 #### [清理与卸载](lists/maintenance.md#清理与卸载)
 
-- [czkawka](https://github.com/qarmin/czkawka) - 多功能文件清理工具。 `跨平台` `MIT`
+- [Czkawka](https://github.com/qarmin/czkawka) - 多功能文件清理工具。 `跨平台` `MIT`
 - [Bulk-Crap-Uninstaller/BCUninstaller](https://github.com/Klocman/Bulk-Crap-Uninstaller) - 支持批量卸载应用程序。 `Windows` `Apache-2.0`
 - [Dism++](https://github.com/Chuyu-Team/Dism-Multi-language) - 基于 DISM 的 Windows 系统优化与清理工具。 `Windows` `MIT`
 - [DriverStore Explorer](https://github.com/lostindark/DriverStoreExplorer) - Windows 驱动仓库管理工具，可枚举、导出并删除已安装的驱动包。 `Windows` `GPL-2.0`
 - [FluentCleaner](https://github.com/builtbybel/FluentCleaner) - 基于 WinUI 3 的 Windows 系统清理工具（支持终端控制和多数据库）。 `Windows` `MIT`
-- [bleachbit](https://github.com/bleachbit/bleachbit) - 跨平台系统清理与磁盘空间释放工具。 `跨平台` `GPL-3.0`
+- [BleachBit](https://github.com/bleachbit/bleachbit) - 跨平台系统清理与磁盘空间释放工具。 `跨平台` `GPL-3.0`
 - [MangoDisk](https://github.com/harry0703/MangoDisk) - 以安全为首要考量的磁盘清理与磁盘空间分析工具。 `跨平台` `GPL-3.0`
 - [WindirStat](https://github.com/windirstat/windirstat) - 磁盘空间使用统计查看与清理工具。 `Windows` `GPL-2.0`
 - [Kudu](https://github.com/AdventDevInc/kudu) - Windows、macOS 与 Linux 系统清理与扫描工具。 `跨平台` `MIT`
@@ -319,7 +319,7 @@
 #### [通用下载器](lists/download.md#通用下载器)
 
 - [Motrix](https://github.com/agalwood/Motrix) - 基于 aria2 的多线程下载器，支持 HTTP/FTP/BT 与磁力链。 `跨平台` `MIT`
-- [gopeed](https://github.com/GopeedLab/gopeed) - Go 编写的跨平台下载器，支持 HTTP/BT/磁力链与扩展。 `跨平台` `GPL-3.0`
+- [Gopeed](https://github.com/GopeedLab/gopeed) - Go 编写的跨平台下载器，支持 HTTP/BT/磁力链与扩展。 `跨平台` `GPL-3.0`
 - [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) - 全协议下载器，支持 HTTP/BT/FTP/M3U8/DASH/eD2k 及 YouTube/B站/GitHub/HF 解析。 `跨平台` `GPL-3.0`
 - [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) - 用 Rust 编写的跨平台下载管理器，支持 HTTP 下载与 BitTorrent（磁力链接、种子文件），并提供浏览器扩展。 `跨平台` `GPL-3.0`
 - [ab-download-manager](https://github.com/amir1376/ab-download-manager) - 多线程下载管理器。 `Windows` `Apache-2.0`
@@ -333,14 +333,14 @@
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - 命令行视频下载器（youtube-dl 分支）。 `跨平台` `AGPL-3.0`
 - [lux](https://github.com/iawia002/lux) - 跨平台视频下载命令行工具。 `跨平台` `MIT`
-- [downkyi](https://github.com/leiurayer/downkyi) - 哔哩哔哩视频下载工具，支持批量下载与弹幕保存。 `Windows` `GPL-3.0`
+- [DownKyi](https://github.com/leiurayer/downkyi) - 哔哩哔哩视频下载工具，支持批量下载与弹幕保存。 `Windows` `GPL-3.0`
 - [N_m3u8DL-CLI](https://github.com/nilaoda/N_m3u8DL-CLI) - 命令行 m3u8 下载工具，支持多线程与自动合并。 `Windows` `MIT`
 - [N_m3u8DL-RE](https://github.com/nilaoda/N_m3u8DL-RE) - 跨平台 m3u8/DASH 流媒体下载命令行工具。 `跨平台` `MIT`
-- [media-downloader](https://github.com/mhogomchungu/media-downloader) - 基于 yt-dlp 的视频下载图形界面。 `跨平台` `GPL-2.0`
+- [Media Downloader](https://github.com/mhogomchungu/media-downloader) - 基于 yt-dlp 的视频下载图形界面。 `跨平台` `GPL-2.0`
 - [YTSage](https://github.com/oop7/YTSage) - 带图形界面的 YouTube 下载器，支持音轨提取与字幕。 `跨平台` `MIT`
 - [M3U8-Downloader](https://github.com/HeiSir2014/M3U8-Downloader) - 下载 m3u8 视频并自动合并为 MP4。 `Windows`
 - [Fluent-M3U8](https://github.com/zhiyiYo/Fluent-M3U8) - 带图形界面的 m3u8 下载器，支持批量任务与自动合并。 `Windows` `GPL-3.0`
-- [bilibilias](https://github.com/1250422131/bilibilias) - 哔哩哔哩视频解析工具。 `Android`
+- [BILIBILIAS](https://github.com/1250422131/bilibilias) - 哔哩哔哩视频解析工具。 `Android`
 - [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf) - youtube-dl 与 yt-dlp 的 WPF 图形界面。 `Windows` `GPL-3.0`
 - [Vividl](https://github.com/Bluegrams/Vividl) - yt-dlp 的 Windows 图形界面。 `Windows` `BSD-3-Clause`
 #### [网络加速](lists/download.md#网络加速)
@@ -359,13 +359,13 @@
 #### [编辑器](lists/development.md#编辑器)
 
 - [VSCode](https://github.com/microsoft/vscode) - 微软跨平台代码编辑器。 `跨平台` `MIT`
-- [zed](https://github.com/zed-industries/zed) - Rust 编写的跨平台代码编辑器。 `跨平台` `GPL-3.0`
+- [Zed](https://github.com/zed-industries/zed) - Rust 编写的跨平台代码编辑器。 `跨平台` `GPL-3.0`
 - [ImHex](https://github.com/WerWolv/ImHex) - 面向逆向工程与二进制分析的十六进制编辑器，支持自定义模式语言解析文件结构。 `跨平台` `GPL-2.0`
 - [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus) - Windows 免费代码编辑器。 `Windows` `GPL-3.0`
 - [NotepadNext](https://github.com/dail8859/NotepadNext) - Notepad++ 的跨平台重新实现。 `跨平台` `GPL-3.0`
 - [OpenIDEA](https://github.com/l0ng-ai/openidea) - 使用 Rust 重建的跨平台 IDE，兼容 IntelliJ IDEA 键位，内置编辑器、调试器、Git、终端、数据库与 HTTP 客户端。 `跨平台` `Apache-2.0`
 - [Notepad3](https://github.com/rizonesoft/Notepad3) - 基于 Scintilla 的轻量 Windows 文本编辑器。 `Windows` `BSD-3-Clause`
-- [notepad4](https://github.com/zufuliu/notepad4) - Notepad2 的改进分支，支持语法高亮、代码折叠与自动补全。 `Windows` `BSD-3-Clause`
+- [Notepad4](https://github.com/zufuliu/notepad4) - Notepad2 的改进分支，支持语法高亮、代码折叠与自动补全。 `Windows` `BSD-3-Clause`
 - [SideX](https://github.com/Sidenai/sidex) - 基于 Tauri 重新构建的 VS Code，保持相同架构，体积减小约 96%。 `跨平台` `MIT`
 - [Lithe](https://github.com/1lck/Lithe-IDEA) - 轻量级跨平台原生 IDE，核心使用 Rust 与 Go 编写，插件与服务按需加载。 `跨平台` `Apache-2.0`
 - [Winc](https://github.com/DEEIX-AI/winc) - 用 Rust 构建的跨平台代码编辑器，自带渲染引擎，启动快、内存占用低，支持多光标、查找替换与并排对比。 `跨平台` `Apache-2.0`
@@ -373,18 +373,18 @@
 - [Sublime Text](https://www.sublimetext.com/) - 轻量的跨平台代码编辑器，支持多光标与插件扩展。 `跨平台`
 #### [终端与 SSH](lists/development.md#终端与-ssh)
 
-- [terminal](https://github.com/microsoft/terminal) - Windows Terminal。 `Windows` `MIT`
-- [tabby](https://github.com/Eugeny/tabby) - 跨平台可定制终端模拟器。 `跨平台` `MIT`
+- [Windows Terminal](https://github.com/microsoft/terminal) - Windows Terminal。 `Windows` `MIT`
+- [Tabby](https://github.com/Eugeny/tabby) - 跨平台可定制终端模拟器。 `跨平台` `MIT`
 - [WindTerm](https://github.com/kingToolbox/WindTerm) - 跨平台 SSH/Telnet/串行终端。 `跨平台` `Apache-2.0`
-- [cmder](https://github.com/cmderdev/cmder) - Windows 便携式终端模拟器。 `Windows` `MIT`
-- [waveterm](https://github.com/wavetermdev/waveterm) - 跨平台开源终端，支持图形化块与工作流。 `跨平台` `Apache-2.0`
+- [Cmder](https://github.com/cmderdev/cmder) - Windows 便携式终端模拟器。 `Windows` `MIT`
+- [Wave Terminal](https://github.com/wavetermdev/waveterm) - 跨平台开源终端，支持图形化块与工作流。 `跨平台` `Apache-2.0`
 - [electerm](https://github.com/electerm/electerm) - 跨平台终端与 SSH/SFTP 客户端。 `跨平台` `MIT`
 - [Netcatty](https://github.com/binaricat/Netcatty) - 集 SSH 工作区、SFTP 文件管理与终端会话于一体的桌面客户端。 `跨平台` `GPL-3.0`
 - [MobaXterm-Chinese-Simplified](https://github.com/RipplePiam/MobaXterm-Chinese-Simplified) - MobaXterm 简体中文汉化版。 `Windows`
 - [Pebrel](https://github.com/Kuddev/pebrel) - AI 原生、GPU 加速的 Windows 终端模拟器，支持 SSH、持久会话与分屏。 `Windows` `GPL-3.0`
-- [termora](https://github.com/TermoraDev/termora) - 跨平台 SSH/Telnet 终端客户端。 `跨平台` `AGPL-3.0`
+- [Termora](https://github.com/TermoraDev/termora) - 跨平台 SSH/Telnet 终端客户端。 `跨平台` `AGPL-3.0`
 - [Motty](https://github.com/t8y2/motty) - 跨平台 SSH/SFTP 客户端，集成端口转发、VNC/RDP 连接与 AI 助手。 `跨平台` `Apache-2.0`
-- [shell360](https://github.com/nashaofu/shell360) - 跨平台 SSH 终端客户端。 `跨平台` `GPL-3.0`
+- [Shell360](https://github.com/nashaofu/shell360) - 跨平台 SSH 终端客户端。 `跨平台` `GPL-3.0`
 - [MobaXterm](https://mobaxterm.mobatek.net/) - Windows 远程计算终端，集成 SSH/X11/远程桌面等。 `Windows`
 #### [Git GUI](lists/development.md#git-gui)
 
@@ -392,31 +392,31 @@
 - [gitui](https://github.com/gitui-org/gitui) - Rust 编写的 Git TUI 客户端。 `跨平台` `MIT`
 - [GitHub Desktop](https://github.com/desktop/desktop) - GitHub 官方 Git 图形客户端。 `跨平台` `MIT`
 - [GitButler](https://github.com/gitbutlerapp/gitbutler) - 支持虚拟分支的跨平台 Git 客户端。 `跨平台` `FSL-1.1-MIT`
-- [sourcegit](https://github.com/sourcegit-scm/sourcegit) - Windows Git 图形客户端。 `Windows` `MIT`
+- [SourceGit](https://github.com/sourcegit-scm/sourcegit) - Windows Git 图形客户端。 `Windows` `MIT`
 - [Gitnuro](https://github.com/JetpackDuba/Gitnuro) - 基于 JGit 的跨平台 Git 客户端。 `跨平台` `GPL-3.0`
-- [serie](https://github.com/lusingander/serie) - 跨平台 Git 历史可视化客户端。 `跨平台` `MIT`
+- [Serie](https://github.com/lusingander/serie) - 跨平台 Git 历史可视化客户端。 `跨平台` `MIT`
 - [Guitar](https://github.com/soramimi/Guitar) - 基于 Qt 的跨平台 Git 图形客户端。 `跨平台` `GPL-2.0`
-- [megit](https://github.com/eclipsesource/megit) - 基于 Eclipse 的 Git 图形客户端。 `跨平台` `EPL-2.0`
+- [MeGit](https://github.com/eclipsesource/megit) - 基于 Eclipse 的 Git 图形客户端。 `跨平台` `EPL-2.0`
 - [AngKorGit](https://github.com/cheat2001/angkorgit) - 基于 Tauri 与 Rust 构建的跨平台 Git 图形客户端，提供提交图、差异对比与冲突解决。 `跨平台` `MIT`
 - [RemoteGit](https://github.com/adammery/remotegit) - 面向存放在 SSH 服务器上的仓库的 Git 图形客户端，可查看改动、差异、历史与分支并执行提交、推送和拉取。 `Windows` `macOS`
 - [GitYak](https://github.com/Eflyax/GitYak) - 可通过 SSH 操作远程服务器与本地仓库的跨平台 Git 图形客户端。 `跨平台` `MIT`
 - [Sublime Merge](https://www.sublimemerge.com/) - Sublime Text 同厂的 Git 客户端，支持三向合并与逐行暂存。 `跨平台`
 #### [API 测试](lists/development.md#api-测试)
 
-- [hoppscotch](https://github.com/hoppscotch/hoppscotch) - 跨平台开源 API 测试 Web 工具。 `跨平台` `MIT`
+- [Hoppscotch](https://github.com/hoppscotch/hoppscotch) - 跨平台开源 API 测试 Web 工具。 `跨平台` `MIT`
 - [Bruno](https://github.com/usebruno/bruno) - 跨平台开源 API 客户端，支持 Git 集成。 `跨平台` `MIT`
-- [insomnia](https://github.com/Kong/insomnia) - 跨平台 API 设计与调试客户端。 `跨平台` `Apache-2.0`
-- [yaak](https://github.com/mountain-loop/yaak) - 跨平台 API 客户端。 `跨平台` `MIT`
+- [Insomnia](https://github.com/Kong/insomnia) - 跨平台 API 设计与调试客户端。 `跨平台` `Apache-2.0`
+- [Yaak](https://github.com/mountain-loop/yaak) - 跨平台 API 客户端。 `跨平台` `MIT`
 #### [数据库](lists/development.md#数据库)
 
-- [dbeaver](https://github.com/dbeaver/dbeaver) - 通用数据库工具与 SQL 客户端。 `跨平台` `Apache-2.0`
+- [DBeaver](https://github.com/dbeaver/dbeaver) - 通用数据库工具与 SQL 客户端。 `跨平台` `Apache-2.0`
 - [dbx](https://github.com/t8y2/dbx) - 支持 100+ 数据库的跨平台客户端，提供桌面端、CLI、Docker 与内置 AI 和 MCP 服务。 `跨平台` `Apache-2.0`
-- [beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio) - 跨平台数据库可视化管理客户端。 `跨平台` `GPL-3.0`
-- [dbgate](https://github.com/dbgate/dbgate) - 跨平台数据库客户端，支持 MySQL、PostgreSQL 与 SQLite 等。 `跨平台` `GPL-3.0`
-- [sqlitestudio](https://github.com/pawelsalawa/sqlitestudio) - 跨平台 SQLite 数据库管理工具。 `跨平台` `GPL-3.0`
+- [Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio) - 跨平台数据库可视化管理客户端。 `跨平台` `GPL-3.0`
+- [DbGate](https://github.com/dbgate/dbgate) - 跨平台数据库客户端，支持 MySQL、PostgreSQL 与 SQLite 等。 `跨平台` `GPL-3.0`
+- [SQLiteStudio](https://github.com/pawelsalawa/sqlitestudio) - 跨平台 SQLite 数据库管理工具。 `跨平台` `GPL-3.0`
 #### [代码对比](lists/development.md#代码对比)
 
-- [winmerge](https://github.com/WinMerge/winmerge) - Windows 文件与目录对比、合并工具。 `Windows` `GPL-2.0`
+- [WinMerge](https://github.com/WinMerge/winmerge) - Windows 文件与目录对比、合并工具。 `Windows` `GPL-2.0`
 - [meld](https://meldmerge.org/) - 可视化文件与目录对比工具，支持三向合并。 `跨平台`
 - [Beyond Compare](https://www.scootersoftware.com/) - 跨平台文件与目录对比工具。 `跨平台`
 
@@ -440,8 +440,8 @@
 
 - [Ollama](https://github.com/ollama/ollama) - 在本地运行与部署开源大模型的命令行工具，提供模型管理与兼容 OpenAI 的 API。 `跨平台` `MIT`
 - [NextChat](https://github.com/ChatGPTNextWeb/NextChat) - 跨平台 ChatGPT/Web AI 客户端。 `跨平台` `MIT`
-- [cherry-studio](https://github.com/CherryHQ/cherry-studio) - 支持多模型切换与知识库的 AI 桌面客户端。 `跨平台` `AGPL-3.0`
-- [chatbox](https://github.com/chatboxai/chatbox) - 对话记录保存在本地的跨平台 AI 桌面客户端。 `跨平台` `GPL-3.0`
+- [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - 支持多模型切换与知识库的 AI 桌面客户端。 `跨平台` `AGPL-3.0`
+- [Chatbox](https://github.com/chatboxai/chatbox) - 对话记录保存在本地的跨平台 AI 桌面客户端。 `跨平台` `GPL-3.0`
 - [Everywhere](https://github.com/DearVa/Everywhere) - 桌面 AI 助手，可在任意应用中快速唤起。 `Windows` `AGPL-3.0`
 #### [AI 编程工具](lists/ai.md#ai-编程工具)
 
@@ -453,7 +453,7 @@
 - [cc-haha](https://github.com/NanmiCoder/cc-haha) - Claude Code 跨平台桌面工作台，支持多会话、Worktree、代码 diff 审查、技能市场与多模型接入。 `跨平台` `MIT`
 - [Skills Manager (xingkongliang)](https://github.com/xingkongliang/skills-manager) - 统一管理、同步和部署 AI 编程工具技能的桌面应用，支持 50+ 工具。 `跨平台` `MIT`
 - [Skills Manager (jiweiyeah)](https://github.com/jiweiyeah/Skills-Manager) - 通过符号链接将 AI 技能同步到 32 个 AI 编程工具的开源桌面管理器。 `跨平台` `MIT`
-- [magpie](https://github.com/yetone/magpie-releases) - 统一管理 Claude Code、Codex 等 AI 编程工具的模型与供应商，支持本地网关和故障切换。 `跨平台` `MIT`
+- [Magpie](https://github.com/yetone/magpie-releases) - 统一管理 Claude Code、Codex 等 AI 编程工具的模型与供应商，支持本地网关和故障切换。 `跨平台` `MIT`
 - [AI Skills Buddy](https://github.com/konnga/skill-buddy) - 管理与同步 AI 编程工具技能及 MCP 服务器的桌面工作台。 `跨平台` `MIT`
 
 ### [多媒体](lists/media.md)
@@ -486,21 +486,21 @@
 #### [视频剪辑与转码](lists/media.md#视频剪辑与转码)
 
 - [OpenCut](https://github.com/OpenCut-app/OpenCut) - 跨平台开源视频剪辑器。 `跨平台` `MIT`
-- [lossless-cut](https://github.com/mifi/lossless-cut) - 跨平台无损视频剪辑工具。 `跨平台` `GPL-2.0`
+- [LosslessCut](https://github.com/mifi/lossless-cut) - 跨平台无损视频剪辑工具。 `跨平台` `GPL-2.0`
 - [HandBrake](https://github.com/HandBrake/HandBrake) - 跨平台视频转码软件。 `跨平台` `GPL-2.0`
 - [Concat](https://github.com/jub0t/concat) - 本地优先的跨平台视频剪辑器，支持通过 JSON-RPC API 与 MCP 脚本化操作。 `跨平台` `AGPL-3.0`
-- [video2x](https://github.com/k4yt3x/video2x) - 基于机器学习的视频超分辨率与帧插值工具，支持视频/图片放大与补帧。 `跨平台` `AGPL-3.0`
+- [Video2X](https://github.com/k4yt3x/video2x) - 基于机器学习的视频超分辨率与帧插值工具，支持视频/图片放大与补帧。 `跨平台` `AGPL-3.0`
 - [CompressO](https://github.com/codeforreal1/compressO) - 基于 FFmpeg 的离线视频与图片压缩工具，支持批量压缩与字幕嵌入。 `跨平台` `AGPL-3.0`
 #### [直播](lists/media.md#直播)
 
-- [obs-studio](https://github.com/obsproject/obs-studio) - 视频录制以及直播串流软件。 `跨平台` `GPL-2.0`
+- [OBS Studio](https://github.com/obsproject/obs-studio) - 视频录制以及直播串流软件。 `跨平台` `GPL-2.0`
 - [dart_simple_live](https://github.com/xiaoyaocz/dart_simple_live) - 简简单单的看直播。 `跨平台` `GPL-3.0`
 - [pure_live](https://github.com/liuchuancong/pure_live) - 聚合哔哩哔哩、虎牙、斗鱼等平台的直播客户端。 `跨平台` `AGPL-3.0`
 - [dtv](https://github.com/chen-zeong/dtv) - 跨平台直播桌面客户端。 `跨平台` `MIT`
 #### [音乐](lists/media.md#音乐)
 
 - [lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) - LX Music 桌面版。 `跨平台` `Apache-2.0`
-- [spotube](https://github.com/KRTirtho/spotube) - 开源音乐播放器，结合 Spotify 元数据与 YouTube 音源。 `跨平台` `AGPL-3.0`
+- [Spotube](https://github.com/KRTirtho/spotube) - 开源音乐播放器，结合 Spotify 元数据与 YouTube 音源。 `跨平台` `AGPL-3.0`
 - [Pear Desktop](https://github.com/pear-devs/pear-desktop) - YouTube Music 的第三方桌面客户端，基于 Electron 实现，支持插件扩展与主题定制。 `跨平台` `MIT`
 - [YesPlayMusic](https://github.com/qier222/YesPlayMusic) - 高颜值的第三方网易云播放器。 `跨平台` `MIT`
 - [MusicFree](https://github.com/maotoumao/MusicFree) - 插件化、无广告的 Android 音乐播放器，可通过插件接入多个音源。 `Android` `AGPL-3.0`
@@ -522,7 +522,7 @@
 #### [图片](lists/media.md#图片)
 
 - [PhotoCraft](https://github.com/storytold/photocraft) - 纯 Rust 编写的跨平台开源照片编辑器。 `跨平台` `Apache-2.0`
-- [upscayl](https://github.com/upscayl/upscayl) - 放大和增强低分辨率图像。 `跨平台` `AGPL-3.0`
+- [Upscayl](https://github.com/upscayl/upscayl) - 放大和增强低分辨率图像。 `跨平台` `AGPL-3.0`
 - [HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) - 轻量级 AI 证件照制作工具。 `跨平台` `Apache-2.0`
 - [ImageGlass](https://github.com/d2phap/ImageGlass) - 开源图片查看器，支持 90 余种格式与色彩管理。 `跨平台` `GPL-3.0`
 - [Final2x](https://github.com/EutropicAI/Final2x) - 图像超分辨率工具。 `跨平台` `BSD-3-Clause`
@@ -542,14 +542,14 @@
 - [Excalidraw](https://github.com/excalidraw/excalidraw) - 开源虚拟白板，用于绘制手绘风格的流程图、架构图与草图，支持多人实时协作。 `跨平台` `MIT`
 - [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - 可自托管的 PDF 工具箱，支持合并、拆分、转换与 OCR。 `跨平台` `MIT`
 - [draw.io](https://github.com/jgraph/drawio-desktop) - draw.io 的官方桌面版，用于绘制流程图、架构图与白板，支持导出多种格式。 `跨平台` `GPL-3.0`
-- [koodo-reader](https://github.com/koodo-reader/koodo-reader) - 跨平台的电子书阅读器。 `跨平台` `AGPL-3.0`
+- [Koodo Reader](https://github.com/koodo-reader/koodo-reader) - 跨平台的电子书阅读器。 `跨平台` `AGPL-3.0`
 - [PdfCraft](https://github.com/storytold/pdfcraft) - 纯 Rust 编写的开源 PDF 阅读与编辑器，支持页面重组、合并拆分与加密保护。 `跨平台` `MIT OR Apache-2.0`
-- [sumatrapdf](https://github.com/sumatrapdfreader/sumatrapdf) - 轻量的 PDF 阅读器，支持 PDF、EPUB 与 CBZ 等格式。 `Windows` `GPL-3.0`
+- [SumatraPDF](https://github.com/sumatrapdfreader/sumatrapdf) - 轻量的 PDF 阅读器，支持 PDF、EPUB 与 CBZ 等格式。 `Windows` `GPL-3.0`
 - [FileConverter](https://github.com/Tichau/FileConverter) - 通过资源管理器右键菜单转换与压缩文件。 `Windows` `GPL-3.0`
 - [PDFPatcher](https://github.com/wmjordan/PDFPatcher) - PDF 补丁丁，支持书签编辑、页面裁剪与文档合并。 `Windows`
 - [pdfarranger](https://github.com/pdfarranger/pdfarranger) - 合并、拆分、旋转与裁剪 PDF 页面的图形工具。 `跨平台` `GPL-3.0`
 - [ColorTxt](https://github.com/ssnangua/ColorTxt) - 本地 TXT 小说阅读器，支持内容上色、AI 阅读辅助与多格式电子书导入。 `跨平台` `MPL-2.0`
-- [okular](https://github.com/KDE/okular) - KDE 出品的跨平台文档查看器。 `跨平台` `GPL-2.0`
+- [Okular](https://github.com/KDE/okular) - KDE 出品的跨平台文档查看器。 `跨平台` `GPL-2.0`
 - [Open PDF Studio](https://github.com/OpenAEC-Foundation/open-pdf-studio) - PDF 查看与编辑器，支持标注、测量、OCR 与 DWG/DXF 导入。 `跨平台` `LGPL-3.0`
 - [pdf24](https://www.pdf24.org/zh/) - 免费 PDF 工具箱，支持创建、编辑与转换。 `跨平台`
 - [pdfgear](https://www.pdfgear.com/zh/) - 免费 PDF 阅读与编辑器。 `跨平台`
@@ -557,7 +557,7 @@
 
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) - 本地优先的开源协作工作区，集文档、表格、看板与 AI 于一体。 `跨平台` `AGPL-3.0`
 - [MarkText](https://github.com/marktext/marktext) - 简洁的 Markdown 编辑器，支持实时预览与导出。 `跨平台` `MIT`
-- [joplin](https://github.com/laurent22/joplin) - 跨平台开源笔记与待办应用。 `跨平台` `AGPL-3.0`
+- [Joplin](https://github.com/laurent22/joplin) - 跨平台开源笔记与待办应用。 `跨平台` `AGPL-3.0`
 - [NoteGen](https://github.com/codexu/note-gen) - 跨平台的 Markdown AI 笔记软件。 `跨平台` `GPL-3.0`
 - [Quiet.md](https://github.com/s1dashu/quiet-md) - 本地优先的跨平台笔记应用，使用 Rust + GPUI 原生绘制，笔记以飞书 DocxXML 格式存储。 `跨平台` `MIT`
 - [MarkFlowy](https://github.com/drl990114/MarkFlowy) - 本地优先的跨平台 Markdown 编辑器，支持 WYSIWYG 所见即所得与源码双模式编辑，内置 AI 助手与多格式导出。 `跨平台` `AGPL-3.0`
