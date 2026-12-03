@@ -60,12 +60,12 @@
 - [AI 工具](#ai-工具) · 15 项
   - [聊天与助手](#聊天与助手) · 5 项
   - [AI 编程工具](#ai-编程工具) · 10 项
-- [多媒体](#多媒体) · 62 项
+- [视频与直播](#视频与直播) · 31 项
   - [视频播放与观看](#视频播放与观看) · 21 项
   - [视频剪辑与转码](#视频剪辑与转码) · 6 项
   - [直播](#直播) · 4 项
-  - [音乐](#音乐) · 20 项
-  - [图片](#图片) · 11 项
+- [音乐](#音乐) · 20 项
+- [图片](#图片) · 11 项
 - [文档与阅读](#文档与阅读) · 24 项
   - [PDF、电子书与文档](#pdf电子书与文档) · 14 项
   - [笔记与 Markdown](#笔记与-markdown) · 10 项
@@ -456,11 +456,11 @@
 - [Magpie](https://github.com/yetone/magpie-releases) - 统一管理 Claude Code、Codex 等 AI 编程工具的模型与供应商，支持本地网关和故障切换。 `跨平台` `MIT`
 - [AI Skills Buddy](https://github.com/konnga/skill-buddy) - 管理与同步 AI 编程工具技能及 MCP 服务器的桌面工作台。 `跨平台` `MIT`
 
-### [多媒体](lists/media.md)
+### [视频与直播](lists/video-live.md)
 
 [↑ 回到目录](#分类)
 
-#### [视频播放与观看](lists/media.md#视频播放与观看)
+#### [视频播放与观看](lists/video-live.md#视频播放与观看)
 
 - [mpv](https://github.com/mpv-player/mpv) - 命令行媒体播放器。 `跨平台` `GPL-2.0`
 - [animeko](https://github.com/open-ani/animeko) - 集找番、追番、看番的一站式弹幕追番平台。 `跨平台` `AGPL-3.0`
@@ -483,7 +483,7 @@
 - [BiliSail（哔帆）](https://github.com/CKopoer/BiliSail) - 支持视频、直播和离线播放的第三方哔哩哔哩客户端。 `跨平台` `GPL-3.0`
 - [弹弹play](https://github.com/kaedei/dandanplay) - 全功能本地视频+弹幕播放器。 `Windows` `Apache-2.0`
 - [Potplayer](https://potplayer.daum.net/) - Windows 视频播放器，支持硬件解码与多种字幕格式。 `Windows`
-#### [视频剪辑与转码](lists/media.md#视频剪辑与转码)
+#### [视频剪辑与转码](lists/video-live.md#视频剪辑与转码)
 
 - [OpenCut](https://github.com/OpenCut-app/OpenCut) - 跨平台开源视频剪辑器。 `跨平台` `MIT`
 - [LosslessCut](https://github.com/mifi/lossless-cut) - 跨平台无损视频剪辑工具。 `跨平台` `GPL-2.0`
@@ -491,13 +491,16 @@
 - [Concat](https://github.com/jub0t/concat) - 本地优先的跨平台视频剪辑器，支持通过 JSON-RPC API 与 MCP 脚本化操作。 `跨平台` `AGPL-3.0`
 - [Video2X](https://github.com/k4yt3x/video2x) - 基于机器学习的视频超分辨率与帧插值工具，支持视频/图片放大与补帧。 `跨平台` `AGPL-3.0`
 - [CompressO](https://github.com/codeforreal1/compressO) - 基于 FFmpeg 的离线视频与图片压缩工具，支持批量压缩与字幕嵌入。 `跨平台` `AGPL-3.0`
-#### [直播](lists/media.md#直播)
+#### [直播](lists/video-live.md#直播)
 
 - [OBS Studio](https://github.com/obsproject/obs-studio) - 视频录制以及直播串流软件。 `跨平台` `GPL-2.0`
 - [dart_simple_live](https://github.com/xiaoyaocz/dart_simple_live) - 简简单单的看直播。 `跨平台` `GPL-3.0`
 - [pure_live](https://github.com/liuchuancong/pure_live) - 聚合哔哩哔哩、虎牙、斗鱼等平台的直播客户端。 `跨平台` `AGPL-3.0`
 - [dtv](https://github.com/chen-zeong/dtv) - 跨平台直播桌面客户端。 `跨平台` `MIT`
-#### [音乐](lists/media.md#音乐)
+
+### [音乐](lists/music.md)
+
+[↑ 回到目录](#分类)
 
 - [lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) - LX Music 桌面版。 `跨平台` `Apache-2.0`
 - [Spotube](https://github.com/KRTirtho/spotube) - 开源音乐播放器，结合 Spotify 元数据与 YouTube 音源。 `跨平台` `AGPL-3.0`
@@ -519,7 +522,10 @@
 - [KugouMusic.NET](https://github.com/Linsxyx/KugouMusic.NET) - 轻量级跨平台酷狗音乐概念版播放器（.NET 10 + Avalonia）。 `跨平台` `MIT`
 - [FuoEvolve](https://github.com/feeluown/FuoEvolve) - 基于 FeelUOwn 的跨平台音乐播放器。 `跨平台` `GPL-3.0`
 - [Folia-rust](https://github.com/Techuouo520/Folia-rust) - Folia 歌词可视化音乐播放器的原生 Rust 重写，使用 iced 与 wgpu 绘制界面与歌词动画。 `跨平台` `AGPL-3.0`
-#### [图片](lists/media.md#图片)
+
+### [图片](lists/images.md)
+
+[↑ 回到目录](#分类)
 
 - [PhotoCraft](https://github.com/storytold/photocraft) - 纯 Rust 编写的跨平台开源照片编辑器。 `跨平台` `Apache-2.0`
 - [Upscayl](https://github.com/upscayl/upscayl) - 放大和增强低分辨率图像。 `跨平台` `AGPL-3.0`

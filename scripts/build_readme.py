@@ -24,7 +24,9 @@ CATEGORIES = [
     ("开发工具", "lists/development.md"),
     ("字体", "lists/fonts.md"),
     ("AI 工具", "lists/ai.md"),
-    ("多媒体", "lists/media.md"),
+    ("视频与直播", "lists/video-live.md"),
+    ("音乐", "lists/music.md"),
+    ("图片", "lists/images.md"),
     ("文档与阅读", "lists/documents.md"),
     ("健康", "lists/health.md"),
 ]
