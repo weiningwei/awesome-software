@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-按功能整理的软件与字体清单，共收录 343 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 344 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 ## 分类
 
@@ -54,8 +54,8 @@
   - [直播](#直播) · 4 项
   - [音乐](#音乐) · 20 项
   - [图片](#图片) · 11 项
-- [文档与阅读](#文档与阅读) · 23 项
-  - [PDF、电子书与文档](#pdf电子书与文档) · 13 项
+- [文档与阅读](#文档与阅读) · 24 项
+  - [PDF、电子书与文档](#pdf电子书与文档) · 14 项
   - [笔记与 Markdown](#笔记与-markdown) · 10 项
 - [健康](#健康) · 1 项
 
@@ -516,6 +516,7 @@
 
 - [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - 可自托管的 PDF 工具箱，支持合并、拆分、转换与 OCR。 `跨平台`
 - [draw.io](https://github.com/jgraph/drawio-desktop) - draw.io 的官方桌面版，用于绘制流程图、架构图与白板，支持导出多种格式。 `跨平台` `GPL-3.0`
+- [Excalidraw](https://github.com/excalidraw/excalidraw) - 开源虚拟白板，用于绘制手绘风格的流程图、架构图与草图，支持多人实时协作。 `跨平台` `MIT`
 - [koodo-reader](https://github.com/koodo-reader/koodo-reader) - 跨平台的电子书阅读器。 `跨平台` `AGPL-3.0`
 - [PdfCraft](https://github.com/storytold/pdfcraft) - 纯 Rust 编写的开源 PDF 阅读与编辑器，支持页面重组、合并拆分与加密保护。 `跨平台` `MIT OR Apache-2.0`
 - [sumatrapdf](https://github.com/sumatrapdfreader/sumatrapdf) - 轻量的 PDF 阅读器，支持 PDF、EPUB 与 CBZ 等格式。 `Windows` `GPL-3.0`
