@@ -4,13 +4,13 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-按功能整理的软件与字体清单，共收录 338 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 341 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 ## 分类
 
-- [截图与录屏](#截图与录屏) · 17 项
+- [截图与录屏](#截图与录屏) · 18 项
   - [截图](#截图) · 13 项
-  - [录屏](#录屏) · 4 项
+  - [录屏](#录屏) · 5 项
 - [剪贴板](#剪贴板) · 4 项
 - [文件搜索与启动](#文件搜索与启动) · 9 项
 - [识别与翻译](#识别与翻译) · 10 项
@@ -37,8 +37,8 @@
   - [通用下载器](#通用下载器) · 11 项
   - [视频与流媒体下载](#视频与流媒体下载) · 12 项
   - [网络加速](#网络加速) · 3 项
-- [开发工具](#开发工具) · 53 项
-  - [编辑器](#编辑器) · 12 项
+- [开发工具](#开发工具) · 54 项
+  - [编辑器](#编辑器) · 13 项
   - [终端与 SSH](#终端与-ssh) · 13 项
   - [Git GUI](#git-gui) · 13 项
   - [API 测试](#api-测试) · 4 项
@@ -54,9 +54,9 @@
   - [直播](#直播) · 4 项
   - [音乐](#音乐) · 20 项
   - [图片](#图片) · 11 项
-- [文档与阅读](#文档与阅读) · 22 项
+- [文档与阅读](#文档与阅读) · 23 项
   - [PDF、电子书与文档](#pdf电子书与文档) · 13 项
-  - [笔记与 Markdown](#笔记与-markdown) · 9 项
+  - [笔记与 Markdown](#笔记与-markdown) · 10 项
 - [健康](#健康) · 1 项
 
 ## 软件与字体清单
@@ -82,6 +82,7 @@
 - [Snipaste](https://www.snipaste.com/) - 截图与贴图工具，支持标注与取色。 `Windows`
 #### [录屏](lists/screenshot-recording.md#录屏)
 
+- [OpenScreen](https://github.com/getopenscreen/openscreen) - GPU 加速的开源录屏与演示视频编辑器，支持摄像头气泡、语音转写字幕与时间线剪辑。 `跨平台` `MIT`
 - [Recordly](https://github.com/webadderallorg/Recordly) - 屏幕录制与演示视频编辑工具，内置自动缩放、光标美化、摄像头气泡与画框样式。 `跨平台` `AGPL-3.0`
 - [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) - 录制屏幕并逐帧编辑，导出 GIF 或视频。 `Windows` `MS-PL`
 - [Cap](https://github.com/CapSoftware/Cap) - 开源录屏工具，生成可分享的演示视频。 `跨平台`
@@ -332,6 +333,7 @@
 
 - [VSCode](https://github.com/microsoft/vscode) - 微软跨平台代码编辑器。 `跨平台` `MIT`
 - [zed](https://github.com/zed-industries/zed) - Rust 编写的跨平台代码编辑器。 `跨平台`
+- [OpenIDEA](https://github.com/l0ng-ai/openidea) - 使用 Rust 重建的跨平台 IDE，兼容 IntelliJ IDEA 键位，内置编辑器、调试器、Git、终端、数据库与 HTTP 客户端。 `跨平台` `Apache-2.0`
 - [ImHex](https://github.com/WerWolv/ImHex) - 面向逆向工程与二进制分析的十六进制编辑器，支持自定义模式语言解析文件结构。 `跨平台` `GPL-2.0`
 - [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus) - Windows 免费代码编辑器。 `Windows`
 - [NotepadNext](https://github.com/dail8859/NotepadNext) - Notepad++ 的跨平台重新实现。 `跨平台` `GPL-3.0`
@@ -533,6 +535,7 @@
 - [MarkFlowy](https://github.com/drl990114/MarkFlowy) - 本地优先的跨平台 Markdown 编辑器，支持 WYSIWYG 所见即所得与源码双模式编辑，内置 AI 助手与多格式导出。 `跨平台` `AGPL-3.0`
 - [Glim](https://github.com/glimapp/glim) - macOS 文件查看器，支持 Markdown、源代码、Git 差异、PDF 与电子书阅读。 `macOS` `MIT`
 - [Vellora](https://github.com/mirad-tech/vellora) - Windows Markdown 阅读与编辑器，支持渲染预览、源码模式、目录导航与搜索替换。 `Windows` `MIT`
+- [Tinta](https://github.com/oipoistar/tinta) - 轻量的 Windows Markdown 阅读与编辑器，原生 C++ 与 Direct2D 渲染，支持目录导航、标签页、Mermaid 图表与 HTML/PDF/DOCX 导出。 `Windows` `MIT`
 - [Typora](https://typora.io/) - 跨平台 Markdown 编辑器，所见即所得。 `跨平台`
 
 ### [健康](lists/health.md)
