@@ -26,6 +26,7 @@
 - [识别与翻译](#识别与翻译)
 - [局域网传输](#局域网传输)
 - [远程桌面](#远程桌面)
+- [网络代理](#网络代理)
 - [桌面与输入](#桌面与输入)
   - [桌面美化](#桌面美化)
   - [窗口与桌面工具](#窗口与桌面工具)
@@ -44,7 +45,6 @@
   - [系统优化](#系统优化)
   - [清理与卸载](#清理与卸载)
   - [自动化与广告跳过](#自动化与广告跳过)
-- [网络代理](#网络代理)
 - [下载](#下载)
   - [通用下载器](#通用下载器)
   - [视频与流媒体下载](#视频与流媒体下载)
@@ -155,6 +155,22 @@
 - [1Remote](https://github.com/1Remote/1Remote) - 统一管理 RDP、SSH、VNC、sFTP 等远程连接的会话管理器。 `Windows` `GPL-3.0`
 - [AirHand](https://github.com/sqlpxc/airhand) - 基于 QUIC 传输的跨平台远程桌面工具，支持硬件编解码，最高 120 fps。 `跨平台` `MIT`
 - [SubnetDesk](https://github.com/zibo-chen/SubnetDesk) - 基于 RustDesk 的局域网远程桌面工具，仅在本地网络内直连，不经公网中转。 `跨平台` `AGPL-3.0`
+
+### [网络代理](lists/network-proxy.md)
+
+[↑ 回到目录](#分类)
+
+- [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) - 基于 mihomo 内核的跨平台代理客户端，支持系统代理、TUN 模式与规则管理。 `跨平台` `GPL-3.0`
+- [v2rayN](https://github.com/2dust/v2rayN) - 支持 Xray、sing-box 等内核的跨平台代理客户端。 `跨平台` `GPL-3.0`
+- [FlClash](https://github.com/chen08209/FlClash) - 基于 Clash Meta 的跨平台代理客户端，支持 Windows、macOS、Linux 与 Android。 `跨平台` `Android` `GPL-3.0`
+- [Clash Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid) - 基于 mihomo 内核的 Android Clash 客户端，支持订阅管理、TUN 模式与规则分流。 `Android` `GPL-3.0`
+- [sing-box](https://github.com/SagerNet/sing-box) - 用 Go 编写的通用代理平台，支持 Shadowsocks、VMess、VLESS、Trojan、Hysteria 等协议，可作客户端或服务端使用。 `跨平台` `Android` `GPL-3.0`
+- [Hiddify](https://github.com/hiddify/hiddify-app) - 跨平台自动代理客户端，支持 Sing-box、Xray、TUIC、Hysteria、Reality、Trojan 与 SSH 等协议。 `跨平台` `Android` `GPL-3.0`
+- [Clash Party](https://github.com/mihomo-party-org/clash-party) - 基于 mihomo 内核的跨平台 Clash 图形客户端（原 Mihomo Party），支持订阅管理、TUN 模式与规则配置。 `跨平台` `GPL-3.0`
+- [Clash Nyanpasu](https://github.com/libnyanpasu/clash-nyanpasu) - 基于 Tauri 与 mihomo 内核的跨平台 Clash 客户端，支持订阅切换、TUN 模式与规则配置。 `跨平台` `GPL-3.0`
+- [ClashMi](https://github.com/KaringX/clashmi) - 基于 mihomo 内核的跨平台 Clash 客户端，覆盖 Windows、macOS、Linux、Android 与 iOS。 `跨平台` `Android` `GPL-3.0`
+- [GUI.for.Clash](https://github.com/GUI-for-Cores/GUI.for.Clash) - 基于 Wails 与 Vue 3 的 mihomo 图形客户端，支持插件与自定义规则配置。 `跨平台` `GPL-3.0`
+- [Pandora Box](https://github.com/snakem982/Pandora-Box) - 基于 mihomo 内核的跨平台代理客户端，支持订阅管理、配置切换与系统代理。 `跨平台` `GPL-3.0`
 
 ### [桌面与输入](lists/desktop-input.md)
 
@@ -295,22 +311,6 @@
 - [Android-Touch-Helper](https://github.com/zfdang/Android-Touch-Helper) - 安卓系统开屏广告自动跳过助手。 `Android` `MIT`
 - [SKIPs](https://github.com/GuoXiCheng/SKIP) - 自动跳过应用开屏广告。 `Android` `GPL-3.0`
 - [TapClick](https://github.com/LGH1996/TapClick) - Android 自动化点击工具。 `Android` `GPL-3.0`
-
-### [网络代理](lists/network-proxy.md)
-
-[↑ 回到目录](#分类)
-
-- [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) - 基于 mihomo 内核的跨平台代理客户端，支持系统代理、TUN 模式与规则管理。 `跨平台` `GPL-3.0`
-- [v2rayN](https://github.com/2dust/v2rayN) - 支持 Xray、sing-box 等内核的跨平台代理客户端。 `跨平台` `GPL-3.0`
-- [FlClash](https://github.com/chen08209/FlClash) - 基于 Clash Meta 的跨平台代理客户端，支持 Windows、macOS、Linux 与 Android。 `跨平台` `Android` `GPL-3.0`
-- [Clash Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid) - 基于 mihomo 内核的 Android Clash 客户端，支持订阅管理、TUN 模式与规则分流。 `Android` `GPL-3.0`
-- [sing-box](https://github.com/SagerNet/sing-box) - 用 Go 编写的通用代理平台，支持 Shadowsocks、VMess、VLESS、Trojan、Hysteria 等协议，可作客户端或服务端使用。 `跨平台` `Android` `GPL-3.0`
-- [Hiddify](https://github.com/hiddify/hiddify-app) - 跨平台自动代理客户端，支持 Sing-box、Xray、TUIC、Hysteria、Reality、Trojan 与 SSH 等协议。 `跨平台` `Android` `GPL-3.0`
-- [Clash Party](https://github.com/mihomo-party-org/clash-party) - 基于 mihomo 内核的跨平台 Clash 图形客户端（原 Mihomo Party），支持订阅管理、TUN 模式与规则配置。 `跨平台` `GPL-3.0`
-- [Clash Nyanpasu](https://github.com/libnyanpasu/clash-nyanpasu) - 基于 Tauri 与 mihomo 内核的跨平台 Clash 客户端，支持订阅切换、TUN 模式与规则配置。 `跨平台` `GPL-3.0`
-- [ClashMi](https://github.com/KaringX/clashmi) - 基于 mihomo 内核的跨平台 Clash 客户端，覆盖 Windows、macOS、Linux、Android 与 iOS。 `跨平台` `Android` `GPL-3.0`
-- [GUI.for.Clash](https://github.com/GUI-for-Cores/GUI.for.Clash) - 基于 Wails 与 Vue 3 的 mihomo 图形客户端，支持插件与自定义规则配置。 `跨平台` `GPL-3.0`
-- [Pandora Box](https://github.com/snakem982/Pandora-Box) - 基于 mihomo 内核的跨平台代理客户端，支持订阅管理、配置切换与系统代理。 `跨平台` `GPL-3.0`
 
 ### [下载](lists/download.md)
 
