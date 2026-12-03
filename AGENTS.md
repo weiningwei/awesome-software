@@ -19,6 +19,7 @@ No application build or run commands are configured. Before submitting documenta
 ```text
 python scripts/build_readme.py
 python scripts/build_readme.py --check
+python scripts/check_lists.py
 python scripts/refresh_dates.py --dry-run
 git diff --check
 rg "软件名或仓库名" lists
