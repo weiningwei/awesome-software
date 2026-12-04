@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-04 03:15:24 UTC。
 
-按功能整理的软件与字体清单，共收录 344 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 345 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -485,6 +485,7 @@
 - [Potplayer](https://potplayer.daum.net/) - Windows 视频播放器，支持硬件解码与多种字幕格式。 `Windows`
 #### [视频剪辑与转码](lists/video-live.md#视频剪辑与转码)
 
+- [FilmCraft](https://github.com/storytold/filmcraft) - 纯 Rust 编写的开源非线性视频剪辑器，集剪辑、调色与音频处理于一体。 `跨平台` `MIT OR Apache-2.0`
 - [OpenCut](https://github.com/OpenCut-app/OpenCut) - 跨平台开源视频剪辑器。 `跨平台` `MIT`
 - [LosslessCut](https://github.com/mifi/lossless-cut) - 跨平台无损视频剪辑工具。 `跨平台` `GPL-2.0`
 - [HandBrake](https://github.com/HandBrake/HandBrake) - 跨平台视频转码软件。 `跨平台` `GPL-2.0`

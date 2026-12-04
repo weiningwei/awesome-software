@@ -32,6 +32,7 @@
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
+| [FilmCraft](https://github.com/storytold/filmcraft) | ![GitHub Repo stars](https://img.shields.io/github/stars/storytold/filmcraft?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/storytold/filmcraft?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--28-1a7f37) | 纯 Rust 编写的开源非线性视频剪辑器，集剪辑、调色与音频处理于一体。 `跨平台` `MIT OR Apache-2.0` |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | ![GitHub Repo stars](https://img.shields.io/github/stars/OpenCut-app/OpenCut?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/OpenCut-app/OpenCut?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--04--15-1a7f37) | 跨平台开源视频剪辑器。 `跨平台` `MIT` |
 | [LosslessCut](https://github.com/mifi/lossless-cut) | ![GitHub Repo stars](https://img.shields.io/github/stars/mifi/lossless-cut?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/mifi/lossless-cut?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--10--28-1a7f37) | 跨平台无损视频剪辑工具。 `跨平台` `GPL-2.0` |
 | [HandBrake](https://github.com/HandBrake/HandBrake) | ![GitHub Repo stars](https://img.shields.io/github/stars/HandBrake/HandBrake?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/HandBrake/HandBrake?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--06--07-1a7f37) | 跨平台视频转码软件。 `跨平台` `GPL-2.0` |
