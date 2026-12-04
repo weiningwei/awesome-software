@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-04 03:15:24 UTC。
 
-按功能整理的软件与字体清单，共收录 347 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 348 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -289,6 +289,7 @@
 - [Windows-Defender-Manager](https://github.com/TwoSevenOneT/Windows-Defender-Manager) - 用于停止 Windows Defender 的工具，兼容 Windows 10/11。 `Windows`
 #### [清理与卸载](lists/maintenance.md#清理与卸载)
 
+- [WindowsCleaner](https://github.com/darkmatter2048/WindowsCleaner) - Windows C 盘清理工具，扫描并清理系统垃圾与缓存文件以释放磁盘空间。 `Windows` `CC BY-NC-SA 4.0`
 - [Czkawka](https://github.com/qarmin/czkawka) - 多功能文件清理工具。 `跨平台` `MIT`
 - [Bulk-Crap-Uninstaller/BCUninstaller](https://github.com/Klocman/Bulk-Crap-Uninstaller) - 支持批量卸载应用程序。 `Windows` `Apache-2.0`
 - [Dism++](https://github.com/Chuyu-Team/Dism-Multi-language) - 基于 DISM 的 Windows 系统优化与清理工具。 `Windows` `MIT`
