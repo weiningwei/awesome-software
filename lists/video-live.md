@@ -6,6 +6,7 @@
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
+| [NewPipe](https://github.com/TeamNewPipe/NewPipe) | ![GitHub Repo stars](https://img.shields.io/github/stars/TeamNewPipe/NewPipe?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/TeamNewPipe/NewPipe?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--10-1a7f37) | 轻量级开源 Android 流媒体前端，无需 Google 服务即可观看 YouTube 等平台的视频与音频。 `Android` `GPL-3.0` |
 | [mpv](https://github.com/mpv-player/mpv) | ![GitHub Repo stars](https://img.shields.io/github/stars/mpv-player/mpv?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/mpv-player/mpv?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--05-1a7f37) | 命令行媒体播放器。 `跨平台` `GPL-2.0` |
 | [animeko](https://github.com/open-ani/animeko) | ![GitHub Repo stars](https://img.shields.io/github/stars/open-ani/animeko?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/open-ani/animeko?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--18-1a7f37) | 集找番、追番、看番的一站式弹幕追番平台。 `跨平台` `AGPL-3.0` |
 | [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | ![GitHub Repo stars](https://img.shields.io/github/stars/bggRGjQaUbCoE/PiliPlus?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/bggRGjQaUbCoE/PiliPlus?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--14-1a7f37) | 基于 Flutter 的第三方哔哩哔哩客户端。 `跨平台` `GPL-3.0` |
