@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-05 10:48:00 UTC。
 
-按功能整理的软件与字体清单，共收录 350 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 351 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -465,6 +465,7 @@
 
 #### [视频播放与观看](lists/video-live.md#视频播放与观看)
 
+- [MyDouyin](https://github.com/margbug01/MyDouyin) - 开源的抖音桌面客户端，采用原生解码播放，支持弹幕与评论。 `Windows` `macOS` `Apache-2.0`
 - [NewPipe](https://github.com/TeamNewPipe/NewPipe) - 轻量级开源 Android 流媒体前端，无需 Google 服务即可观看 YouTube 等平台的视频与音频。 `Android` `GPL-3.0`
 - [mpv](https://github.com/mpv-player/mpv) - 命令行媒体播放器。 `跨平台` `GPL-2.0`
 - [animeko](https://github.com/open-ani/animeko) - 集找番、追番、看番的一站式弹幕追番平台。 `跨平台` `AGPL-3.0`
