@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-04 03:15:24 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-05 10:48:00 UTC。
 
 按功能整理的软件与字体清单，共收录 350 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
@@ -187,8 +187,8 @@
 - [Sucrose](https://github.com/Taiizor/Sucrose) - 动态壁纸引擎，支持多种交互式动态壁纸。 `Windows` `GPL-3.0`
 - [fly-island](https://github.com/flyl1u/fly-island) - Windows 轻量灵动岛工具，可查看 AI Agent 会话与额度、接收微信与邮件提醒，并集成同步歌词、文件中转、剪贴板历史与快捷翻译。 `Windows` `GPL-3.0`
 - [KuroCat](https://github.com/chanke17/KuroCat) - 跨平台桌面宠物猫，响应键盘与数位板操作，可作为 OBS 透明叠加层。 `跨平台` `MIT`
-- [Sam Toki Mouse Cursors](https://github.com/SamToki/Sam-Toki-Mouse-Cursors) - 适用于 Windows 的极简风格鼠标指针，包含多种指针方案。 `Windows` `CC BY-NC-SA 3.0`
 - [Muelle](https://github.com/crafter-station/Muelle) - 仿 macOS 风格的 Windows 11 Dock 栏，支持毛玻璃效果、图标悬停放大与精灵动画。 `Windows` `MIT`
+- [Sam Toki Mouse Cursors](https://github.com/SamToki/Sam-Toki-Mouse-Cursors) - 适用于 Windows 的极简风格鼠标指针，包含多种指针方案。 `Windows` `CC BY-NC-SA 3.0`
 - [MiniDock](https://github.com/wang01116/MiniDock) - 轻量的 Windows 11 风格 Dock 栏，可固定应用、文件夹与网页，支持毛玻璃背景、悬停放大、窗口预览与应用组。 `Windows` `MIT`
 - [openFences](https://github.com/weiweigogo/openFrence) - 轻量级 Windows 桌面图标分组管理工具，Stardock Fences 的开源替代。 `Windows` `MIT`
 - [Cursors](https://github.com/rohzzn/cursors) - Windows 鼠标指针切换工具，内置 60 套方案，支持导入本地光标包与社区光标库。 `Windows` `MIT`
@@ -207,11 +207,11 @@
 #### [输入法](lists/desktop-input.md#输入法)
 
 - [雾凇拼音](https://github.com/iDvel/rime-ice) - Rime 输入法配置方案，提供全拼与双拼方案及长期维护的简体中文词库。 `跨平台` `GPL-3.0`
-- [青简](https://github.com/qingjian-team/qingjian) - 用 Rust 开发的拼音输入法，在候选词旁显示所学习语言的译词。 `跨平台` `GPL-3.0`
 - [白霜拼音](https://github.com/gaboolic/rime-frost) - Rime 输入方案与简体中文词库，在雾凇拼音配置基础上重建字频与词频，支持全拼与双拼。 `跨平台` `GPL-3.0`
 - [语燕输入法](https://github.com/gurecn/YuyanIme) - 基于 Rime 引擎的 Android 中文输入法，支持九宫格、全键、双拼、手写与悬浮键盘。 `Android` `BSD-3-Clause`
 - [水杉输入法](https://github.com/metasequoiaime/msime-windows) - 面向 Windows 10/11 的开源中文输入法，采用 TSF 框架实现。 `Windows` `GPL-3.0`
 - [WindInput](https://github.com/huanfeng/WindInput) - 轻量、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼和双拼。 `跨平台` `MIT`
+- [青简](https://github.com/qingjian-team/qingjian) - 用 Rust 开发的拼音输入法，在候选词旁显示所学习语言的译词。 `跨平台` `GPL-3.0`
 
 ### [系统工具](lists/system.md)
 
@@ -224,9 +224,9 @@
 - [Bandizip](https://www.bandisoft.com/bandizip/) - 压缩包管理工具，支持自动解压与图片预览。 `Windows`
 #### [文件管理](lists/system.md#文件管理)
 
-- [rustyfiles](https://github.com/gelenmedya/rustyfiles) - 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、把压缩包当文件夹浏览与快速预览。 `Windows` `macOS` `MIT`
 - [Files](https://github.com/files-community/Files) - Windows 现代化文件管理器，支持标签页、多窗格与云盘集成。 `Windows` `MIT`
 - [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - 现代化的开源文件管理器，支持标签、分屏与扩展。 `跨平台` `GPL-3.0`
+- [rustyfiles](https://github.com/gelenmedya/rustyfiles) - 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、把压缩包当文件夹浏览与快速预览。 `Windows` `macOS` `MIT`
 - [Pulse](https://github.com/jimmgreen/pulse) - Windows 文件管理器，支持多窗格与可保存工作区、索引与拼音搜索、快速预览和批量重命名。 `Windows` `Apache-2.0`
 #### [包管理器](lists/system.md#包管理器)
 
@@ -289,7 +289,6 @@
 - [Windows-Defender-Manager](https://github.com/TwoSevenOneT/Windows-Defender-Manager) - 用于停止 Windows Defender 的工具，兼容 Windows 10/11。 `Windows`
 #### [清理与卸载](lists/maintenance.md#清理与卸载)
 
-- [WindowsCleaner](https://github.com/darkmatter2048/WindowsCleaner) - Windows C 盘清理工具，扫描并清理系统垃圾与缓存文件以释放磁盘空间。 `Windows` `CC BY-NC-SA 4.0`
 - [Czkawka](https://github.com/qarmin/czkawka) - 多功能文件清理工具。 `跨平台` `MIT`
 - [Bulk-Crap-Uninstaller/BCUninstaller](https://github.com/Klocman/Bulk-Crap-Uninstaller) - 支持批量卸载应用程序。 `Windows` `Apache-2.0`
 - [Dism++](https://github.com/Chuyu-Team/Dism-Multi-language) - 基于 DISM 的 Windows 系统优化与清理工具。 `Windows` `MIT`
@@ -297,6 +296,7 @@
 - [FluentCleaner](https://github.com/builtbybel/FluentCleaner) - 基于 WinUI 3 的 Windows 系统清理工具（支持终端控制和多数据库）。 `Windows` `MIT`
 - [BleachBit](https://github.com/bleachbit/bleachbit) - 跨平台系统清理与磁盘空间释放工具。 `跨平台` `GPL-3.0`
 - [MangoDisk](https://github.com/harry0703/MangoDisk) - 以安全为首要考量的磁盘清理与磁盘空间分析工具。 `跨平台` `GPL-3.0`
+- [WindowsCleaner](https://github.com/darkmatter2048/WindowsCleaner) - Windows C 盘清理工具，扫描并清理系统垃圾与缓存文件以释放磁盘空间。 `Windows` `CC BY-NC-SA 4.0`
 - [WindirStat](https://github.com/windirstat/windirstat) - 磁盘空间使用统计查看与清理工具。 `Windows` `GPL-2.0`
 - [Kudu](https://github.com/AdventDevInc/kudu) - Windows、macOS 与 Linux 系统清理与扫描工具。 `跨平台` `MIT`
 - [LightC](https://github.com/Chunyu33/light-c) - C 盘清理工具，快速定位并删除冗余文件。 `Windows` `Source-Available`
@@ -320,7 +320,6 @@
 
 #### [通用下载器](lists/download.md#通用下载器)
 
-- [Prism](https://github.com/FortoGraphy/prism-download-manager) - 基于 Rust 与 Tauri 的跨平台多线程下载管理器，支持浏览器接管、视频与音频下载、BitTorrent 与断点续传。 `跨平台` `MIT`
 - [Motrix](https://github.com/agalwood/Motrix) - 基于 aria2 的多线程下载器，支持 HTTP/FTP/BT 与磁力链。 `跨平台` `MIT`
 - [Gopeed](https://github.com/GopeedLab/gopeed) - Go 编写的跨平台下载器，支持 HTTP/BT/磁力链与扩展。 `跨平台` `GPL-3.0`
 - [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) - 全协议下载器，支持 HTTP/BT/FTP/M3U8/DASH/eD2k 及 YouTube/B站/GitHub/HF 解析。 `跨平台` `GPL-3.0`
@@ -329,6 +328,7 @@
 - [Rayburst](https://github.com/AnInsomniacy/rayburst) - 全功能下载管理器。 `跨平台` `MIT`
 - [FluxDown](https://github.com/zerx-lab/FluxDown) - Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent/磁力链/HLS/DASH。 `跨平台` `AGPL-3.0`
 - [Plexo](https://github.com/anmolkapil/plexo) - 通过合并多个网络连接并行加速下载的下载器。 `跨平台` `MIT`
+- [Prism](https://github.com/FortoGraphy/prism-download-manager) - 基于 Rust 与 Tauri 的跨平台多线程下载管理器，支持浏览器接管、视频与音频下载、BitTorrent 与断点续传。 `跨平台` `MIT`
 - [Varia](https://github.com/giantpinkrobots/varia) - aria2 与 yt-dlp 的图形前端下载管理器，支持普通文件、BT 种子与视频/音频流下载。 `跨平台` `MPL-2.0`
 - [Hydra](https://github.com/ja7ad/hydra) - 跨平台下载管理器，通过多连接与多镜像分片加速下载，支持 HTTP/FTP/Metalink 并提供命令行、TUI 与桌面 GUI。 `跨平台` `GPL-3.0`
 - [SwiftDL](https://github.com/harshsinghsv/swiftdl) - 用 Rust 与 Tauri 编写的跨平台下载管理器，支持多连接分片、断点续传与浏览器扩展。 `跨平台` `MIT`
@@ -489,12 +489,12 @@
 - [Potplayer](https://potplayer.daum.net/) - Windows 视频播放器，支持硬件解码与多种字幕格式。 `Windows`
 #### [视频剪辑与转码](lists/video-live.md#视频剪辑与转码)
 
-- [FilmCraft](https://github.com/storytold/filmcraft) - 纯 Rust 编写的开源非线性视频剪辑器，集剪辑、调色与音频处理于一体。 `跨平台` `MIT OR Apache-2.0`
 - [OpenCut](https://github.com/OpenCut-app/OpenCut) - 跨平台开源视频剪辑器。 `跨平台` `MIT`
 - [LosslessCut](https://github.com/mifi/lossless-cut) - 跨平台无损视频剪辑工具。 `跨平台` `GPL-2.0`
 - [HandBrake](https://github.com/HandBrake/HandBrake) - 跨平台视频转码软件。 `跨平台` `GPL-2.0`
 - [Concat](https://github.com/jub0t/concat) - 本地优先的跨平台视频剪辑器，支持通过 JSON-RPC API 与 MCP 脚本化操作。 `跨平台` `AGPL-3.0`
 - [Video2X](https://github.com/k4yt3x/video2x) - 基于机器学习的视频超分辨率与帧插值工具，支持视频/图片放大与补帧。 `跨平台` `AGPL-3.0`
+- [FilmCraft](https://github.com/storytold/filmcraft) - 纯 Rust 编写的开源非线性视频剪辑器，集剪辑、调色与音频处理于一体。 `跨平台` `MIT OR Apache-2.0`
 - [CompressO](https://github.com/codeforreal1/compressO) - 基于 FFmpeg 的离线视频与图片压缩工具，支持批量压缩与字幕嵌入。 `跨平台` `AGPL-3.0`
 #### [直播](lists/video-live.md#直播)
 
@@ -566,7 +566,6 @@
 - [pdfgear](https://www.pdfgear.com/zh/) - 免费 PDF 阅读与编辑器。 `跨平台`
 #### [笔记与 Markdown](lists/documents.md#笔记与-markdown)
 
-- [NextTodo](https://github.com/JunieXD/NextTodo) - 以先后关系为核心的待办应用，聚焦当下可做的事项，支持自行部署与多端同步。 `跨平台` `MIT`
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) - 本地优先的开源协作工作区，集文档、表格、看板与 AI 于一体。 `跨平台` `AGPL-3.0`
 - [MarkText](https://github.com/marktext/marktext) - 简洁的 Markdown 编辑器，支持实时预览与导出。 `跨平台` `MIT`
 - [Joplin](https://github.com/laurent22/joplin) - 跨平台开源笔记与待办应用。 `跨平台` `AGPL-3.0`
@@ -574,6 +573,7 @@
 - [Quiet.md](https://github.com/s1dashu/quiet-md) - 本地优先的跨平台笔记应用，使用 Rust + GPUI 原生绘制，笔记以飞书 DocxXML 格式存储。 `跨平台` `MIT`
 - [MarkFlowy](https://github.com/drl990114/MarkFlowy) - 本地优先的跨平台 Markdown 编辑器，支持 WYSIWYG 所见即所得与源码双模式编辑，内置 AI 助手与多格式导出。 `跨平台` `AGPL-3.0`
 - [Tinta](https://github.com/oipoistar/tinta) - 轻量的 Windows Markdown 阅读与编辑器，原生 C++ 与 Direct2D 渲染，支持目录导航、标签页、Mermaid 图表与 HTML/PDF/DOCX 导出。 `Windows` `MIT`
+- [NextTodo](https://github.com/JunieXD/NextTodo) - 以先后关系为核心的待办应用，聚焦当下可做的事项，支持自行部署与多端同步。 `跨平台` `MIT`
 - [Glim](https://github.com/glimapp/glim) - macOS 文件查看器，支持 Markdown、源代码、Git 差异、PDF 与电子书阅读。 `macOS` `MIT`
 - [Vellora](https://github.com/mirad-tech/vellora) - Windows Markdown 阅读与编辑器，支持渲染预览、源码模式、目录导航与搜索替换。 `Windows` `MIT`
 - [Typora](https://typora.io/) - 跨平台 Markdown 编辑器，所见即所得。 `跨平台`

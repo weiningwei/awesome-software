@@ -14,16 +14,16 @@
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
-| [rustyfiles](https://github.com/gelenmedya/rustyfiles) | ![GitHub Repo stars](https://img.shields.io/github/stars/gelenmedya/rustyfiles?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/gelenmedya/rustyfiles?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--04-1a7f37) | 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、把压缩包当文件夹浏览与快速预览。 `Windows` `macOS` `MIT` |
 | [Files](https://github.com/files-community/Files) | ![GitHub Repo stars](https://img.shields.io/github/stars/files-community/Files?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/files-community/Files?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--10--11-1a7f37) | Windows 现代化文件管理器，支持标签页、多窗格与云盘集成。 `Windows` `MIT` |
 | [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) | ![GitHub Repo stars](https://img.shields.io/github/stars/aleksey-hoffman/sigma-file-manager?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/aleksey-hoffman/sigma-file-manager?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--25-1a7f37) | 现代化的开源文件管理器，支持标签、分屏与扩展。 `跨平台` `GPL-3.0` |
+| [rustyfiles](https://github.com/gelenmedya/rustyfiles) | ![GitHub Repo stars](https://img.shields.io/github/stars/gelenmedya/rustyfiles?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/gelenmedya/rustyfiles?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--04-1a7f37) | 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、把压缩包当文件夹浏览与快速预览。 `Windows` `macOS` `MIT` |
 | [Pulse](https://github.com/jimmgreen/pulse) | ![GitHub Repo stars](https://img.shields.io/github/stars/jimmgreen/pulse?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/jimmgreen/pulse?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--28-1a7f37) | Windows 文件管理器，支持多窗格与可保存工作区、索引与拼音搜索、快速预览和批量重命名。 `Windows` `Apache-2.0` |
 
 ## 包管理器
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
-| [mise](https://github.com/jdx/mise) | ![GitHub Repo stars](https://img.shields.io/github/stars/jdx/mise?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/jdx/mise?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--03-1a7f37) | 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT` |
+| [mise](https://github.com/jdx/mise) | ![GitHub Repo stars](https://img.shields.io/github/stars/jdx/mise?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/jdx/mise?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--04-1a7f37) | 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT` |
 | [UniGetUI](https://github.com/marticliment/UniGetUI) | ![GitHub Repo stars](https://img.shields.io/github/stars/marticliment/UniGetUI?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/marticliment/UniGetUI?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--02-1a7f37) | 统一管理 winget/Chocolatey/Scoop 等多种包管理器的图形界面。 `Windows` `MIT` |
 | [WinGet](https://github.com/microsoft/winget-cli) | ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/winget-cli?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/microsoft/winget-cli?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--09--21-1a7f37) | 微软官方 Windows 包管理器。 `Windows` `MIT` |
 | [Scoop](https://github.com/ScoopInstaller/Scoop) | ![GitHub Repo stars](https://img.shields.io/github/stars/ScoopInstaller/Scoop?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/ScoopInstaller/Scoop?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--09--30-1a7f37) | Windows 命令行包管理器，免管理员权限安装开发工具。 `Windows` `Unlicense OR MIT` |
@@ -36,7 +36,7 @@
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
-| [Ventoy](https://github.com/ventoy/Ventoy) | ![GitHub Repo stars](https://img.shields.io/github/stars/ventoy/Ventoy?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/ventoy/Ventoy?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--10--09-1a7f37) | 启动盘制作，无需格式化。 `跨平台` `GPL-3.0` |
+| [Ventoy](https://github.com/ventoy/Ventoy) | ![GitHub Repo stars](https://img.shields.io/github/stars/ventoy/Ventoy?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/ventoy/Ventoy?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--04-1a7f37) | 启动盘制作，无需格式化。 `跨平台` `GPL-3.0` |
 | [Rufus](https://github.com/pbatard/rufus) | ![GitHub Repo stars](https://img.shields.io/github/stars/pbatard/rufus?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/pbatard/rufus?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--17-1a7f37) | 制作 Windows 与 Linux 启动 U 盘。 `Windows` `GPL-3.0` |
 | [Etcher](https://github.com/balena-io/etcher) | ![GitHub Repo stars](https://img.shields.io/github/stars/balena-io/etcher?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/balena-io/etcher?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--10--22-1a7f37) | 跨平台镜像写入工具，用于制作启动盘。 `跨平台` `Apache-2.0` |
 
