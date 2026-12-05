@@ -25,6 +25,7 @@
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
+| [NextTodo](https://github.com/JunieXD/NextTodo) | ![GitHub Repo stars](https://img.shields.io/github/stars/JunieXD/NextTodo?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/JunieXD/NextTodo?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--01-1a7f37) | 以先后关系为核心的待办应用，聚焦当下可做的事项，支持自行部署与多端同步。 `跨平台` `MIT` |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | ![GitHub Repo stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/AppFlowy-IO/AppFlowy?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--15-1a7f37) | 本地优先的开源协作工作区，集文档、表格、看板与 AI 于一体。 `跨平台` `AGPL-3.0` |
 | [MarkText](https://github.com/marktext/marktext) | ![GitHub Repo stars](https://img.shields.io/github/stars/marktext/marktext?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/marktext/marktext?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--01-1a7f37) | 简洁的 Markdown 编辑器，支持实时预览与导出。 `跨平台` `MIT` |
 | [Joplin](https://github.com/laurent22/joplin) | ![GitHub Repo stars](https://img.shields.io/github/stars/laurent22/joplin?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/laurent22/joplin?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--19-1a7f37) | 跨平台开源笔记与待办应用。 `跨平台` `AGPL-3.0` |
