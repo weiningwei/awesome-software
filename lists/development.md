@@ -2,12 +2,6 @@
 
 [返回首页](../README.md#开发工具)
 
-| 软件 | Stars | 版本 | 发布日期 | 简介 |
-| --- | --- | --- | --- | --- |
-| [Pake](https://github.com/tw93/Pake) | ![GitHub Repo stars](https://img.shields.io/github/stars/tw93/Pake?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/tw93/Pake?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--23-1a7f37) | 网页生成轻量桌面应用。 `Windows` `GPL-3.0` |
-| [DevToys](https://github.com/DevToys-app/DevToys) | ![GitHub Repo stars](https://img.shields.io/github/stars/DevToys-app/DevToys?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/DevToys-app/DevToys?label=&style=flat) | ![Date](https://img.shields.io/badge/2023--07--25-1a7f37) | 面向开发者的实用工具合集，内置 JSON/YAML 转换、编码解码、格式化、哈希生成等 30 余种小工具。 `跨平台` `MIT` |
-| [Kiri (libracoder)](https://github.com/libracoder/kiri) | ![GitHub Repo stars](https://img.shields.io/github/stars/libracoder/kiri?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/libracoder/kiri?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--30-1a7f37) | 轻量容器运行时，可作为 Docker Desktop 与 OrbStack 的替代，兼容 docker CLI、Compose 与 buildx 并自带图形界面。 `跨平台` `Apache-2.0` |
-
 ## 编辑器
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
@@ -88,3 +82,11 @@
 | [WinMerge](https://github.com/WinMerge/winmerge) | ![GitHub Repo stars](https://img.shields.io/github/stars/WinMerge/winmerge?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/WinMerge/winmerge?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--27-1a7f37) | Windows 文件与目录对比、合并工具。 `Windows` `GPL-2.0` |
 | [meld](https://meldmerge.org/) |  |  |  | 可视化文件与目录对比工具，支持三向合并。 `跨平台` |
 | [Beyond Compare](https://www.scootersoftware.com/) |  |  |  | 跨平台文件与目录对比工具。 `跨平台` |
+
+## 开发辅助
+
+| 软件 | Stars | 版本 | 发布日期 | 简介 |
+| --- | --- | --- | --- | --- |
+| [Pake](https://github.com/tw93/Pake) | ![GitHub Repo stars](https://img.shields.io/github/stars/tw93/Pake?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/tw93/Pake?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--23-1a7f37) | 网页生成轻量桌面应用。 `Windows` `GPL-3.0` |
+| [DevToys](https://github.com/DevToys-app/DevToys) | ![GitHub Repo stars](https://img.shields.io/github/stars/DevToys-app/DevToys?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/DevToys-app/DevToys?label=&style=flat) | ![Date](https://img.shields.io/badge/2023--07--25-1a7f37) | 面向开发者的实用工具合集，内置 JSON/YAML 转换、编码解码、格式化、哈希生成等 30 余种小工具。 `跨平台` `MIT` |
+| [Kiri (libracoder)](https://github.com/libracoder/kiri) | ![GitHub Repo stars](https://img.shields.io/github/stars/libracoder/kiri?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/libracoder/kiri?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--30-1a7f37) | 轻量容器运行时，可作为 Docker Desktop 与 OrbStack 的替代，兼容 docker CLI、Compose 与 buildx 并自带图形界面。 `跨平台` `Apache-2.0` |

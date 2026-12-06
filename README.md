@@ -56,6 +56,7 @@
   - [API 测试](#api-测试)
   - [数据库](#数据库)
   - [代码对比](#代码对比)
+  - [开发辅助](#开发辅助)
 - [字体](#字体)
 - [AI 工具](#ai-工具)
   - [聊天与助手](#聊天与助手)
@@ -357,9 +358,6 @@
 
 [↑ 回到目录](#分类)
 
-- [Pake](https://github.com/tw93/Pake) - 网页生成轻量桌面应用。 `Windows` `GPL-3.0`
-- [DevToys](https://github.com/DevToys-app/DevToys) - 面向开发者的实用工具合集，内置 JSON/YAML 转换、编码解码、格式化、哈希生成等 30 余种小工具。 `跨平台` `MIT`
-- [Kiri (libracoder)](https://github.com/libracoder/kiri) - 轻量容器运行时，可作为 Docker Desktop 与 OrbStack 的替代，兼容 docker CLI、Compose 与 buildx 并自带图形界面。 `跨平台` `Apache-2.0`
 #### [编辑器](lists/development.md#编辑器)
 
 - [VSCode](https://github.com/microsoft/vscode) - 微软跨平台代码编辑器。 `跨平台` `MIT`
@@ -423,6 +421,11 @@
 - [WinMerge](https://github.com/WinMerge/winmerge) - Windows 文件与目录对比、合并工具。 `Windows` `GPL-2.0`
 - [meld](https://meldmerge.org/) - 可视化文件与目录对比工具，支持三向合并。 `跨平台`
 - [Beyond Compare](https://www.scootersoftware.com/) - 跨平台文件与目录对比工具。 `跨平台`
+#### [开发辅助](lists/development.md#开发辅助)
+
+- [Pake](https://github.com/tw93/Pake) - 网页生成轻量桌面应用。 `Windows` `GPL-3.0`
+- [DevToys](https://github.com/DevToys-app/DevToys) - 面向开发者的实用工具合集，内置 JSON/YAML 转换、编码解码、格式化、哈希生成等 30 余种小工具。 `跨平台` `MIT`
+- [Kiri (libracoder)](https://github.com/libracoder/kiri) - 轻量容器运行时，可作为 Docker Desktop 与 OrbStack 的替代，兼容 docker CLI、Compose 与 buildx 并自带图形界面。 `跨平台` `Apache-2.0`
 
 ### [字体](lists/fonts.md)
 
