@@ -2,6 +2,8 @@
 
 [返回首页](../README.md#网络代理)
 
+## 代理客户端
+
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
 | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) | ![GitHub Repo stars](https://img.shields.io/github/stars/clash-verge-rev/clash-verge-rev?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/clash-verge-rev/clash-verge-rev?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--03-1a7f37) | 基于 mihomo 内核的跨平台代理客户端，支持系统代理、TUN 模式与规则管理。 `跨平台` `GPL-3.0` |
@@ -15,3 +17,11 @@
 | [ClashMi](https://github.com/KaringX/clashmi) | ![GitHub Repo stars](https://img.shields.io/github/stars/KaringX/clashmi?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/KaringX/clashmi?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--22-1a7f37) | 基于 mihomo 内核的跨平台 Clash 客户端，覆盖 Windows、macOS、Linux、Android 与 iOS。 `跨平台` `Android` `GPL-3.0` |
 | [GUI.for.Clash](https://github.com/GUI-for-Cores/GUI.for.Clash) | ![GitHub Repo stars](https://img.shields.io/github/stars/GUI-for-Cores/GUI.for.Clash?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/GUI-for-Cores/GUI.for.Clash?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--10-1a7f37) | 基于 Wails 与 Vue 3 的 mihomo 图形客户端，支持插件与自定义规则配置。 `跨平台` `GPL-3.0` |
 | [Pandora Box](https://github.com/snakem982/Pandora-Box) | ![GitHub Repo stars](https://img.shields.io/github/stars/snakem982/Pandora-Box?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/snakem982/Pandora-Box?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--09-1a7f37) | 基于 mihomo 内核的跨平台代理客户端，支持订阅管理、配置切换与系统代理。 `跨平台` `GPL-3.0` |
+
+## 网络加速
+
+| 软件 | Stars | 版本 | 发布日期 | 简介 |
+| --- | --- | --- | --- | --- |
+| [Watt Toolkit](https://github.com/BeyondDimension/SteamTools) | ![GitHub Repo stars](https://img.shields.io/github/stars/BeyondDimension/SteamTools?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/BeyondDimension/SteamTools?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--23-1a7f37) | 开源跨平台工具箱，可加速 Steam 社区与 GitHub 等服务的访问。 `跨平台` `GPL-3.0` |
+| [Xget](https://github.com/xixu-me/Xget) | ![GitHub Repo stars](https://img.shields.io/github/stars/xixu-me/Xget?label=&style=flat) |  |  | 面向 GitHub 等开发者资源的下载加速代理。 `跨平台` `AGPL-3.0` |
+| [fetch-github-hosts](https://github.com/Licoy/fetch-github-hosts) | ![GitHub Repo stars](https://img.shields.io/github/stars/Licoy/fetch-github-hosts?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/Licoy/fetch-github-hosts?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--08--26-1a7f37) | 同步 GitHub hosts 的工具，支持图形界面与命令行。 `跨平台` `GPL-3.0` |

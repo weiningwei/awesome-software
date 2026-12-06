@@ -35,11 +35,3 @@
 | [BILIBILIAS](https://github.com/1250422131/bilibilias) | ![GitHub Repo stars](https://img.shields.io/github/stars/1250422131/bilibilias?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/1250422131/bilibilias?label=&style=flat) | ![Date](https://img.shields.io/badge/2025--11--16-1a7f37) | 哔哩哔哩视频解析工具。 `Android` |
 | [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf) | ![GitHub Repo stars](https://img.shields.io/github/stars/database64128/youtube-dl-wpf?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/database64128/youtube-dl-wpf?label=&style=flat) | ![Date](https://img.shields.io/badge/2025--10--06-1a7f37) | youtube-dl 与 yt-dlp 的 WPF 图形界面。 `Windows` `GPL-3.0` |
 | [Vividl](https://github.com/Bluegrams/Vividl) | ![GitHub Repo stars](https://img.shields.io/github/stars/Bluegrams/Vividl?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/Bluegrams/Vividl?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--03--07-1a7f37) | yt-dlp 的 Windows 图形界面。 `Windows` `BSD-3-Clause` |
-
-## 网络加速
-
-| 软件 | Stars | 版本 | 发布日期 | 简介 |
-| --- | --- | --- | --- | --- |
-| [Watt Toolkit](https://github.com/BeyondDimension/SteamTools) | ![GitHub Repo stars](https://img.shields.io/github/stars/BeyondDimension/SteamTools?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/BeyondDimension/SteamTools?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--23-1a7f37) | 开源跨平台工具箱，可加速 Steam 社区与 GitHub 等服务的访问。 `跨平台` `GPL-3.0` |
-| [Xget](https://github.com/xixu-me/Xget) | ![GitHub Repo stars](https://img.shields.io/github/stars/xixu-me/Xget?label=&style=flat) |  |  | 面向 GitHub 等开发者资源的下载加速代理。 `跨平台` `AGPL-3.0` |
-| [fetch-github-hosts](https://github.com/Licoy/fetch-github-hosts) | ![GitHub Repo stars](https://img.shields.io/github/stars/Licoy/fetch-github-hosts?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/Licoy/fetch-github-hosts?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--08--26-1a7f37) | 同步 GitHub hosts 的工具，支持图形界面与命令行。 `跨平台` `GPL-3.0` |

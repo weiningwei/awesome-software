@@ -27,6 +27,8 @@
 - [局域网传输](#局域网传输)
 - [远程桌面](#远程桌面)
 - [网络代理](#网络代理)
+  - [代理客户端](#代理客户端)
+  - [网络加速](#网络加速)
 - [桌面与输入](#桌面与输入)
   - [桌面美化](#桌面美化)
   - [窗口与桌面工具](#窗口与桌面工具)
@@ -48,7 +50,6 @@
 - [下载](#下载)
   - [通用下载器](#通用下载器)
   - [视频与流媒体下载](#视频与流媒体下载)
-  - [网络加速](#网络加速)
 - [开发工具](#开发工具)
   - [编辑器](#编辑器)
   - [终端与 SSH](#终端与-ssh)
@@ -162,6 +163,8 @@
 
 [↑ 回到目录](#分类)
 
+#### [代理客户端](lists/network-proxy.md#代理客户端)
+
 - [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) - 基于 mihomo 内核的跨平台代理客户端，支持系统代理、TUN 模式与规则管理。 `跨平台` `GPL-3.0`
 - [v2rayN](https://github.com/2dust/v2rayN) - 支持 Xray、sing-box 等内核的跨平台代理客户端。 `跨平台` `GPL-3.0`
 - [FlClash](https://github.com/chen08209/FlClash) - 基于 Clash Meta 的跨平台代理客户端，支持 Windows、macOS、Linux 与 Android。 `跨平台` `Android` `GPL-3.0`
@@ -173,6 +176,11 @@
 - [ClashMi](https://github.com/KaringX/clashmi) - 基于 mihomo 内核的跨平台 Clash 客户端，覆盖 Windows、macOS、Linux、Android 与 iOS。 `跨平台` `Android` `GPL-3.0`
 - [GUI.for.Clash](https://github.com/GUI-for-Cores/GUI.for.Clash) - 基于 Wails 与 Vue 3 的 mihomo 图形客户端，支持插件与自定义规则配置。 `跨平台` `GPL-3.0`
 - [Pandora Box](https://github.com/snakem982/Pandora-Box) - 基于 mihomo 内核的跨平台代理客户端，支持订阅管理、配置切换与系统代理。 `跨平台` `GPL-3.0`
+#### [网络加速](lists/network-proxy.md#网络加速)
+
+- [Watt Toolkit](https://github.com/BeyondDimension/SteamTools) - 开源跨平台工具箱，可加速 Steam 社区与 GitHub 等服务的访问。 `跨平台` `GPL-3.0`
+- [Xget](https://github.com/xixu-me/Xget) - 面向 GitHub 等开发者资源的下载加速代理。 `跨平台` `AGPL-3.0`
+- [fetch-github-hosts](https://github.com/Licoy/fetch-github-hosts) - 同步 GitHub hosts 的工具，支持图形界面与命令行。 `跨平台` `GPL-3.0`
 
 ### [桌面与输入](lists/desktop-input.md)
 
@@ -348,11 +356,6 @@
 - [BILIBILIAS](https://github.com/1250422131/bilibilias) - 哔哩哔哩视频解析工具。 `Android`
 - [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf) - youtube-dl 与 yt-dlp 的 WPF 图形界面。 `Windows` `GPL-3.0`
 - [Vividl](https://github.com/Bluegrams/Vividl) - yt-dlp 的 Windows 图形界面。 `Windows` `BSD-3-Clause`
-#### [网络加速](lists/download.md#网络加速)
-
-- [Watt Toolkit](https://github.com/BeyondDimension/SteamTools) - 开源跨平台工具箱，可加速 Steam 社区与 GitHub 等服务的访问。 `跨平台` `GPL-3.0`
-- [Xget](https://github.com/xixu-me/Xget) - 面向 GitHub 等开发者资源的下载加速代理。 `跨平台` `AGPL-3.0`
-- [fetch-github-hosts](https://github.com/Licoy/fetch-github-hosts) - 同步 GitHub hosts 的工具，支持图形界面与命令行。 `跨平台` `GPL-3.0`
 
 ### [开发工具](lists/development.md)
 
