@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-05 10:48:00 UTC。
 
-按功能整理的软件与字体清单，共收录 351 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 352 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -113,6 +113,7 @@
 
 [↑ 回到目录](#分类)
 
+- [Tools3000](https://github.com/yuan278501381/Tools3000) - 原生 C++/Rust 编写的 Windows 效率工具箱，以即时文件与内容搜索为核心，另含剪贴板历史、窗口管理、离线 OCR、录屏与鼠标手势等。 `Windows` `GPL-3.0`
 - [Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) - 快速文件搜索和应用启动工具。 `Windows` `MIT`
 - [Rubick](https://github.com/rubickCenter/rubick) - 基于 Electron 的插件化效率工具箱。 `跨平台` `MIT`
 - [GeekDesk](https://github.com/BookerLiu/GeekDesk) - 桌面快速启动工具。 `Windows` `Apache-2.0`

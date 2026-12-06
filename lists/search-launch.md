@@ -4,6 +4,7 @@
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
+| [Tools3000](https://github.com/yuan278501381/Tools3000) | ![GitHub Repo stars](https://img.shields.io/github/stars/yuan278501381/Tools3000?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/yuan278501381/Tools3000?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--05-1a7f37) | 原生 C++/Rust 编写的 Windows 效率工具箱，以即时文件与内容搜索为核心，另含剪贴板历史、窗口管理、离线 OCR、录屏与鼠标手势等。 `Windows` `GPL-3.0` |
 | [Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | ![GitHub Repo stars](https://img.shields.io/github/stars/Flow-Launcher/Flow.Launcher?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/Flow-Launcher/Flow.Launcher?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--09--20-1a7f37) | 快速文件搜索和应用启动工具。 `Windows` `MIT` |
 | [Rubick](https://github.com/rubickCenter/rubick) | ![GitHub Repo stars](https://img.shields.io/github/stars/rubickCenter/rubick?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/rubickCenter/rubick?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--01--14-1a7f37) | 基于 Electron 的插件化效率工具箱。 `跨平台` `MIT` |
 | [GeekDesk](https://github.com/BookerLiu/GeekDesk) | ![GitHub Repo stars](https://img.shields.io/github/stars/BookerLiu/GeekDesk?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/BookerLiu/GeekDesk?label=&style=flat) | ![Date](https://img.shields.io/badge/2025--03--10-1a7f37) | 桌面快速启动工具。 `Windows` `Apache-2.0` |
