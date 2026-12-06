@@ -36,7 +36,7 @@
 - [系统工具](#系统工具)
   - [压缩与解压](#压缩与解压)
   - [文件管理](#文件管理)
-  - [包管理器](#包管理器)
+  - [包管理与应用商店](#包管理与应用商店)
   - [启动盘制作](#启动盘制作)
   - [激活](#激活)
   - [安卓应用运行](#安卓应用运行)
@@ -238,7 +238,7 @@
 - [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - 现代化的开源文件管理器，支持标签、分屏与扩展。 `跨平台` `GPL-3.0`
 - [rustyfiles](https://github.com/gelenmedya/rustyfiles) - 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、把压缩包当文件夹浏览与快速预览。 `Windows` `macOS` `MIT`
 - [Pulse](https://github.com/jimmgreen/pulse) - Windows 文件管理器，支持多窗格与可保存工作区、索引与拼音搜索、快速预览和批量重命名。 `Windows` `Apache-2.0`
-#### [包管理器](lists/system.md#包管理器)
+#### [包管理与应用商店](lists/system.md#包管理与应用商店)
 
 - [mise](https://github.com/jdx/mise) - 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT`
 - [UniGetUI](https://github.com/marticliment/UniGetUI) - 统一管理 winget/Chocolatey/Scoop 等多种包管理器的图形界面。 `Windows` `MIT`

@@ -19,7 +19,7 @@
 | [rustyfiles](https://github.com/gelenmedya/rustyfiles) | ![GitHub Repo stars](https://img.shields.io/github/stars/gelenmedya/rustyfiles?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/gelenmedya/rustyfiles?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--04-1a7f37) | 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、把压缩包当文件夹浏览与快速预览。 `Windows` `macOS` `MIT` |
 | [Pulse](https://github.com/jimmgreen/pulse) | ![GitHub Repo stars](https://img.shields.io/github/stars/jimmgreen/pulse?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/jimmgreen/pulse?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--28-1a7f37) | Windows 文件管理器，支持多窗格与可保存工作区、索引与拼音搜索、快速预览和批量重命名。 `Windows` `Apache-2.0` |
 
-## 包管理器
+## 包管理与应用商店
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
