@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-06 10:28:05 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-07 11:38:48 UTC。
 
 按功能整理的软件与字体清单，共收录 352 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
@@ -86,9 +86,9 @@
 - [eSearch](https://github.com/xushengfeng/eSearch) - 截屏、离线 OCR 与以图搜图工具。 `Windows` `GPL-3.0`
 - [pear-rec](https://github.com/027xiguapi/pear-rec) - 截屏、录屏和录音软件。 `跨平台` `Apache-2.0`
 - [SnowAir](https://github.com/CM-idea/SnowAir) - 轻量的 Windows 截图与标注工具，支持长截图、录屏、贴图、OCR 与翻译。 `Windows` `Apache-2.0`
+- [sniplite](https://github.com/MrTangLuyao/sniplite) - 核心用汇编编写的轻量截图与贴图工具，支持长截图与 OCR。 `Windows` `MIT`
 - [jietuba](https://github.com/1003129155/jietuba) - Windows 截图工具，支持长截图、标注、OCR、翻译、钉图、GIF 录制与剪贴板历史。 `Windows` `MIT`
 - [Kiri (yuxino)](https://github.com/yuxino/Kiri) - 跨平台截图与录屏工具，内置标注编辑与本地 OCR 文字识别。 `跨平台` `MIT`
-- [sniplite](https://github.com/MrTangLuyao/sniplite) - 核心用汇编编写的轻量截图与贴图工具，支持长截图与 OCR。 `Windows` `MIT`
 - [PixWit](https://github.com/yun-cun-li/PixWit) - 截图、录屏与简易视频剪辑工具，支持贴图、标注、OCR 与 GIF 转换。 `Windows` `GPL-3.0`
 - [SnapCut（简截）](https://github.com/jiuwanzi-hui/Screenshot) - Windows 与 macOS 截图工作台，支持框选截图、长截图、区域录屏、钉图取色、标注、OCR 与翻译。 `跨平台` `非商业许可`
 - [QuickShot](https://github.com/cclank/quickshot) - 本地截图工具，支持悬停选取窗口、标注、美化与图片拼接。 `跨平台` `GPL-3.0`
@@ -130,7 +130,6 @@
 
 [↑ 回到目录](#分类)
 
-- [VoiceStudio](https://github.com/debpalash/VoiceStudio) - 本地语音平台，支持声音克隆、语音合成、视频配音、听写与转写。 `跨平台` `AGPL-3.0`
 - [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) - 离线 OCR 工具，支持截图识别与批量处理。 `跨平台` `MIT`
 - [Buzz](https://github.com/chidiwilliams/buzz) - 离线转录和翻译音频。 `跨平台` `MIT`
 - [Pot](https://github.com/pot-app/pot-desktop) - 划词翻译与 OCR 工具，支持多种翻译接口。 `跨平台` `GPL-3.0`
@@ -140,6 +139,7 @@
 - [SmartSub](https://github.com/buxuku/SmartSub) - 基于本地 Whisper / FunASR 等模型的离线语音转字幕工具，支持字幕翻译、AI 配音与声音克隆、字幕烧录。 `跨平台` `MIT`
 - [OpenLess](https://github.com/Open-Less/openless) - 按住快捷键说话，松开后将 AI 润色的语音转写结果输入到当前应用。 `跨平台` `AGPL-3.0`
 - [TTime](https://github.com/InkTimeRecord/TTime) - 截图、划词、文字识别、AI、翻译软件。 `Windows` `Apache-2.0`
+- [VoiceStudio](https://github.com/debpalash/VoiceStudio) - 本地语音平台，支持声音克隆、语音合成、视频配音、听写与转写。 `跨平台` `AGPL-3.0`
 
 ### [局域网传输](lists/local-transfer.md)
 
@@ -455,8 +455,8 @@
 - [Everywhere](https://github.com/DearVa/Everywhere) - 桌面 AI 助手，可在任意应用中快速唤起。 `Windows` `AGPL-3.0`
 #### [AI 编程工具](lists/ai.md#ai-编程工具)
 
-- [CC Switch](https://github.com/farion1231/cc-switch) - 跨平台的 Claude Code、Codex 等 AI 编程工具配置与切换管理器。 `跨平台` `MIT`
 - [Orca](https://github.com/stablyai/orca) - 跨平台 AI 编程代理编排桌面应用，支持 Codex、Claude Code、OpenCode 等多代理并行运行于独立 Worktree。 `跨平台` `MIT`
+- [CC Switch](https://github.com/farion1231/cc-switch) - 跨平台的 Claude Code、Codex 等 AI 编程工具配置与切换管理器。 `跨平台` `MIT`
 - [T3 Code](https://github.com/pingdotgg/t3code) - 在本机运行并统一操控 AI 编程代理的跨平台客户端，支持 Claude Code、Codex、Cursor 等代理，可从手机继续会话与审批。 `跨平台` `MIT`
 - [herdr](https://github.com/herdrdev/herdr) - 运行在终端内的 AI 编程代理会话管理器，支持分屏、断线重连与多机连接，可托管 Claude Code、Codex 等代理。 `跨平台` `Apache-2.0`
 - [Codex++](https://github.com/BigPizzaV3/CodexPlusPlus) - 面向 OpenAI Codex / ChatGPT 桌面应用的外部启动器与管理工具，支持供应商切换、会话管理和界面增强。 `Windows` `macOS` `AGPL-3.0`
@@ -484,9 +484,9 @@
 - [MPC-BE](https://github.com/Aleksoid1978/MPC-BE) - 通用音频和视频播放器。 `Windows` `GPL-3.0`
 - [AfuseKt-release](https://github.com/AttemptD/AfuseKt-release) - AfuseKt 移动端动漫追番应用。 `Android`
 - [EasyBangumi](https://github.com/easybangumiorg/EasyBangumi) - 追番看番的 Android 客户端。 `Android` `Apache-2.0`
+- [MyDouyin](https://github.com/margbug01/MyDouyin) - 开源的抖音桌面客户端，采用原生解码播放，支持弹幕与评论。 `Windows` `macOS` `Apache-2.0`
 - [BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) - PotPlayer 哔哩哔哩插件。 `Windows`
 - [KikoPlay](https://github.com/KikoPlayProject/KikoPlay) - 全功能弹幕播放器。 `Windows` `GPL-3.0`
-- [MyDouyin](https://github.com/margbug01/MyDouyin) - 开源的抖音桌面客户端，采用原生解码播放，支持弹幕与评论。 `Windows` `macOS` `Apache-2.0`
 - [mpv-winbuild-cmake](https://github.com/shinchiro/mpv-winbuild-cmake) - mpv 播放器的 Windows 预编译构建。 `跨平台`
 - [红果短剧 TV](https://github.com/aston314/hongguo-tv-releases) - 第三方红果短剧客户端，支持 Android TV、webOS、macOS、Windows 与 Linux。 `跨平台`
 - [Transub Player](https://github.com/dlsandy/Transub-Player) - Windows 视频播放器，内置语音识别实时生成字幕，并翻译为双语对照显示。 `Windows`
