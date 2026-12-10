@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-09 14:56:57 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-10 16:56:00 UTC。
 
 按功能整理的软件与字体清单，共收录 353 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
@@ -196,8 +196,8 @@
 - [WinRust](https://github.com/Lemxy/WinRust) - 用 Rust 编写的 Windows Shell 替代方案，包含任务栏、文件管理器、NTFS 搜索、任务管理器与磁盘清理。 `Windows` `Apache-2.0`
 - [Sucrose](https://github.com/Taiizor/Sucrose) - 动态壁纸引擎，支持多种交互式动态壁纸。 `Windows` `GPL-3.0`
 - [fly-island](https://github.com/flyl1u/fly-island) - Windows 轻量灵动岛工具，可查看 AI Agent 会话与额度、接收微信与邮件提醒，并集成同步歌词、文件中转、剪贴板历史与快捷翻译。 `Windows` `GPL-3.0`
-- [KuroCat](https://github.com/chanke17/KuroCat) - 跨平台桌面宠物猫，响应键盘与数位板操作，可作为 OBS 透明叠加层。 `跨平台` `MIT`
 - [Muelle](https://github.com/crafter-station/Muelle) - 仿 macOS 风格的 Windows 11 Dock 栏，支持毛玻璃效果、图标悬停放大与精灵动画。 `Windows` `MIT`
+- [KuroCat](https://github.com/chanke17/KuroCat) - 跨平台桌面宠物猫，响应键盘与数位板操作，可作为 OBS 透明叠加层。 `跨平台` `MIT`
 - [Sam Toki Mouse Cursors](https://github.com/SamToki/Sam-Toki-Mouse-Cursors) - 适用于 Windows 的极简风格鼠标指针，包含多种指针方案。 `Windows` `CC BY-NC-SA 3.0`
 - [MiniDock](https://github.com/wang01116/MiniDock) - 轻量的 Windows 11 风格 Dock 栏，可固定应用、文件夹与网页，支持毛玻璃背景、悬停放大、窗口预览与应用组。 `Windows` `MIT`
 - [openFences](https://github.com/weiweigogo/openFrence) - 轻量级 Windows 桌面图标分组管理工具，Stardock Fences 的开源替代。 `Windows` `MIT`
@@ -276,8 +276,8 @@
 #### [系统监控](lists/maintenance.md#系统监控)
 
 - [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) - 桌面悬浮窗，显示网速、CPU 与内存占用。 `Windows`
-- [memreduct](https://github.com/henrypp/memreduct) - 内存监视和清理工具。 `Windows` `GPL-3.0`
 - [Argus](https://github.com/Ray-lea/Argus) - 使用 Rust 与 GPUI 构建的 Windows 任务管理器，提供进程、性能与资源占用的实时视图。 `Windows` `AGPL-3.0`
+- [memreduct](https://github.com/henrypp/memreduct) - 内存监视和清理工具。 `Windows` `GPL-3.0`
 - [NexBox](https://github.com/MuLiuSaMa/NexBox) - 面向 PC 玩家的性能工具箱，集成硬件与帧率监控、游戏内叠加显示、系统优化和准心等辅助功能。 `Windows` `GPL-3.0`
 - [Monit](https://github.com/fzf404/Monit) - 可自定义的 macOS 桌面小组件。 `macOS` `MIT`
 - [Voltide](https://github.com/sdparklab/Voltide) - Windows 托盘工具，显示 2.4G 无线键鼠、耳机与手柄的电量，无需安装厂商软件。 `Windows` `MIT`
