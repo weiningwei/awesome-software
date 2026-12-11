@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-10 16:56:00 UTC。
 
-按功能整理的软件与字体清单，共收录 353 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 354 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -236,6 +236,7 @@
 
 - [Files](https://github.com/files-community/Files) - Windows 现代化文件管理器，支持标签页、多窗格与云盘集成。 `Windows` `MIT`
 - [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - 现代化的开源文件管理器，支持标签、分屏与扩展。 `跨平台` `GPL-3.0`
+- [Arke](https://github.com/Koimsurai/Arke) - 用 Rust 与 GPUI 开发的 Windows 文件管理器，界面由 GPU 渲染，支持标签页、双窗格、快速预览与文件名索引搜索。 `Windows` `AGPL-3.0`
 - [rustyfiles](https://github.com/gelenmedya/rustyfiles) - 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、把压缩包当文件夹浏览与快速预览。 `Windows` `macOS` `MIT`
 - [Pulse](https://github.com/jimmgreen/pulse) - Windows 文件管理器，支持多窗格与可保存工作区、索引与拼音搜索、快速预览和批量重命名。 `Windows` `Apache-2.0`
 #### [包管理与应用商店](lists/system.md#包管理与应用商店)
