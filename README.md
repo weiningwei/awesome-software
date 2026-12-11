@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-10 16:56:00 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-11 15:33:39 UTC。
 
 按功能整理的软件与字体清单，共收录 354 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
@@ -235,8 +235,8 @@
 #### [文件管理](lists/system.md#文件管理)
 
 - [Files](https://github.com/files-community/Files) - Windows 现代化文件管理器，支持标签页、多窗格与云盘集成。 `Windows` `MIT`
-- [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - 现代化的开源文件管理器，支持标签、分屏与扩展。 `跨平台` `GPL-3.0`
 - [Arke](https://github.com/Koimsurai/Arke) - 用 Rust 与 GPUI 开发的 Windows 文件管理器，界面由 GPU 渲染，支持标签页、双窗格、快速预览与文件名索引搜索。 `Windows` `AGPL-3.0`
+- [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - 现代化的开源文件管理器，支持标签、分屏与扩展。 `跨平台` `GPL-3.0`
 - [rustyfiles](https://github.com/gelenmedya/rustyfiles) - 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、把压缩包当文件夹浏览与快速预览。 `Windows` `macOS` `MIT`
 - [Pulse](https://github.com/jimmgreen/pulse) - Windows 文件管理器，支持多窗格与可保存工作区、索引与拼音搜索、快速预览和批量重命名。 `Windows` `Apache-2.0`
 #### [包管理与应用商店](lists/system.md#包管理与应用商店)
@@ -310,8 +310,8 @@
 - [MangoDisk](https://github.com/harry0703/MangoDisk) - 以安全为首要考量的磁盘清理与磁盘空间分析工具。 `跨平台` `GPL-3.0`
 - [WindowsCleaner](https://github.com/darkmatter2048/WindowsCleaner) - Windows C 盘清理工具，扫描并清理系统垃圾与缓存文件以释放磁盘空间。 `Windows` `CC BY-NC-SA 4.0`
 - [WindirStat](https://github.com/windirstat/windirstat) - 磁盘空间使用统计查看与清理工具。 `Windows` `GPL-2.0`
-- [Kudu](https://github.com/AdventDevInc/kudu) - Windows、macOS 与 Linux 系统清理与扫描工具。 `跨平台` `MIT`
 - [LightC](https://github.com/Chunyu33/light-c) - C 盘清理工具，快速定位并删除冗余文件。 `Windows` `Source-Available`
+- [Kudu](https://github.com/AdventDevInc/kudu) - Windows、macOS 与 Linux 系统清理与扫描工具。 `跨平台` `MIT`
 - [disktree](https://github.com/tobi/disktree) - 跨平台磁盘空间分析工具，以矩形树图展示占用并支持标记后安全删除。 `跨平台` `MIT`
 - [QDirStat](https://github.com/shundhammer/qdirstat) - 基于 Qt 的磁盘空间使用统计查看工具。 `Linux` `GPL-2.0`
 - [WhoShitsOnMyC](https://github.com/Kami958/WhoShitsonMyC) - 磁盘空间变化对比轻量小工具，通过快照对比找出占用空间的文件。 `Windows` `GPL-3.0`
@@ -389,8 +389,8 @@
 - [Netcatty](https://github.com/binaricat/Netcatty) - 集 SSH 工作区、SFTP 文件管理与终端会话于一体的桌面客户端。 `跨平台` `GPL-3.0`
 - [MobaXterm-Chinese-Simplified](https://github.com/RipplePiam/MobaXterm-Chinese-Simplified) - MobaXterm 简体中文汉化版。 `Windows`
 - [Pebrel](https://github.com/Kuddev/pebrel) - AI 原生、GPU 加速的 Windows 终端模拟器，支持 SSH、持久会话与分屏。 `Windows` `GPL-3.0`
-- [Termora](https://github.com/TermoraDev/termora) - 跨平台 SSH/Telnet 终端客户端。 `跨平台` `AGPL-3.0`
 - [Motty](https://github.com/t8y2/motty) - 跨平台 SSH/SFTP 客户端，集成端口转发、VNC/RDP 连接与 AI 助手。 `跨平台` `Apache-2.0`
+- [Termora](https://github.com/TermoraDev/termora) - 跨平台 SSH/Telnet 终端客户端。 `跨平台` `AGPL-3.0`
 - [Shell360](https://github.com/nashaofu/shell360) - 跨平台 SSH 终端客户端。 `跨平台` `GPL-3.0`
 - [MobaXterm](https://mobaxterm.mobatek.net/) - Windows 远程计算终端，集成 SSH/X11/远程桌面等。 `Windows`
 #### [Git GUI](lists/development.md#git-gui)
