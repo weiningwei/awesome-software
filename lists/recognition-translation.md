@@ -4,7 +4,7 @@
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
-| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | ![GitHub Repo stars](https://img.shields.io/github/stars/debpalash/VoiceStudio?label=&style=flat) |  | ![Date](https://img.shields.io/badge/2026--12--08-1a7f37) | 本地语音平台，支持声音克隆、语音合成、视频配音、听写与转写。 `跨平台` `AGPL-3.0` |
+| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | ![GitHub Repo stars](https://img.shields.io/github/stars/debpalash/VoiceStudio?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/debpalash/VoiceStudio?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--08-1a7f37) | 本地语音平台，支持声音克隆、语音合成、视频配音、听写与转写。 `跨平台` `AGPL-3.0` |
 | [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | ![GitHub Repo stars](https://img.shields.io/github/stars/hiroi-sora/Umi-OCR?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/hiroi-sora/Umi-OCR?label=&style=flat) | ![Date](https://img.shields.io/badge/2025--03--25-1a7f37) | 离线 OCR 工具，支持截图识别与批量处理。 `跨平台` `MIT` |
 | [Buzz](https://github.com/chidiwilliams/buzz) | ![GitHub Repo stars](https://img.shields.io/github/stars/chidiwilliams/buzz?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/chidiwilliams/buzz?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--08--23-1a7f37) | 离线转录和翻译音频。 `跨平台` `MIT` |
 | [Pot](https://github.com/pot-app/pot-desktop) | ![GitHub Repo stars](https://img.shields.io/github/stars/pot-app/pot-desktop?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/pot-app/pot-desktop?label=&style=flat) | ![Date](https://img.shields.io/badge/2025--05--10-1a7f37) | 划词翻译与 OCR 工具，支持多种翻译接口。 `跨平台` `GPL-3.0` |
