@@ -21,6 +21,7 @@
 | [pdf24](https://www.pdf24.org/zh/) |  |  |  | 免费 PDF 工具箱，支持创建、编辑与转换。 `跨平台` |
 | [pdfgear](https://www.pdfgear.com/zh/) |  |  |  | 免费 PDF 阅读与编辑器。 `跨平台` |
 | [WordCraft](https://github.com/storytold/wordcraft) | ![GitHub Repo stars](https://img.shields.io/github/stars/storytold/wordcraft?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/storytold/wordcraft?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--09-1a7f37) | 纯 Rust 编写的开源文字处理软件，可直接在桌面与浏览器中使用。 `跨平台` `MIT OR Apache-2.0` |
+| [Pandoc](https://github.com/jgm/pandoc) | ![GitHub Repo stars](https://img.shields.io/github/stars/jgm/pandoc?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/jgm/pandoc?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--12-1a7f37) | 通用文档格式转换工具，可在 Markdown、HTML、LaTeX、Word、EPUB、PDF 等数十种格式之间互转。 `跨平台` `GPL-2.0` |
 
 ## 笔记与 Markdown
 

@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-11 18:16:14 UTC。
 
-按功能整理的软件与字体清单，共收录 357 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 358 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -577,6 +577,7 @@
 - [pdf24](https://www.pdf24.org/zh/) - 免费 PDF 工具箱，支持创建、编辑与转换。 `跨平台`
 - [pdfgear](https://www.pdfgear.com/zh/) - 免费 PDF 阅读与编辑器。 `跨平台`
 - [WordCraft](https://github.com/storytold/wordcraft) - 纯 Rust 编写的开源文字处理软件，可直接在桌面与浏览器中使用。 `跨平台` `MIT OR Apache-2.0`
+- [Pandoc](https://github.com/jgm/pandoc) - 通用文档格式转换工具，可在 Markdown、HTML、LaTeX、Word、EPUB、PDF 等数十种格式之间互转。 `跨平台` `GPL-2.0`
 #### [笔记与 Markdown](lists/documents.md#笔记与-markdown)
 
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) - 本地优先的开源协作工作区，集文档、表格、看板与 AI 于一体。 `跨平台` `AGPL-3.0`
