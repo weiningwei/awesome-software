@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-11 18:16:14 UTC。
 
-按功能整理的软件与字体清单，共收录 354 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 355 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -110,6 +110,7 @@
 - [EcoPaste](https://github.com/EcoPasteHub/EcoPaste) - 跨平台的剪贴板管理工具。 `跨平台` `Apache-2.0`
 - [Ditto](https://github.com/sabrogden/Ditto) - Windows 剪贴板管理器，保存历史记录并支持检索。 `Windows` `GPL-3.0`
 - [QuickClipboard](https://github.com/mosheng1/QuickClipboard) - 剪贴板增强工具，支持截图贴图。 `Windows` `Apache-2.0`
+- [ClipboardX](https://github.com/GXSZone/ClipboardX) - 纯本地运行的加密剪贴板管理器与账号保险箱，支持全局热键、离线 OCR、桌面贴图与端到端加密同步。 `跨平台` `MIT`
 
 ### [文件搜索与启动](lists/search-launch.md)
 
