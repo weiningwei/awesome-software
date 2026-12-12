@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-11 18:16:14 UTC。
 
-按功能整理的软件与字体清单，共收录 355 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 356 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -432,6 +432,7 @@
 - [Pake](https://github.com/tw93/Pake) - 网页生成轻量桌面应用。 `Windows` `GPL-3.0`
 - [DevToys](https://github.com/DevToys-app/DevToys) - 面向开发者的实用工具合集，内置 JSON/YAML 转换、编码解码、格式化、哈希生成等 30 余种小工具。 `跨平台` `MIT`
 - [Kiri (libracoder)](https://github.com/libracoder/kiri) - 轻量容器运行时，可作为 Docker Desktop 与 OrbStack 的替代，兼容 docker CLI、Compose 与 buildx 并自带图形界面。 `跨平台` `Apache-2.0`
+- [Colima](https://github.com/abiosoft/colima) - 在 macOS 与 Linux 上以最少配置运行 Docker、containerd 与 Incus 等容器运行时，命令行操作并支持 Kubernetes。 `macOS` `Linux` `MIT`
 
 ### [字体](lists/fonts.md)
 
