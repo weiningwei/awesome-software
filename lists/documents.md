@@ -20,6 +20,7 @@
 | [Open PDF Studio](https://github.com/OpenAEC-Foundation/open-pdf-studio) | ![GitHub Repo stars](https://img.shields.io/github/stars/OpenAEC-Foundation/open-pdf-studio?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/OpenAEC-Foundation/open-pdf-studio?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--03-1a7f37) | PDF 查看与编辑器，支持标注、测量、OCR 与 DWG/DXF 导入。 `跨平台` `LGPL-3.0` |
 | [pdf24](https://www.pdf24.org/zh/) |  |  |  | 免费 PDF 工具箱，支持创建、编辑与转换。 `跨平台` |
 | [pdfgear](https://www.pdfgear.com/zh/) |  |  |  | 免费 PDF 阅读与编辑器。 `跨平台` |
+| [WordCraft](https://github.com/storytold/wordcraft) | ![GitHub Repo stars](https://img.shields.io/github/stars/storytold/wordcraft?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/storytold/wordcraft?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--09-1a7f37) | 纯 Rust 编写的开源文字处理软件，可直接在桌面与浏览器中使用。 `跨平台` `MIT OR Apache-2.0` |
 
 ## 笔记与 Markdown
 
