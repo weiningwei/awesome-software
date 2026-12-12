@@ -36,6 +36,7 @@
 | [Motty](https://github.com/t8y2/motty) | ![GitHub Repo stars](https://img.shields.io/github/stars/t8y2/motty?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/t8y2/motty?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--11-1a7f37) | 跨平台 SSH/SFTP 客户端，集成端口转发、VNC/RDP 连接与 AI 助手。 `跨平台` `Apache-2.0` |
 | [Termora](https://github.com/TermoraDev/termora) | ![GitHub Repo stars](https://img.shields.io/github/stars/TermoraDev/termora?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/TermoraDev/termora?label=&style=flat) | ![Date](https://img.shields.io/badge/2025--06--17-1a7f37) | 跨平台 SSH/Telnet 终端客户端。 `跨平台` `AGPL-3.0` |
 | [Shell360](https://github.com/nashaofu/shell360) | ![GitHub Repo stars](https://img.shields.io/github/stars/nashaofu/shell360?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/nashaofu/shell360?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--11-1a7f37) | 跨平台 SSH 终端客户端。 `跨平台` `GPL-3.0` |
+| [uniTerm](https://github.com/ys-ll/uniterm) | ![GitHub Repo stars](https://img.shields.io/github/stars/ys-ll/uniterm?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/ys-ll/uniterm?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--06-1a7f37) | 一体化终端工具，内置 AI Agent，支持 SSH、SFTP、RDP、VNC、串口、数据库与 Kubernetes 等 30 余种协议。 `跨平台` `Apache-2.0` |
 | [MobaXterm](https://mobaxterm.mobatek.net/) |  |  |  | Windows 远程计算终端，集成 SSH/X11/远程桌面等。 `Windows` |
 
 ## Git GUI

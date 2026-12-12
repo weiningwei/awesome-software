@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-11 18:16:14 UTC。
 
-按功能整理的软件与字体清单，共收录 358 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 359 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -393,6 +393,7 @@
 - [Motty](https://github.com/t8y2/motty) - 跨平台 SSH/SFTP 客户端，集成端口转发、VNC/RDP 连接与 AI 助手。 `跨平台` `Apache-2.0`
 - [Termora](https://github.com/TermoraDev/termora) - 跨平台 SSH/Telnet 终端客户端。 `跨平台` `AGPL-3.0`
 - [Shell360](https://github.com/nashaofu/shell360) - 跨平台 SSH 终端客户端。 `跨平台` `GPL-3.0`
+- [uniTerm](https://github.com/ys-ll/uniterm) - 一体化终端工具，内置 AI Agent，支持 SSH、SFTP、RDP、VNC、串口、数据库与 Kubernetes 等 30 余种协议。 `跨平台` `Apache-2.0`
 - [MobaXterm](https://mobaxterm.mobatek.net/) - Windows 远程计算终端，集成 SSH/X11/远程桌面等。 `Windows`
 #### [Git GUI](lists/development.md#git-gui)
 
