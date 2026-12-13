@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-12 16:57:42 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-13 16:04:14 UTC。
 
 按功能整理的软件与字体清单，共收录 360 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
@@ -374,10 +374,10 @@
 - [OpenIDEA](https://github.com/l0ng-ai/openidea) - 使用 Rust 重建的跨平台 IDE，兼容 IntelliJ IDEA 键位，内置编辑器、调试器、Git、终端、数据库与 HTTP 客户端。 `跨平台` `Apache-2.0`
 - [Notepad3](https://github.com/rizonesoft/Notepad3) - 基于 Scintilla 的轻量 Windows 文本编辑器。 `Windows` `BSD-3-Clause`
 - [Notepad4](https://github.com/zufuliu/notepad4) - Notepad2 的改进分支，支持语法高亮、代码折叠与自动补全。 `Windows` `BSD-3-Clause`
-- [SideX](https://github.com/Sidenai/sidex) - 基于 Tauri 重新构建的 VS Code，保持相同架构，体积减小约 96%。 `跨平台` `MIT`
-- [Winc](https://github.com/DEEIX-AI/winc) - 用 Rust 构建的跨平台代码编辑器，自带渲染引擎，启动快、内存占用低，支持多光标、查找替换与并排对比。 `跨平台` `Apache-2.0`
-- [Lithe](https://github.com/1lck/Lithe-IDEA) - 轻量级跨平台原生 IDE，核心使用 Rust 与 Go 编写，插件与服务按需加载。 `跨平台` `Apache-2.0`
 - [VSRustium](https://github.com/rokartur/vsrustium) - 用 Rust 重写的 VS Code 风格代码编辑器。 `macOS` `Linux` `MIT`
+- [Winc](https://github.com/DEEIX-AI/winc) - 用 Rust 构建的跨平台代码编辑器，自带渲染引擎，启动快、内存占用低，支持多光标、查找替换与并排对比。 `跨平台` `Apache-2.0`
+- [SideX](https://github.com/Sidenai/sidex) - 基于 Tauri 重新构建的 VS Code，保持相同架构，体积减小约 96%。 `跨平台` `MIT`
+- [Lithe](https://github.com/1lck/Lithe-IDEA) - 轻量级跨平台原生 IDE，核心使用 Rust 与 Go 编写，插件与服务按需加载。 `跨平台` `Apache-2.0`
 - [Sublime Text](https://www.sublimetext.com/) - 轻量的跨平台代码编辑器，支持多光标与插件扩展。 `跨平台`
 #### [终端与 SSH](lists/development.md#终端与-ssh)
 
@@ -489,8 +489,8 @@
 - [LLPlayer](https://github.com/umlx5h/LLPlayer) - 面向语言学习的媒体播放器，支持双语字幕、Whisper 语音识别生成字幕与实时翻译。 `Windows` `GPL-3.0`
 - [MPC-BE](https://github.com/Aleksoid1978/MPC-BE) - 通用音频和视频播放器。 `Windows` `GPL-3.0`
 - [AfuseKt-release](https://github.com/AttemptD/AfuseKt-release) - AfuseKt 移动端动漫追番应用。 `Android`
-- [EasyBangumi](https://github.com/easybangumiorg/EasyBangumi) - 追番看番的 Android 客户端。 `Android` `Apache-2.0`
 - [MyDouyin](https://github.com/margbug01/MyDouyin) - 开源的抖音桌面客户端，采用原生解码播放，支持弹幕与评论。 `Windows` `macOS` `Apache-2.0`
+- [EasyBangumi](https://github.com/easybangumiorg/EasyBangumi) - 追番看番的 Android 客户端。 `Android` `Apache-2.0`
 - [BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) - PotPlayer 哔哩哔哩插件。 `Windows`
 - [KikoPlay](https://github.com/KikoPlayProject/KikoPlay) - 全功能弹幕播放器。 `Windows` `GPL-3.0`
 - [红果短剧 TV](https://github.com/aston314/hongguo-tv-releases) - 第三方红果短剧客户端，支持 Android TV、webOS、macOS、Windows 与 Linux。 `跨平台`
@@ -588,8 +588,8 @@
 - [NoteGen](https://github.com/codexu/note-gen) - 跨平台的 Markdown AI 笔记软件。 `跨平台` `GPL-3.0`
 - [Quiet.md](https://github.com/s1dashu/quiet-md) - 本地优先的跨平台笔记应用，使用 Rust + GPUI 原生绘制，笔记以飞书 DocxXML 格式存储。 `跨平台` `MIT`
 - [MarkFlowy](https://github.com/drl990114/MarkFlowy) - 本地优先的跨平台 Markdown 编辑器，支持 WYSIWYG 所见即所得与源码双模式编辑，内置 AI 助手与多格式导出。 `跨平台` `AGPL-3.0`
-- [Tinta](https://github.com/oipoistar/tinta) - 轻量的 Windows Markdown 阅读与编辑器，原生 C++ 与 Direct2D 渲染，支持目录导航、标签页、Mermaid 图表与 HTML/PDF/DOCX 导出。 `Windows` `MIT`
 - [NextTodo](https://github.com/JunieXD/NextTodo) - 以先后关系为核心的待办应用，聚焦当下可做的事项，支持自行部署与多端同步。 `跨平台` `MIT`
+- [Tinta](https://github.com/oipoistar/tinta) - 轻量的 Windows Markdown 阅读与编辑器，原生 C++ 与 Direct2D 渲染，支持目录导航、标签页、Mermaid 图表与 HTML/PDF/DOCX 导出。 `Windows` `MIT`
 - [Glim](https://github.com/glimapp/glim) - macOS 文件查看器，支持 Markdown、源代码、Git 差异、PDF 与电子书阅读。 `macOS` `MIT`
 - [Vellora](https://github.com/mirad-tech/vellora) - Windows Markdown 阅读与编辑器，支持渲染预览、源码模式、目录导航与搜索替换。 `Windows` `MIT`
 - [Typora](https://typora.io/) - 跨平台 Markdown 编辑器，所见即所得。 `跨平台`

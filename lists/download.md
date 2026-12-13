@@ -23,7 +23,7 @@
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | ![GitHub Repo stars](https://img.shields.io/github/stars/yt-dlp/yt-dlp?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/yt-dlp/yt-dlp?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--06-1a7f37) | 命令行视频下载器（youtube-dl 分支）。 `跨平台` `AGPL-3.0` |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | ![GitHub Repo stars](https://img.shields.io/github/stars/yt-dlp/yt-dlp?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/yt-dlp/yt-dlp?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--13-1a7f37) | 命令行视频下载器（youtube-dl 分支）。 `跨平台` `AGPL-3.0` |
 | [lux](https://github.com/iawia002/lux) | ![GitHub Repo stars](https://img.shields.io/github/stars/iawia002/lux?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/iawia002/lux?label=&style=flat) | ![Date](https://img.shields.io/badge/2024--05--06-1a7f37) | 跨平台视频下载命令行工具。 `跨平台` `MIT` |
 | [DownKyi](https://github.com/leiurayer/downkyi) | ![GitHub Repo stars](https://img.shields.io/github/stars/leiurayer/downkyi?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/leiurayer/downkyi?label=&style=flat) | ![Date](https://img.shields.io/badge/2023--12--10-1a7f37) | 哔哩哔哩视频下载工具，支持批量下载与弹幕保存。 `Windows` `GPL-3.0` |
 | [N_m3u8DL-CLI](https://github.com/nilaoda/N_m3u8DL-CLI) | ![GitHub Repo stars](https://img.shields.io/github/stars/nilaoda/N_m3u8DL-CLI?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/nilaoda/N_m3u8DL-CLI?label=&style=flat) | ![Date](https://img.shields.io/badge/2022--07--11-1a7f37) | 命令行 m3u8 下载工具，支持多线程与自动合并。 `Windows` `MIT` |
