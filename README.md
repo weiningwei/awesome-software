@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-13 16:04:14 UTC。
 
-按功能整理的软件与字体清单，共收录 361 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 362 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -289,6 +289,7 @@
 - [Tai](https://github.com/Planshit/Tai) - 软件使用时长统计。 `Windows` `MIT`
 - [Work_Review](https://github.com/wm94i/Work_Review) - 本地工作轨迹记录器。 `Windows` `MIT`
 - [keyStats](https://github.com/debugtheworldbot/keyStats) - 统计键盘与鼠标的点击次数与移动距离。 `Windows` `MIT`
+- [Patina](https://github.com/Ceceliaee/patina) - 本地优先的时间追踪工具，按小时展示活动、分类与常用应用的使用时长，并可通过浏览器扩展记录网页浏览时间。 `Windows` `MIT`
 #### [系统优化](lists/maintenance.md#系统优化)
 
 - [winutil](https://github.com/ChrisTitusTech/winutil) - Windows 系统管理工具。 `Windows` `MIT`

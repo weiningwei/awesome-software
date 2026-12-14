@@ -20,6 +20,7 @@
 | [Tai](https://github.com/Planshit/Tai) | ![GitHub Repo stars](https://img.shields.io/github/stars/Planshit/Tai?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/Planshit/Tai?label=&style=flat) | ![Date](https://img.shields.io/badge/2023--12--26-1a7f37) | 软件使用时长统计。 `Windows` `MIT` |
 | [Work_Review](https://github.com/wm94i/Work_Review) | ![GitHub Repo stars](https://img.shields.io/github/stars/wm94i/Work_Review?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/wm94i/Work_Review?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--03-1a7f37) | 本地工作轨迹记录器。 `Windows` `MIT` |
 | [keyStats](https://github.com/debugtheworldbot/keyStats) | ![GitHub Repo stars](https://img.shields.io/github/stars/debugtheworldbot/keyStats?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/debugtheworldbot/keyStats?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--09-1a7f37) | 统计键盘与鼠标的点击次数与移动距离。 `Windows` `MIT` |
+| [Patina](https://github.com/Ceceliaee/patina) | ![GitHub Repo stars](https://img.shields.io/github/stars/Ceceliaee/patina?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/Ceceliaee/patina?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--14-1a7f37) | 本地优先的时间追踪工具，按小时展示活动、分类与常用应用的使用时长，并可通过浏览器扩展记录网页浏览时间。 `Windows` `MIT` |
 
 ## 系统优化
 
