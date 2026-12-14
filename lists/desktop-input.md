@@ -20,6 +20,7 @@
 | [MiniDock](https://github.com/wang01116/MiniDock) | ![GitHub Repo stars](https://img.shields.io/github/stars/wang01116/MiniDock?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/wang01116/MiniDock?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--12-1a7f37) | 轻量的 Windows 11 风格 Dock 栏，可固定应用、文件夹与网页，支持毛玻璃背景、悬停放大、窗口预览与应用组。 `Windows` `MIT` |
 | [openFences](https://github.com/weiweigogo/openFrence) | ![GitHub Repo stars](https://img.shields.io/github/stars/weiweigogo/openFrence?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/weiweigogo/openFrence?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--08--17-1a7f37) | 轻量级 Windows 桌面图标分组管理工具，Stardock Fences 的开源替代。 `Windows` `MIT` |
 | [Cursors](https://github.com/rohzzn/cursors) | ![GitHub Repo stars](https://img.shields.io/github/stars/rohzzn/cursors?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/rohzzn/cursors?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--09--16-1a7f37) | Windows 鼠标指针切换工具，内置 60 套方案，支持导入本地光标包与社区光标库。 `Windows` `MIT` |
+| [Lume Desktop](https://github.com/HloongDev/Lumedesktop) | ![GitHub Repo stars](https://img.shields.io/github/stars/HloongDev/Lumedesktop?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/HloongDev/Lumedesktop?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--13-1a7f37) | Windows 桌面美化客户端，提供壁纸、Dock、任务栏美化、桌面组件、灵动岛与音乐组件。 `Windows` `AGPL-3.0` |
 
 ## 窗口与桌面工具
 
