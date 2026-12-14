@@ -57,6 +57,7 @@
 | [WSABuilds](https://github.com/MustardChef/WSABuilds) | ![GitHub Repo stars](https://img.shields.io/github/stars/MustardChef/WSABuilds?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/MustardChef/WSABuilds?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--09--04-1a7f37) | 提供集成 Google Play 与 Magisk 的 Windows Subsystem for Android 预编译版本，用于在 Windows 10 与 11 上运行安卓应用。 `Windows` `AGPL-3.0` |
 | [Waydroid](https://github.com/waydroid/waydroid) | ![GitHub Repo stars](https://img.shields.io/github/stars/waydroid/waydroid?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/waydroid/waydroid?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--05--28-1a7f37) | 基于容器在 Linux 上启动完整 Android 系统，并以桌面窗口运行安卓应用。 `Linux` `GPL-3.0` |
 | [ApkStart](https://github.com/RoutineMiku/apkstart) | ![GitHub Repo stars](https://img.shields.io/github/stars/RoutineMiku/apkstart?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/RoutineMiku/apkstart?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--01-1a7f37) | Windows 上的安卓应用运行器，双击 APK 即安装并以独立窗口运行，内置 QEMU 运行时。 `Windows` `MIT` |
+| [iDroid](https://github.com/tiann/iDroid) | ![GitHub Repo stars](https://img.shields.io/github/stars/tiann/iDroid?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/tiann/iDroid?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--14-1a7f37) | 在 Android 手机上以普通应用方式原生运行未修改的 iOS 系统与 IPA 应用，无需 root 或刷机。 `Android` `GPL-3.0` |
 
 ## 手机投屏
 
