@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-13 16:04:14 UTC。
 
-按功能整理的软件与字体清单，共收录 362 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 363 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -411,6 +411,7 @@
 - [AngKorGit](https://github.com/cheat2001/angkorgit) - 基于 Tauri 与 Rust 构建的跨平台 Git 图形客户端，提供提交图、差异对比与冲突解决。 `跨平台` `MIT`
 - [RemoteGit](https://github.com/adammery/remotegit) - 面向存放在 SSH 服务器上的仓库的 Git 图形客户端，可查看改动、差异、历史与分支并执行提交、推送和拉取。 `Windows` `macOS`
 - [GitYak](https://github.com/Eflyax/GitYak) - 可通过 SSH 操作远程服务器与本地仓库的跨平台 Git 图形客户端。 `跨平台` `MIT`
+- [lumen](https://github.com/jnsahaj/lumen) - 终端中的 git diff 查看与代码审查 TUI 工具，支持并排对比、GitHub PR 审查与 AI 生成提交信息。 `macOS` `Linux` `MIT`
 - [Sublime Merge](https://www.sublimemerge.com/) - Sublime Text 同厂的 Git 客户端，支持三向合并与逐行暂存。 `跨平台`
 #### [API 测试](lists/development.md#api-测试)
 
