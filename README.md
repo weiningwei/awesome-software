@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-13 16:04:14 UTC。
 
-按功能整理的软件与字体清单，共收录 363 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 364 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -125,6 +125,7 @@
 - [SwiftList](https://github.com/SwiftList/SwiftList) - 毫秒级本地文件搜索与启动工具。 `Windows` `MIT`
 - [PopDrop](https://github.com/hiforrest/PopDrop) - 按快捷键呼出置顶文件面板，集中查看、打开和拖放多个目录中的最新文件。 `Windows`
 - [Qx](https://github.com/mcxen/qx) - 基于 Tauri 的轻量应用启动器，可快速检索并启动程序。 `跨平台` `Source-Available`
+- [Lumen](https://github.com/Surfire/Lumen) - macOS 与 Windows 上的毫秒级全盘文件搜索工具，支持中文搜索、打开/保存对话框快速切换与内置本地 AI 助手。 `Windows` `macOS` `MIT`
 - [Listary](https://www.listary.com/) - 搜索文件、快速跳转。 `Windows`
 
 ### [识别与翻译](lists/recognition-translation.md)
