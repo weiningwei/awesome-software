@@ -58,6 +58,7 @@
 | [Waydroid](https://github.com/waydroid/waydroid) | ![GitHub Repo stars](https://img.shields.io/github/stars/waydroid/waydroid?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/waydroid/waydroid?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--05--28-1a7f37) | 基于容器在 Linux 上启动完整 Android 系统，并以桌面窗口运行安卓应用。 `Linux` `GPL-3.0` |
 | [ApkStart](https://github.com/RoutineMiku/apkstart) | ![GitHub Repo stars](https://img.shields.io/github/stars/RoutineMiku/apkstart?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/RoutineMiku/apkstart?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--01-1a7f37) | Windows 上的安卓应用运行器，双击 APK 即安装并以独立窗口运行，内置 QEMU 运行时。 `Windows` `MIT` |
 | [iDroid](https://github.com/tiann/iDroid) | ![GitHub Repo stars](https://img.shields.io/github/stars/tiann/iDroid?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/tiann/iDroid?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--14-1a7f37) | 在 Android 手机上以普通应用方式原生运行未修改的 iOS 系统与 IPA 应用，无需 root 或刷机。 `Android` `GPL-3.0` |
+| [Reims-Go](https://github.com/Nwflower/Reims-Go) | ![GitHub Repo stars](https://img.shields.io/github/stars/Nwflower/Reims-Go?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/Nwflower/Reims-Go?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--12-1a7f37) | 在 Windows 10/11 x64 上运行带 GPU 图形加速的 macOS 虚拟机，便携开箱即用。 `Windows` `Apache-2.0` |
 
 ## 手机投屏
 
