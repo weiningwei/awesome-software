@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-14 17:31:29 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-15 21:44:25 UTC。
 
 按功能整理的软件与字体清单，共收录 366 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
@@ -193,8 +193,8 @@
 - [BongoCat (ayangweb)](https://github.com/ayangweb/BongoCat) - 跨平台互动桌宠，根据键盘、鼠标或手柄操作同步猫咪动作，支持导入自定义模型。 `跨平台` `MIT`
 - [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) - Windows 任务栏透明与模糊效果工具。 `Windows` `GPL-3.0`
 - [Lively Wallpaper](https://github.com/rocksdanister/lively) - Windows 动态壁纸引擎，支持视频与网页壁纸。 `Windows` `GPL-3.0`
-- [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) - 将 macOS 动态壁纸移植到 Windows。 `Windows` `MPL-2.0`
 - [WinRust](https://github.com/Lemxy/WinRust) - 用 Rust 编写的 Windows Shell 替代方案，包含任务栏、文件管理器、NTFS 搜索、任务管理器与磁盘清理。 `Windows` `Apache-2.0`
+- [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) - 将 macOS 动态壁纸移植到 Windows。 `Windows` `MPL-2.0`
 - [BongoCat (vladelaina)](https://github.com/vladelaina/BongoCat) - 桌面宠物猫，按键和鼠标操作时显示猫爪敲击动画，支持自定义模型。 `跨平台` `AGPL-3.0`
 - [Sucrose](https://github.com/Taiizor/Sucrose) - 动态壁纸引擎，支持多种交互式动态壁纸。 `Windows` `GPL-3.0`
 - [Lume Desktop](https://github.com/HloongDev/Lumedesktop) - Windows 桌面美化客户端，提供壁纸、Dock、任务栏美化、桌面组件、灵动岛与音乐组件。 `Windows` `AGPL-3.0`
@@ -247,8 +247,8 @@
 - [mise](https://github.com/jdx/mise) - 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT`
 - [UniGetUI](https://github.com/marticliment/UniGetUI) - 统一管理 winget/Chocolatey/Scoop 等多种包管理器的图形界面。 `Windows` `MIT`
 - [WinGet](https://github.com/microsoft/winget-cli) - 微软官方 Windows 包管理器。 `Windows` `MIT`
-- [Scoop](https://github.com/ScoopInstaller/Scoop) - Windows 命令行包管理器，免管理员权限安装开发工具。 `Windows` `Unlicense OR MIT`
 - [Komi Store](https://github.com/komi-store/komi-store) - 应用商店，可浏览并一键安装 GitHub、Codeberg 与 Forgejo 上发布的软件。 `跨平台` `Apache-2.0`
+- [Scoop](https://github.com/ScoopInstaller/Scoop) - Windows 命令行包管理器，免管理员权限安装开发工具。 `Windows` `Unlicense OR MIT`
 - [Chocolatey](https://github.com/chocolatey/choco) - Windows 命令行包管理器。 `Windows` `Apache-2.0`
 - [Droid-ify](https://github.com/Droid-ify/client) - 基于 F-Droid 的现代化 Android 应用商店客户端。 `Android` `GPL-3.0`
 - [F-Droid](https://github.com/f-droid/fdroidclient) - 开源 Android 应用商店。 `Android` `GPL-3.0`
@@ -375,8 +375,8 @@
 - [Zed](https://github.com/zed-industries/zed) - Rust 编写的跨平台代码编辑器。 `跨平台` `GPL-3.0`
 - [ImHex](https://github.com/WerWolv/ImHex) - 面向逆向工程与二进制分析的十六进制编辑器，支持自定义模式语言解析文件结构。 `跨平台` `GPL-2.0`
 - [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus) - Windows 免费代码编辑器。 `Windows` `GPL-3.0`
-- [NotepadNext](https://github.com/dail8859/NotepadNext) - Notepad++ 的跨平台重新实现。 `跨平台` `GPL-3.0`
 - [OpenIDEA](https://github.com/l0ng-ai/openidea) - 使用 Rust 重建的跨平台 IDE，兼容 IntelliJ IDEA 键位，内置编辑器、调试器、Git、终端、数据库与 HTTP 客户端。 `跨平台` `Apache-2.0`
+- [NotepadNext](https://github.com/dail8859/NotepadNext) - Notepad++ 的跨平台重新实现。 `跨平台` `GPL-3.0`
 - [VSRustium](https://github.com/rokartur/vsrustium) - 用 Rust 重写的 VS Code 风格代码编辑器。 `macOS` `Linux` `MIT`
 - [Notepad3](https://github.com/rizonesoft/Notepad3) - 基于 Scintilla 的轻量 Windows 文本编辑器。 `Windows` `BSD-3-Clause`
 - [Notepad4](https://github.com/zufuliu/notepad4) - Notepad2 的改进分支，支持语法高亮、代码折叠与自动补全。 `Windows` `BSD-3-Clause`
