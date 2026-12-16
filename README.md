@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-15 21:44:25 UTC。
 
-按功能整理的软件与字体清单，共收录 366 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 367 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -274,6 +274,7 @@
 
 - [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - 通过 USB 或 Wi-Fi 在电脑上实时显示并控制 Android 设备，支持键鼠映射与多设备管理。 `跨平台` `Apache-2.0`
 - [GameScrcpy](https://github.com/NuoRan/GameScrcpy) - 在 Windows 上用键盘、鼠标与手柄玩 Android 游戏，支持按键映射与 TypeScript 逻辑脚本。 `Windows` `Apache-2.0`
+- [PhoneBox](https://github.com/ersinkoc/phonebox) - 把旧 Android 手机变成桌面控制面板，支持系统监控、AI 编程会话、媒体控制与自动化等小组件，通过 USB 或局域网连接且无需云端。 `Android` `Windows` `Linux` `macOS` `MIT`
 
 ### [系统维护](lists/maintenance.md)
 
