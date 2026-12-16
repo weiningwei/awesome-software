@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-15 21:44:25 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-16 13:30:37 UTC。
 
 按功能整理的软件与字体清单，共收录 368 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
@@ -120,8 +120,8 @@
 - [Rubick](https://github.com/rubickCenter/rubick) - 基于 Electron 的插件化效率工具箱。 `跨平台` `MIT`
 - [GeekDesk](https://github.com/BookerLiu/GeekDesk) - 桌面快速启动工具。 `Windows` `Apache-2.0`
 - [Win顺（WinShun）](https://github.com/LingCore/WinShun) - Windows 快速搜索启动器，支持拼音搜索文件、Word/Excel/PDF 全文搜索、剪贴板历史与插件。 `Windows` `MIT`
-- [Lertaro](https://github.com/Lertaro/Lertaro) - 全局文件搜索与生产力启动器，Listary 和 Everything 的开源替代。 `Windows` `MIT`
 - [Tools3000](https://github.com/yuan278501381/Tools3000) - 原生 C++/Rust 编写的 Windows 效率工具箱，以即时文件与内容搜索为核心，另含剪贴板历史、窗口管理、离线 OCR、录屏与鼠标手势等。 `Windows` `GPL-3.0`
+- [Lertaro](https://github.com/Lertaro/Lertaro) - 全局文件搜索与生产力启动器，Listary 和 Everything 的开源替代。 `Windows` `MIT`
 - [SwiftList](https://github.com/SwiftList/SwiftList) - 毫秒级本地文件搜索与启动工具。 `Windows` `MIT`
 - [PopDrop](https://github.com/hiforrest/PopDrop) - 按快捷键呼出置顶文件面板，集中查看、打开和拖放多个目录中的最新文件。 `Windows`
 - [Qx](https://github.com/mcxen/qx) - 基于 Tauri 的轻量应用启动器，可快速检索并启动程序。 `跨平台` `Source-Available`
@@ -267,14 +267,14 @@
 
 - [WSABuilds](https://github.com/MustardChef/WSABuilds) - 提供集成 Google Play 与 Magisk 的 Windows Subsystem for Android 预编译版本，用于在 Windows 10 与 11 上运行安卓应用。 `Windows` `AGPL-3.0`
 - [iDroid](https://github.com/tiann/iDroid) - 在 Android 手机上以普通应用方式原生运行未修改的 iOS 系统与 IPA 应用，无需 root 或刷机。 `Android` `GPL-3.0`
-- [Waydroid](https://github.com/waydroid/waydroid) - 基于容器在 Linux 上启动完整 Android 系统，并以桌面窗口运行安卓应用。 `Linux` `GPL-3.0`
 - [ApkStart](https://github.com/RoutineMiku/apkstart) - Windows 上的安卓应用运行器，双击 APK 即安装并以独立窗口运行，内置 QEMU 运行时。 `Windows` `MIT`
+- [Waydroid](https://github.com/waydroid/waydroid) - 基于容器在 Linux 上启动完整 Android 系统，并以桌面窗口运行安卓应用。 `Linux` `GPL-3.0`
 - [Reims-Go](https://github.com/Nwflower/Reims-Go) - 在 Windows 10/11 x64 上运行带 GPU 图形加速的 macOS 虚拟机，便携开箱即用。 `Windows` `Apache-2.0`
 #### [手机投屏](lists/system.md#手机投屏)
 
 - [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - 通过 USB 或 Wi-Fi 在电脑上实时显示并控制 Android 设备，支持键鼠映射与多设备管理。 `跨平台` `Apache-2.0`
-- [GameScrcpy](https://github.com/NuoRan/GameScrcpy) - 在 Windows 上用键盘、鼠标与手柄玩 Android 游戏，支持按键映射与 TypeScript 逻辑脚本。 `Windows` `Apache-2.0`
 - [PhoneBox](https://github.com/ersinkoc/phonebox) - 把旧 Android 手机变成桌面控制面板，支持系统监控、AI 编程会话、媒体控制与自动化等小组件，通过 USB 或局域网连接且无需云端。 `Android` `Windows` `Linux` `macOS` `MIT`
+- [GameScrcpy](https://github.com/NuoRan/GameScrcpy) - 在 Windows 上用键盘、鼠标与手柄玩 Android 游戏，支持按键映射与 TypeScript 逻辑脚本。 `Windows` `Apache-2.0`
 
 ### [系统维护](lists/maintenance.md)
 
@@ -494,8 +494,8 @@
 - [mpv.net](https://github.com/mpvnet-player/mpv.net) - 带现代 GUI 的 mpv 媒体播放器。 `Windows` `GPL-2.0`
 - [Bili.Copilot](https://github.com/Richasy/Bili.Copilot) - B站第三方 Windows 桌面客户端。 `Windows` `GPL-3.0`
 - [LLPlayer](https://github.com/umlx5h/LLPlayer) - 面向语言学习的媒体播放器，支持双语字幕、Whisper 语音识别生成字幕与实时翻译。 `Windows` `GPL-3.0`
-- [MPC-BE](https://github.com/Aleksoid1978/MPC-BE) - 通用音频和视频播放器。 `Windows` `GPL-3.0`
 - [MyDouyin](https://github.com/margbug01/MyDouyin) - 开源的抖音桌面客户端，采用原生解码播放，支持弹幕与评论。 `Windows` `macOS` `Apache-2.0`
+- [MPC-BE](https://github.com/Aleksoid1978/MPC-BE) - 通用音频和视频播放器。 `Windows` `GPL-3.0`
 - [AfuseKt-release](https://github.com/AttemptD/AfuseKt-release) - AfuseKt 移动端动漫追番应用。 `Android`
 - [EasyBangumi](https://github.com/easybangumiorg/EasyBangumi) - 追番看番的 Android 客户端。 `Android` `Apache-2.0`
 - [BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) - PotPlayer 哔哩哔哩插件。 `Windows`
@@ -589,6 +589,7 @@
 - [pdfgear](https://www.pdfgear.com/zh/) - 免费 PDF 阅读与编辑器。 `跨平台`
 #### [笔记与 Markdown](lists/documents.md#笔记与-markdown)
 
+- [AFFiNE](https://github.com/toeverything/AFFiNE) - 集文档、白板画布与数据库于一体的本地优先开源知识库，可作为 Notion 与 Miro 的替代，支持多端同步与自托管。 `跨平台` `MIT`
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) - 本地优先的开源协作工作区，集文档、表格、看板与 AI 于一体。 `跨平台` `AGPL-3.0`
 - [MarkText](https://github.com/marktext/marktext) - 简洁的 Markdown 编辑器，支持实时预览与导出。 `跨平台` `MIT`
 - [Joplin](https://github.com/laurent22/joplin) - 跨平台开源笔记与待办应用。 `跨平台` `AGPL-3.0`
@@ -599,7 +600,6 @@
 - [Tinta](https://github.com/oipoistar/tinta) - 轻量的 Windows Markdown 阅读与编辑器，原生 C++ 与 Direct2D 渲染，支持目录导航、标签页、Mermaid 图表与 HTML/PDF/DOCX 导出。 `Windows` `MIT`
 - [Glim](https://github.com/glimapp/glim) - macOS 文件查看器，支持 Markdown、源代码、Git 差异、PDF 与电子书阅读。 `macOS` `MIT`
 - [Vellora](https://github.com/mirad-tech/vellora) - 原生 Markdown 所见即所得编辑器，基于 C++/Qt 6 与 Rust，支持 F6 切换源码、双向链接、文件树、搜索替换与自动保存，默认不联网，另有 macOS 预览版。 `Windows` `Linux` `macOS` `MIT`
-- [AFFiNE](https://github.com/toeverything/AFFiNE) - 集文档、白板画布与数据库于一体的本地优先开源知识库，可作为 Notion 与 Miro 的替代，支持多端同步与自托管。 `跨平台` `MIT`
 - [Typora](https://typora.io/) - 跨平台 Markdown 编辑器，所见即所得。 `跨平台`
 
 ### [健康](lists/health.md)
