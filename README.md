@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-18 08:21:36 UTC。
 
-按功能整理的软件与字体清单，共收录 371 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 372 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -577,6 +577,7 @@
 - [draw.io](https://github.com/jgraph/drawio-desktop) - draw.io 的官方桌面版，用于绘制流程图、架构图与白板，支持导出多种格式。 `跨平台` `GPL-3.0`
 - [Pandoc](https://github.com/jgm/pandoc) - 通用文档格式转换工具，可在 Markdown、HTML、LaTeX、Word、EPUB、PDF 等数十种格式之间互转。 `跨平台` `GPL-2.0`
 - [Weavon](https://github.com/weavon/weavon) - 用 Rust 编写的 Pandoc 3.14 替代品，支持 56 种输入与 83 种输出格式、Lua 5.4、citeproc、内置 PDF 引擎、RAG 分块与 MCP。 `跨平台` `Apache-2.0`
+- [MarkItDown](https://github.com/microsoft/markitdown) - 微软开源的 Python 工具，可将 PDF、Office 文档、图片、音频、HTML、ZIP 与 YouTube 链接等转换为供大模型使用的 Markdown。 `跨平台` `MIT`
 - [Koodo Reader](https://github.com/koodo-reader/koodo-reader) - 跨平台的电子书阅读器。 `跨平台` `AGPL-3.0`
 - [PdfCraft](https://github.com/storytold/pdfcraft) - 纯 Rust 编写的开源 PDF 阅读与编辑器，支持页面重组、合并拆分与加密保护。 `跨平台` `MIT OR Apache-2.0`
 - [WordCraft](https://github.com/storytold/wordcraft) - 纯 Rust 编写的开源文字处理软件，可直接在桌面与浏览器中使用。 `跨平台` `MIT OR Apache-2.0`
