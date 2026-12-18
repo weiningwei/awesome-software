@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-18 08:21:36 UTC。
 
-按功能整理的软件与字体清单，共收录 370 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 371 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -602,6 +602,7 @@
 - [Tinta](https://github.com/oipoistar/tinta) - 轻量的 Windows Markdown 阅读与编辑器，原生 C++ 与 Direct2D 渲染，支持目录导航、标签页、Mermaid 图表与 HTML/PDF/DOCX 导出。 `Windows` `MIT`
 - [Glim](https://github.com/glimapp/glim) - macOS 文件查看器，支持 Markdown、源代码、Git 差异、PDF 与电子书阅读。 `macOS` `MIT`
 - [Vellora](https://github.com/mirad-tech/vellora) - 原生 Markdown 所见即所得编辑器，基于 C++/Qt 6 与 Rust，支持 F6 切换源码、双向链接、文件树、搜索替换与自动保存，默认不联网，另有 macOS 预览版。 `Windows` `Linux` `macOS` `MIT`
+- [Typora Next](https://github.com/konghaojie-k2/typora-next) - 面向技术文档的 Markdown 预览器，基于 Rust 与 Tauri，支持 KaTeX 公式、Mermaid 图表、代码高亮、划线批注、段落翻译与幻灯片放映。 `Windows` `macOS` `MIT`
 - [Typora](https://typora.io/) - 跨平台 Markdown 编辑器，所见即所得。 `跨平台`
 
 ### [健康](lists/health.md)
