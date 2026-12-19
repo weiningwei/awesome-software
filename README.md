@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-19 07:58:14 UTC。
 
-按功能整理的软件与字体清单，共收录 372 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 373 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -142,6 +142,7 @@
 - [SmartSub](https://github.com/buxuku/SmartSub) - 基于本地 Whisper / FunASR 等模型的离线语音转字幕工具，支持字幕翻译、AI 配音与声音克隆、字幕烧录。 `跨平台` `MIT`
 - [OpenLess](https://github.com/Open-Less/openless) - 按住快捷键说话，松开后将 AI 润色的语音转写结果输入到当前应用。 `跨平台` `AGPL-3.0`
 - [TTime](https://github.com/InkTimeRecord/TTime) - 截图、划词、文字识别、AI、翻译软件。 `Windows` `Apache-2.0`
+- [Hex](https://github.com/anomalyco/hex) - 本地离线的语音听写工具，按住快捷键说话即可在设备上转写并粘贴到当前应用，支持多模型、词表、输出处理步骤与听写历史。 `跨平台` `MIT`
 
 ### [局域网传输](lists/local-transfer.md)
 
