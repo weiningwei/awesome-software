@@ -6,7 +6,7 @@
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
-| [NanaZip](https://github.com/M2Team/NanaZip) | ![GitHub Repo stars](https://img.shields.io/github/stars/M2Team/NanaZip?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/M2Team/NanaZip?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--10--26-1a7f37) | 面向 Windows 11 的 7-Zip 衍生版本，提供现代化右键菜单与更多压缩格式支持。 `Windows` `MIT` |
+| [NanaZip](https://github.com/M2Team/NanaZip) | ![GitHub Repo stars](https://img.shields.io/github/stars/M2Team/NanaZip?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/M2Team/NanaZip?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--18-1a7f37) | 面向 Windows 11 的 7-Zip 衍生版本，提供现代化右键菜单与更多压缩格式支持。 `Windows` `MIT` |
 | [7zip](https://www.7-zip.org/) |  |  |  | 压缩与解压工具，支持 7z、ZIP 与 RAR 等格式。 `跨平台` |
 | [Bandizip](https://www.bandisoft.com/bandizip/) |  |  |  | 压缩包管理工具，支持自动解压与图片预览。 `Windows` |
 
@@ -24,7 +24,7 @@
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
-| [mise](https://github.com/jdx/mise) | ![GitHub Repo stars](https://img.shields.io/github/stars/jdx/mise?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/jdx/mise?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--17-1a7f37) | 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT` |
+| [mise](https://github.com/jdx/mise) | ![GitHub Repo stars](https://img.shields.io/github/stars/jdx/mise?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/jdx/mise?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--18-1a7f37) | 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT` |
 | [UniGetUI](https://github.com/marticliment/UniGetUI) | ![GitHub Repo stars](https://img.shields.io/github/stars/marticliment/UniGetUI?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/marticliment/UniGetUI?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--09-1a7f37) | 统一管理 winget/Chocolatey/Scoop 等多种包管理器的图形界面。 `Windows` `MIT` |
 | [WinGet](https://github.com/microsoft/winget-cli) | ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/winget-cli?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/microsoft/winget-cli?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--08-1a7f37) | 微软官方 Windows 包管理器。 `Windows` `MIT` |
 | [Komi Store](https://github.com/komi-store/komi-store) | ![GitHub Repo stars](https://img.shields.io/github/stars/komi-store/komi-store?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/komi-store/komi-store?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--10--24-1a7f37) | 应用商店，可浏览并一键安装 GitHub、Codeberg 与 Forgejo 上发布的软件。 `跨平台` `Apache-2.0` |

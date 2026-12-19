@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-18 08:21:36 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-19 07:58:14 UTC。
 
 按功能整理的软件与字体清单，共收录 372 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
@@ -157,10 +157,10 @@
 
 - [RustDesk](https://github.com/rustdesk/rustdesk) - 可自托管的开源远程桌面工具，可连接与远程控制其他设备，作为 TeamViewer 的替代。 `跨平台` `AGPL-3.0`
 - [CrossDesk](https://github.com/kunkundi/crossdesk) - 轻量级跨平台远程桌面工具，支持 Web 客户端访问。 `跨平台` `GPL-3.0`
+- [TailRemote](https://github.com/LewisOrton/tailremote) - 通过 Tailscale 或局域网直连的低延迟远程桌面工具，原生宿主支持 macOS、Windows 与 Linux，以 P2P WebRTC 串流到浏览器查看。 `跨平台` `AGPL-3.0`
 - [1Remote](https://github.com/1Remote/1Remote) - 统一管理 RDP、SSH、VNC、sFTP 等远程连接的会话管理器。 `Windows` `GPL-3.0`
 - [AirHand](https://github.com/sqlpxc/airhand) - 基于 QUIC 传输的跨平台远程桌面工具，支持硬件编解码，最高 120 fps。 `跨平台` `MIT`
 - [SubnetDesk](https://github.com/zibo-chen/SubnetDesk) - 基于 RustDesk 的局域网远程桌面工具，仅在本地网络内直连，不经公网中转。 `跨平台` `AGPL-3.0`
-- [TailRemote](https://github.com/LewisOrton/tailremote) - 通过 Tailscale 或局域网直连的低延迟远程桌面工具，原生宿主支持 macOS、Windows 与 Linux，以 P2P WebRTC 串流到浏览器查看。 `跨平台` `AGPL-3.0`
 
 ### [网络代理](lists/network-proxy.md)
 
@@ -493,8 +493,8 @@
 - [BBLL](https://github.com/xiaye13579/BBLL) - 第三方哔哩哔哩 Android 客户端。 `Android`
 - [wiliwili](https://github.com/xfangfang/wiliwili) - 全平台第三方哔哩哔哩客户端，支持手柄操作。 `跨平台` `GPL-3.0`
 - [mpv.net](https://github.com/mpvnet-player/mpv.net) - 带现代 GUI 的 mpv 媒体播放器。 `Windows` `GPL-2.0`
-- [Bili.Copilot](https://github.com/Richasy/Bili.Copilot) - B站第三方 Windows 桌面客户端。 `Windows` `GPL-3.0`
 - [MyDouyin](https://github.com/margbug01/MyDouyin) - 开源的抖音桌面客户端，采用原生解码播放，支持弹幕与评论。 `Windows` `macOS` `Apache-2.0`
+- [Bili.Copilot](https://github.com/Richasy/Bili.Copilot) - B站第三方 Windows 桌面客户端。 `Windows` `GPL-3.0`
 - [LLPlayer](https://github.com/umlx5h/LLPlayer) - 面向语言学习的媒体播放器，支持双语字幕、Whisper 语音识别生成字幕与实时翻译。 `Windows` `GPL-3.0`
 - [MPC-BE](https://github.com/Aleksoid1978/MPC-BE) - 通用音频和视频播放器。 `Windows` `GPL-3.0`
 - [AfuseKt-release](https://github.com/AttemptD/AfuseKt-release) - AfuseKt 移动端动漫追番应用。 `Android`
@@ -572,12 +572,11 @@
 
 #### [PDF、电子书与文档](lists/documents.md#pdf电子书与文档)
 
+- [MarkItDown](https://github.com/microsoft/markitdown) - 微软开源的 Python 工具，可将 PDF、Office 文档、图片、音频、HTML、ZIP 与 YouTube 链接等转换为供大模型使用的 Markdown。 `跨平台` `MIT`
 - [Excalidraw](https://github.com/excalidraw/excalidraw) - 开源虚拟白板，用于绘制手绘风格的流程图、架构图与草图，支持多人实时协作。 `跨平台` `MIT`
 - [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - 可自托管的 PDF 工具箱，支持合并、拆分、转换与 OCR。 `跨平台` `MIT`
 - [draw.io](https://github.com/jgraph/drawio-desktop) - draw.io 的官方桌面版，用于绘制流程图、架构图与白板，支持导出多种格式。 `跨平台` `GPL-3.0`
 - [Pandoc](https://github.com/jgm/pandoc) - 通用文档格式转换工具，可在 Markdown、HTML、LaTeX、Word、EPUB、PDF 等数十种格式之间互转。 `跨平台` `GPL-2.0`
-- [Weavon](https://github.com/weavon/weavon) - 用 Rust 编写的 Pandoc 3.14 替代品，支持 56 种输入与 83 种输出格式、Lua 5.4、citeproc、内置 PDF 引擎、RAG 分块与 MCP。 `跨平台` `Apache-2.0`
-- [MarkItDown](https://github.com/microsoft/markitdown) - 微软开源的 Python 工具，可将 PDF、Office 文档、图片、音频、HTML、ZIP 与 YouTube 链接等转换为供大模型使用的 Markdown。 `跨平台` `MIT`
 - [Koodo Reader](https://github.com/koodo-reader/koodo-reader) - 跨平台的电子书阅读器。 `跨平台` `AGPL-3.0`
 - [PdfCraft](https://github.com/storytold/pdfcraft) - 纯 Rust 编写的开源 PDF 阅读与编辑器，支持页面重组、合并拆分与加密保护。 `跨平台` `MIT OR Apache-2.0`
 - [WordCraft](https://github.com/storytold/wordcraft) - 纯 Rust 编写的开源文字处理软件，可直接在桌面与浏览器中使用。 `跨平台` `MIT OR Apache-2.0`
@@ -588,6 +587,7 @@
 - [ColorTxt](https://github.com/ssnangua/ColorTxt) - 本地 TXT 小说阅读器，支持内容上色、AI 阅读辅助与多格式电子书导入。 `跨平台` `MPL-2.0`
 - [Okular](https://github.com/KDE/okular) - KDE 出品的跨平台文档查看器。 `跨平台` `GPL-2.0`
 - [Open PDF Studio](https://github.com/OpenAEC-Foundation/open-pdf-studio) - PDF 查看与编辑器，支持标注、测量、OCR 与 DWG/DXF 导入。 `跨平台` `LGPL-3.0`
+- [Weavon](https://github.com/weavon/weavon) - 用 Rust 编写的 Pandoc 3.14 替代品，支持 56 种输入与 83 种输出格式、Lua 5.4、citeproc、内置 PDF 引擎、RAG 分块与 MCP。 `跨平台` `Apache-2.0`
 - [pdf24](https://www.pdf24.org/zh/) - 免费 PDF 工具箱，支持创建、编辑与转换。 `跨平台`
 - [pdfgear](https://www.pdfgear.com/zh/) - 免费 PDF 阅读与编辑器。 `跨平台`
 #### [笔记与 Markdown](lists/documents.md#笔记与-markdown)
@@ -601,9 +601,9 @@
 - [MarkFlowy](https://github.com/drl990114/MarkFlowy) - 本地优先的跨平台 Markdown 编辑器，支持 WYSIWYG 所见即所得与源码双模式编辑，内置 AI 助手与多格式导出。 `跨平台` `AGPL-3.0`
 - [NextTodo](https://github.com/JunieXD/NextTodo) - 以先后关系为核心的待办应用，聚焦当下可做的事项，支持自行部署与多端同步。 `跨平台` `MIT`
 - [Tinta](https://github.com/oipoistar/tinta) - 轻量的 Windows Markdown 阅读与编辑器，原生 C++ 与 Direct2D 渲染，支持目录导航、标签页、Mermaid 图表与 HTML/PDF/DOCX 导出。 `Windows` `MIT`
+- [Typora Next](https://github.com/konghaojie-k2/typora-next) - 面向技术文档的 Markdown 预览器，基于 Rust 与 Tauri，支持 KaTeX 公式、Mermaid 图表、代码高亮、划线批注、段落翻译与幻灯片放映。 `Windows` `macOS` `MIT`
 - [Glim](https://github.com/glimapp/glim) - macOS 文件查看器，支持 Markdown、源代码、Git 差异、PDF 与电子书阅读。 `macOS` `MIT`
 - [Vellora](https://github.com/mirad-tech/vellora) - 原生 Markdown 所见即所得编辑器，基于 C++/Qt 6 与 Rust，支持 F6 切换源码、双向链接、文件树、搜索替换与自动保存，默认不联网，另有 macOS 预览版。 `Windows` `Linux` `macOS` `MIT`
-- [Typora Next](https://github.com/konghaojie-k2/typora-next) - 面向技术文档的 Markdown 预览器，基于 Rust 与 Tauri，支持 KaTeX 公式、Mermaid 图表、代码高亮、划线批注、段落翻译与幻灯片放映。 `Windows` `macOS` `MIT`
 - [Typora](https://typora.io/) - 跨平台 Markdown 编辑器，所见即所得。 `跨平台`
 
 ### [健康](lists/health.md)
