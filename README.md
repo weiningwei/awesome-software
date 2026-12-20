@@ -6,7 +6,7 @@
 
 > 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-19 07:58:14 UTC。
 
-按功能整理的软件与字体清单，共收录 373 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
+按功能整理的软件与字体清单，共收录 374 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
 **怎么用**
 
@@ -480,6 +480,7 @@
 - [Skills Manager (jiweiyeah)](https://github.com/jiweiyeah/Skills-Manager) - 通过符号链接将 AI 技能同步到 32 个 AI 编程工具的开源桌面管理器。 `跨平台` `MIT`
 - [Magpie](https://github.com/yetone/magpie-releases) - 统一管理 Claude Code、Codex 等 AI 编程工具的模型与供应商，支持本地网关和故障切换。 `跨平台` `MIT`
 - [AI Skills Buddy](https://github.com/konnga/skill-buddy) - 管理与同步 AI 编程工具技能及 MCP 服务器的桌面工作台。 `跨平台` `MIT`
+- [Multica](https://github.com/multica-ai/multica) - 面向团队的 AI 编程代理协作工作台，将 Antigravity、Claude Code、Codex 等代理接入共享看板，支持任务分配、进度跟踪与 diff 审查，可自托管。 `跨平台` `Source-Available`
 
 ### [视频与直播](lists/video-live.md)
 
