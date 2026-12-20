@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-19 07:58:14 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-20 08:15:41 UTC。
 
 按功能整理的软件与字体清单，共收录 374 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
@@ -137,12 +137,12 @@
 - [Buzz](https://github.com/chidiwilliams/buzz) - 离线转录和翻译音频。 `跨平台` `MIT`
 - [Pot](https://github.com/pot-app/pot-desktop) - 划词翻译与 OCR 工具，支持多种翻译接口。 `跨平台` `GPL-3.0`
 - [CopyTranslator](https://github.com/CopyTranslator/CopyTranslator) - 监听剪贴板的翻译工具，自动清理复制文本中的换行并即时翻译。 `跨平台` `GPL-2.0`
+- [Hex](https://github.com/anomalyco/hex) - 本地离线的语音听写工具，按住快捷键说话即可在设备上转写并粘贴到当前应用，支持多模型、词表、输出处理步骤与听写历史。 `跨平台` `MIT`
 - [Whisper](https://github.com/Const-me/Whisper) - 基于 Whisper 模型的 Windows 本地语音识别工具。 `Windows` `MPL-2.0`
 - [STranslate](https://github.com/STranslate/STranslate) - 即用即走的翻译与 OCR 工具，支持划词翻译、截图识别与多翻译服务。 `Windows` `MIT`
 - [SmartSub](https://github.com/buxuku/SmartSub) - 基于本地 Whisper / FunASR 等模型的离线语音转字幕工具，支持字幕翻译、AI 配音与声音克隆、字幕烧录。 `跨平台` `MIT`
 - [OpenLess](https://github.com/Open-Less/openless) - 按住快捷键说话，松开后将 AI 润色的语音转写结果输入到当前应用。 `跨平台` `AGPL-3.0`
 - [TTime](https://github.com/InkTimeRecord/TTime) - 截图、划词、文字识别、AI、翻译软件。 `Windows` `Apache-2.0`
-- [Hex](https://github.com/anomalyco/hex) - 本地离线的语音听写工具，按住快捷键说话即可在设备上转写并粘贴到当前应用，支持多模型、词表、输出处理步骤与听写历史。 `跨平台` `MIT`
 
 ### [局域网传输](lists/local-transfer.md)
 
@@ -198,8 +198,8 @@
 - [WinRust](https://github.com/Lemxy/WinRust) - 用 Rust 编写的 Windows Shell 替代方案，包含任务栏、文件管理器、NTFS 搜索、任务管理器与磁盘清理。 `Windows` `Apache-2.0`
 - [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) - 将 macOS 动态壁纸移植到 Windows。 `Windows` `MPL-2.0`
 - [BongoCat (vladelaina)](https://github.com/vladelaina/BongoCat) - 桌面宠物猫，按键和鼠标操作时显示猫爪敲击动画，支持自定义模型。 `跨平台` `AGPL-3.0`
-- [Sucrose](https://github.com/Taiizor/Sucrose) - 动态壁纸引擎，支持多种交互式动态壁纸。 `Windows` `GPL-3.0`
 - [Lume Desktop](https://github.com/HloongDev/Lumedesktop) - Windows 桌面美化客户端，提供壁纸、Dock、任务栏美化、桌面组件、灵动岛与音乐组件。 `Windows` `AGPL-3.0`
+- [Sucrose](https://github.com/Taiizor/Sucrose) - 动态壁纸引擎，支持多种交互式动态壁纸。 `Windows` `GPL-3.0`
 - [Muelle](https://github.com/crafter-station/Muelle) - 仿 macOS 风格的 Windows 11 Dock 栏，支持毛玻璃效果、图标悬停放大与精灵动画。 `Windows` `MIT`
 - [fly-island](https://github.com/flyl1u/fly-island) - Windows 轻量灵动岛工具，可查看 AI Agent 会话与额度、接收微信与邮件提醒，并集成同步歌词、文件中转、剪贴板历史与快捷翻译。 `Windows` `GPL-3.0`
 - [KuroCat](https://github.com/chanke17/KuroCat) - 跨平台桌面宠物猫，响应键盘与数位板操作，可作为 OBS 透明叠加层。 `跨平台` `MIT`
@@ -382,8 +382,8 @@
 - [NotepadNext](https://github.com/dail8859/NotepadNext) - Notepad++ 的跨平台重新实现。 `跨平台` `GPL-3.0`
 - [VSRustium](https://github.com/rokartur/vsrustium) - 用 Rust 重写的 VS Code 风格代码编辑器。 `macOS` `Linux` `MIT`
 - [Notepad3](https://github.com/rizonesoft/Notepad3) - 基于 Scintilla 的轻量 Windows 文本编辑器。 `Windows` `BSD-3-Clause`
-- [Notepad4](https://github.com/zufuliu/notepad4) - Notepad2 的改进分支，支持语法高亮、代码折叠与自动补全。 `Windows` `BSD-3-Clause`
 - [Winc](https://github.com/DEEIX-AI/winc) - 用 Rust 构建的跨平台代码编辑器，自带渲染引擎，启动快、内存占用低，支持多光标、查找替换与并排对比。 `跨平台` `Apache-2.0`
+- [Notepad4](https://github.com/zufuliu/notepad4) - Notepad2 的改进分支，支持语法高亮、代码折叠与自动补全。 `Windows` `BSD-3-Clause`
 - [SideX](https://github.com/Sidenai/sidex) - 基于 Tauri 重新构建的 VS Code，保持相同架构，体积减小约 96%。 `跨平台` `MIT`
 - [Lithe](https://github.com/1lck/Lithe-IDEA) - 轻量级跨平台原生 IDE，核心使用 Rust 与 Go 编写，插件与服务按需加载。 `跨平台` `Apache-2.0`
 - [Sublime Text](https://www.sublimetext.com/) - 轻量的跨平台代码编辑器，支持多光标与插件扩展。 `跨平台`
@@ -473,6 +473,7 @@
 - [Orca](https://github.com/stablyai/orca) - 跨平台 AI 编程代理编排桌面应用，支持 Codex、Claude Code、OpenCode 等多代理并行运行于独立 Worktree。 `跨平台` `MIT`
 - [CC Switch](https://github.com/farion1231/cc-switch) - 跨平台的 Claude Code、Codex 等 AI 编程工具配置与切换管理器。 `跨平台` `MIT`
 - [T3 Code](https://github.com/pingdotgg/t3code) - 在本机运行并统一操控 AI 编程代理的跨平台客户端，支持 Claude Code、Codex、Cursor 等代理，可从手机继续会话与审批。 `跨平台` `MIT`
+- [Multica](https://github.com/multica-ai/multica) - 面向团队的 AI 编程代理协作工作台，将 Antigravity、Claude Code、Codex 等代理接入共享看板，支持任务分配、进度跟踪与 diff 审查，可自托管。 `跨平台` `Source-Available`
 - [herdr](https://github.com/herdrdev/herdr) - 运行在终端内的 AI 编程代理会话管理器，支持分屏、断线重连与多机连接，可托管 Claude Code、Codex 等代理。 `跨平台` `Apache-2.0`
 - [Codex++](https://github.com/BigPizzaV3/CodexPlusPlus) - 面向 OpenAI Codex / ChatGPT 桌面应用的外部启动器与管理工具，支持供应商切换、会话管理和界面增强。 `Windows` `macOS` `AGPL-3.0`
 - [cc-haha](https://github.com/NanmiCoder/cc-haha) - Claude Code 跨平台桌面工作台，支持多会话、Worktree、代码 diff 审查、技能市场与多模型接入。 `跨平台` `MIT`
@@ -480,7 +481,6 @@
 - [Skills Manager (jiweiyeah)](https://github.com/jiweiyeah/Skills-Manager) - 通过符号链接将 AI 技能同步到 32 个 AI 编程工具的开源桌面管理器。 `跨平台` `MIT`
 - [Magpie](https://github.com/yetone/magpie-releases) - 统一管理 Claude Code、Codex 等 AI 编程工具的模型与供应商，支持本地网关和故障切换。 `跨平台` `MIT`
 - [AI Skills Buddy](https://github.com/konnga/skill-buddy) - 管理与同步 AI 编程工具技能及 MCP 服务器的桌面工作台。 `跨平台` `MIT`
-- [Multica](https://github.com/multica-ai/multica) - 面向团队的 AI 编程代理协作工作台，将 Antigravity、Claude Code、Codex 等代理接入共享看板，支持任务分配、进度跟踪与 diff 审查，可自托管。 `跨平台` `Source-Available`
 
 ### [视频与直播](lists/video-live.md)
 
