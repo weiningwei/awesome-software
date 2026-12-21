@@ -4,7 +4,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；新增或修改条目请修改 `lists/` 下的对应分类文件。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-20 08:15:41 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-21 08:59:38 UTC。
 
 按功能整理的软件与字体清单，共收录 374 项。首页列出全部条目；目录点击可跳到对应分类；点击分类或子分类标题可打开分类页，查看星标、最新版本与发布日期。
 
@@ -124,8 +124,8 @@
 - [Lertaro](https://github.com/Lertaro/Lertaro) - 全局文件搜索与生产力启动器，Listary 和 Everything 的开源替代。 `Windows` `MIT`
 - [SwiftList](https://github.com/SwiftList/SwiftList) - 毫秒级本地文件搜索与启动工具。 `Windows` `MIT`
 - [PopDrop](https://github.com/hiforrest/PopDrop) - 按快捷键呼出置顶文件面板，集中查看、打开和拖放多个目录中的最新文件。 `Windows`
-- [Qx](https://github.com/mcxen/qx) - 基于 Tauri 的轻量应用启动器，可快速检索并启动程序。 `跨平台` `Source-Available`
 - [Lumen](https://github.com/Surfire/Lumen) - macOS 与 Windows 上的毫秒级全盘文件搜索工具，支持中文搜索、打开/保存对话框快速切换与内置本地 AI 助手。 `Windows` `macOS` `MIT`
+- [Qx](https://github.com/mcxen/qx) - 基于 Tauri 的轻量应用启动器，可快速检索并启动程序。 `跨平台` `Source-Available`
 - [Listary](https://www.listary.com/) - 搜索文件、快速跳转。 `Windows`
 
 ### [识别与翻译](lists/recognition-translation.md)
@@ -343,8 +343,8 @@
 
 - [Motrix](https://github.com/agalwood/Motrix) - 基于 aria2 的多线程下载器，支持 HTTP/FTP/BT 与磁力链。 `跨平台` `MIT`
 - [Gopeed](https://github.com/GopeedLab/gopeed) - Go 编写的跨平台下载器，支持 HTTP/BT/磁力链与扩展。 `跨平台` `GPL-3.0`
-- [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) - 全协议下载器，支持 HTTP/BT/FTP/M3U8/DASH/eD2k 及 YouTube/B站/GitHub/HF 解析。 `跨平台` `GPL-3.0`
 - [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) - 用 Rust 编写的跨平台下载管理器，支持 HTTP 下载与 BitTorrent（磁力链接、种子文件），并提供浏览器扩展。 `跨平台` `GPL-3.0`
+- [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) - 全协议下载器，支持 HTTP/BT/FTP/M3U8/DASH/eD2k 及 YouTube/B站/GitHub/HF 解析。 `跨平台` `GPL-3.0`
 - [ab-download-manager](https://github.com/amir1376/ab-download-manager) - 多线程下载管理器。 `Windows` `Apache-2.0`
 - [Rayburst](https://github.com/AnInsomniacy/rayburst) - 全功能下载管理器。 `跨平台` `MIT`
 - [FluxDown](https://github.com/zerx-lab/FluxDown) - Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent/磁力链/HLS/DASH。 `跨平台` `AGPL-3.0`
@@ -494,8 +494,8 @@
 - [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) - 基于 Flutter 的第三方哔哩哔哩客户端。 `跨平台` `GPL-3.0`
 - [BBLL](https://github.com/xiaye13579/BBLL) - 第三方哔哩哔哩 Android 客户端。 `Android`
 - [wiliwili](https://github.com/xfangfang/wiliwili) - 全平台第三方哔哩哔哩客户端，支持手柄操作。 `跨平台` `GPL-3.0`
-- [mpv.net](https://github.com/mpvnet-player/mpv.net) - 带现代 GUI 的 mpv 媒体播放器。 `Windows` `GPL-2.0`
 - [MyDouyin](https://github.com/margbug01/MyDouyin) - 开源的抖音桌面客户端，采用原生解码播放，支持弹幕与评论。 `Windows` `macOS` `Apache-2.0`
+- [mpv.net](https://github.com/mpvnet-player/mpv.net) - 带现代 GUI 的 mpv 媒体播放器。 `Windows` `GPL-2.0`
 - [Bili.Copilot](https://github.com/Richasy/Bili.Copilot) - B站第三方 Windows 桌面客户端。 `Windows` `GPL-3.0`
 - [LLPlayer](https://github.com/umlx5h/LLPlayer) - 面向语言学习的媒体播放器，支持双语字幕、Whisper 语音识别生成字幕与实时翻译。 `Windows` `GPL-3.0`
 - [MPC-BE](https://github.com/Aleksoid1978/MPC-BE) - 通用音频和视频播放器。 `Windows` `GPL-3.0`
@@ -545,8 +545,8 @@
 - [MusicPlayer2](https://github.com/zhongyang219/MusicPlayer2) - 常见音频格式的音频播放器。 `跨平台` `GPL-3.0`
 - [biu](https://github.com/wood3n/biu) - 基于 B 站公开接口的跨平台桌面音乐播放器。 `跨平台` `PolyForm-Noncommercial-1.0.0`
 - [TTKMusicplayer](https://github.com/Greedysky/TTKMusicplayer) - 音乐播放器模仿酷狗。 `跨平台` `GPL-3.0`
-- [musicxx](https://github.com/coolight7/musicxx) - 拟声，全格式本地/云盘/NAS 音视频播放器。 `跨平台` `MIT`
 - [CeruMusic](https://github.com/timeshiftsauce/CeruMusic) - 基于 Electron 与 Vue 的插件化桌面音乐播放器，通过自选合规插件接入音源。 `跨平台` `AGPL-3.0`
+- [musicxx](https://github.com/coolight7/musicxx) - 拟声，全格式本地/云盘/NAS 音视频播放器。 `跨平台` `MIT`
 - [VutronMusic](https://github.com/stark81/VutronMusic) - 高颜值的第三方网易云播放器，支持流媒体（navidrome/jellyfin/emby）与本地音乐。 `跨平台` `MIT`
 - [KugouMusic.NET](https://github.com/Linsxyx/KugouMusic.NET) - 轻量级跨平台酷狗音乐概念版播放器（.NET 10 + Avalonia）。 `跨平台` `MIT`
 - [FuoEvolve](https://github.com/feeluown/FuoEvolve) - 基于 FeelUOwn 的跨平台音乐播放器。 `跨平台` `GPL-3.0`
@@ -604,8 +604,8 @@
 - [NextTodo](https://github.com/JunieXD/NextTodo) - 以先后关系为核心的待办应用，聚焦当下可做的事项，支持自行部署与多端同步。 `跨平台` `MIT`
 - [Tinta](https://github.com/oipoistar/tinta) - 轻量的 Windows Markdown 阅读与编辑器，原生 C++ 与 Direct2D 渲染，支持目录导航、标签页、Mermaid 图表与 HTML/PDF/DOCX 导出。 `Windows` `MIT`
 - [Typora Next](https://github.com/konghaojie-k2/typora-next) - 面向技术文档的 Markdown 预览器，基于 Rust 与 Tauri，支持 KaTeX 公式、Mermaid 图表、代码高亮、划线批注、段落翻译与幻灯片放映。 `Windows` `macOS` `MIT`
-- [Glim](https://github.com/glimapp/glim) - macOS 文件查看器，支持 Markdown、源代码、Git 差异、PDF 与电子书阅读。 `macOS` `MIT`
 - [Vellora](https://github.com/mirad-tech/vellora) - 原生 Markdown 所见即所得编辑器，基于 C++/Qt 6 与 Rust，支持 F6 切换源码、双向链接、文件树、搜索替换与自动保存，默认不联网，另有 macOS 预览版。 `Windows` `Linux` `macOS` `MIT`
+- [Glim](https://github.com/glimapp/glim) - macOS 文件查看器，支持 Markdown、源代码、Git 差异、PDF 与电子书阅读。 `macOS` `MIT`
 - [Typora](https://typora.io/) - 跨平台 Markdown 编辑器，所见即所得。 `跨平台`
 
 ### [健康](lists/health.md)
