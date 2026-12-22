@@ -613,6 +613,7 @@
 [↑ 回到目录](#分类)
 
 - [openGym](https://github.com/DuarteSantos8/openGym) - 健身与自重训练记录工具，支持训练计划、记录与肌群统计，可自托管或在手机端使用。 `跨平台` `AGPL-3.0`
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - 开源多语言临床健康百科与营养评估工具库，提供本地计算器、5 个 Agent 技能与免鉴权 MCP 接口。 `Web` `CC-BY-4.0`
 
 ## 相关资源
 
