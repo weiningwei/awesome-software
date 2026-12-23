@@ -45,6 +45,13 @@ def badge_static(day: str) -> str:
     return f"![Date](https://img.shields.io/badge/{day.replace('-', '--')}-1a7f37)"
 
 
+def badge_release(repo: str) -> str:
+    return (
+        f"![GitHub Release](https://img.shields.io/github/v/release/{repo}"
+        "?label=&style=flat)"
+    )
+
+
 def badge_dynamic(repo: str) -> str:
     return (
         f"![GitHub Release Date](https://img.shields.io/github/release-date/{repo}"
@@ -195,6 +202,8 @@ def rewrite(
                 cells[2] = cells[3] = ""
                 without_date += 1
             else:
+                if not cells[2]:
+                    cells[2] = badge_release(repo)
                 cells[3] = badge_static(day) if style == "static" else badge_dynamic(repo)
             new_line = "| " + " | ".join(cells) + " |"
             if new_line == line:
