@@ -2,7 +2,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；条目格式见 [贡献指南](CONTRIBUTING.md)。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-23 08:50:35 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-24 08:55:16 UTC。
 
 **怎么用**
 
@@ -78,8 +78,8 @@
 - [snow-shot](https://github.com/mg-chao/snow-shot) - 截图与录屏工具，支持标注、长截图、贴图与离线 OCR。 `跨平台` `GPL-3.0`
 - [eSearch](https://github.com/xushengfeng/eSearch) - 截屏、离线 OCR 与以图搜图工具。 `Windows` `GPL-3.0`
 - [SnowAir](https://github.com/CM-idea/SnowAir) - 轻量的 Windows 截图与标注工具，支持长截图、录屏、贴图、OCR 与翻译。 `Windows` `Apache-2.0`
-- [pear-rec](https://github.com/027xiguapi/pear-rec) - 截屏、录屏和录音软件。 `跨平台` `Apache-2.0`
 - [sniplite](https://github.com/MrTangLuyao/sniplite) - 核心用汇编编写的轻量截图与贴图工具，支持长截图与 OCR。 `Windows` `MIT`
+- [pear-rec](https://github.com/027xiguapi/pear-rec) - 截屏、录屏和录音软件。 `跨平台` `Apache-2.0`
 - [jietuba](https://github.com/1003129155/jietuba) - Windows 截图工具，支持长截图、标注、OCR、翻译、钉图、GIF 录制与剪贴板历史。 `Windows` `MIT`
 - [Kiri (yuxino)](https://github.com/yuxino/Kiri) - 跨平台截图与录屏工具，内置标注编辑与本地 OCR 文字识别。 `跨平台` `MIT`
 - [PixWit](https://github.com/yun-cun-li/PixWit) - 截图、录屏与简易视频剪辑工具，支持贴图、标注、OCR 与 GIF 转换。 `Windows` `GPL-3.0`
@@ -150,8 +150,8 @@
 [↑ 回到目录](#分类)
 
 - [RustDesk](https://github.com/rustdesk/rustdesk) - 可自托管的开源远程桌面工具，可连接与远程控制其他设备，作为 TeamViewer 的替代。 `跨平台` `AGPL-3.0`
-- [CrossDesk](https://github.com/kunkundi/crossdesk) - 轻量级跨平台远程桌面工具，支持 Web 客户端访问。 `跨平台` `GPL-3.0`
 - [TailRemote](https://github.com/LewisOrton/tailremote) - 通过 Tailscale 或局域网直连的低延迟远程桌面工具，原生宿主支持 macOS、Windows 与 Linux，以 P2P WebRTC 串流到浏览器查看。 `跨平台` `AGPL-3.0`
+- [CrossDesk](https://github.com/kunkundi/crossdesk) - 轻量级跨平台远程桌面工具，支持 Web 客户端访问。 `跨平台` `GPL-3.0`
 - [1Remote](https://github.com/1Remote/1Remote) - 统一管理 RDP、SSH、VNC、sFTP 等远程连接的会话管理器。 `Windows` `GPL-3.0`
 - [AirHand](https://github.com/sqlpxc/airhand) - 基于 QUIC 传输的跨平台远程桌面工具，支持硬件编解码，最高 120 fps。 `跨平台` `MIT`
 - [SubnetDesk](https://github.com/zibo-chen/SubnetDesk) - 基于 RustDesk 的局域网远程桌面工具，仅在本地网络内直连，不经公网中转。 `跨平台` `AGPL-3.0`
@@ -260,8 +260,8 @@
 - [DragonKMS](http://www.yishimei.cn/network/319.html) - Windows KMS 激活工具。 `Windows`
 #### [安卓应用运行](lists/system.md#安卓应用运行)
 
-- [WSABuilds](https://github.com/MustardChef/WSABuilds) - 提供集成 Google Play 与 Magisk 的 Windows Subsystem for Android 预编译版本，用于在 Windows 10 与 11 上运行安卓应用。 `Windows` `AGPL-3.0`
 - [iDroid](https://github.com/tiann/iDroid) - 在 Android 手机上以普通应用方式原生运行未修改的 iOS 系统与 IPA 应用，无需 root 或刷机。 `Android` `GPL-3.0`
+- [WSABuilds](https://github.com/MustardChef/WSABuilds) - 提供集成 Google Play 与 Magisk 的 Windows Subsystem for Android 预编译版本，用于在 Windows 10 与 11 上运行安卓应用。 `Windows` `AGPL-3.0`
 - [ApkStart](https://github.com/RoutineMiku/apkstart) - Windows 上的安卓应用运行器，双击 APK 即安装并以独立窗口运行，内置 QEMU 运行时。 `Windows` `MIT`
 - [Waydroid](https://github.com/waydroid/waydroid) - 基于容器在 Linux 上启动完整 Android 系统，并以桌面窗口运行安卓应用。 `Linux` `GPL-3.0`
 - [Reims-Go](https://github.com/Nwflower/Reims-Go) - 在 Windows 10/11 x64 上运行带 GPU 图形加速的 macOS 虚拟机，便携开箱即用。 `Windows` `Apache-2.0`
