@@ -17,6 +17,7 @@
 | [ClashMi](https://github.com/KaringX/clashmi) | ![GitHub Repo stars](https://img.shields.io/github/stars/KaringX/clashmi?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/KaringX/clashmi?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--23-1a7f37) | 基于 mihomo 内核的跨平台 Clash 客户端，覆盖 Windows、macOS、Linux、Android 与 iOS。 `跨平台` `Android` `GPL-3.0` |
 | [GUI.for.Clash](https://github.com/GUI-for-Cores/GUI.for.Clash) | ![GitHub Repo stars](https://img.shields.io/github/stars/GUI-for-Cores/GUI.for.Clash?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/GUI-for-Cores/GUI.for.Clash?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--10-1a7f37) | 基于 Wails 与 Vue 3 的 mihomo 图形客户端，支持插件与自定义规则配置。 `跨平台` `GPL-3.0` |
 | [Pandora Box](https://github.com/snakem982/Pandora-Box) | ![GitHub Repo stars](https://img.shields.io/github/stars/snakem982/Pandora-Box?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/snakem982/Pandora-Box?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--19-1a7f37) | 基于 mihomo 内核的跨平台代理客户端，支持订阅管理、配置切换与系统代理。 `跨平台` `GPL-3.0` |
+| [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | ![GitHub Repo stars](https://img.shields.io/github/stars/DavidVoitenko/proxy-workbench?label=&style=flat) | | | 免费 VPN 和免费代理二合一，自动寻找公开服务器、逐个检测并连接能用的。 `跨平台` `Android` `AGPL-3.0` |
 
 ## 网络加速
 
