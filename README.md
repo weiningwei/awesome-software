@@ -2,7 +2,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；条目格式见 [贡献指南](CONTRIBUTING.md)。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-24 08:55:16 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-25 09:04:50 UTC。
 
 **怎么用**
 
@@ -241,8 +241,8 @@
 
 - [mise](https://github.com/jdx/mise) - 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT`
 - [UniGetUI](https://github.com/marticliment/UniGetUI) - 统一管理 winget/Chocolatey/Scoop 等多种包管理器的图形界面。 `Windows` `MIT`
-- [WinGet](https://github.com/microsoft/winget-cli) - 微软官方 Windows 包管理器。 `Windows` `MIT`
 - [Komi Store](https://github.com/komi-store/komi-store) - 应用商店，可浏览并一键安装 GitHub、Codeberg 与 Forgejo 上发布的软件。 `跨平台` `Apache-2.0`
+- [WinGet](https://github.com/microsoft/winget-cli) - 微软官方 Windows 包管理器。 `Windows` `MIT`
 - [Scoop](https://github.com/ScoopInstaller/Scoop) - Windows 命令行包管理器，免管理员权限安装开发工具。 `Windows` `Unlicense OR MIT`
 - [Chocolatey](https://github.com/chocolatey/choco) - Windows 命令行包管理器。 `Windows` `Apache-2.0`
 - [Droid-ify](https://github.com/Droid-ify/client) - 基于 F-Droid 的现代化 Android 应用商店客户端。 `Android` `GPL-3.0`
@@ -340,8 +340,8 @@
 - [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) - 全协议下载器，支持 HTTP/BT/FTP/M3U8/DASH/eD2k 及 YouTube/B站/GitHub/HF 解析。 `跨平台` `GPL-3.0`
 - [ab-download-manager](https://github.com/amir1376/ab-download-manager) - 多线程下载管理器。 `Windows` `Apache-2.0`
 - [Rayburst](https://github.com/AnInsomniacy/rayburst) - 全功能下载管理器。 `跨平台` `MIT`
-- [FluxDown](https://github.com/zerx-lab/FluxDown) - Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent/磁力链/HLS/DASH。 `跨平台` `AGPL-3.0`
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - 基于 Rust 与 Tauri 的跨平台多线程下载管理器，支持浏览器接管、视频与音频下载、BitTorrent 与断点续传。 `跨平台` `MIT`
+- [FluxDown](https://github.com/zerx-lab/FluxDown) - Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent/磁力链/HLS/DASH。 `跨平台` `AGPL-3.0`
 - [Plexo](https://github.com/anmolkapil/plexo) - 通过合并多个网络连接并行加速下载的下载器。 `跨平台` `MIT`
 - [Varia](https://github.com/giantpinkrobots/varia) - aria2 与 yt-dlp 的图形前端下载管理器，支持普通文件、BT 种子与视频/音频流下载。 `跨平台` `MPL-2.0`
 - [Hydra](https://github.com/ja7ad/hydra) - 跨平台下载管理器，通过多连接与多镜像分片加速下载，支持 HTTP/FTP/Metalink 并提供命令行、TUI 与桌面 GUI。 `跨平台` `GPL-3.0`
@@ -495,8 +495,8 @@
 - [AfuseKt-release](https://github.com/AttemptD/AfuseKt-release) - AfuseKt 移动端动漫追番应用。 `Android`
 - [EasyBangumi](https://github.com/easybangumiorg/EasyBangumi) - 追番看番的 Android 客户端。 `Android` `Apache-2.0`
 - [BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) - PotPlayer 哔哩哔哩插件。 `Windows`
-- [KikoPlay](https://github.com/KikoPlayProject/KikoPlay) - 全功能弹幕播放器。 `Windows` `GPL-3.0`
 - [红果短剧 TV](https://github.com/aston314/hongguo-tv-releases) - 第三方红果短剧客户端，支持 Android TV、webOS、macOS、Windows 与 Linux。 `跨平台`
+- [KikoPlay](https://github.com/KikoPlayProject/KikoPlay) - 全功能弹幕播放器。 `Windows` `GPL-3.0`
 - [Transub Player](https://github.com/dlsandy/Transub-Player) - Windows 视频播放器，内置语音识别实时生成字幕，并翻译为双语对照显示。 `Windows`
 - [mpv-winbuild-cmake](https://github.com/shinchiro/mpv-winbuild-cmake) - mpv 播放器的 Windows 预编译构建。 `跨平台`
 - [TVBox Desktop](https://github.com/hgtuj5688/tvbox-desktop) - Windows 影视聚合客户端，兼容 TVBox 配置订阅格式，支持聚合搜索、电视直播与多线路播放。 `Windows` `MIT`
