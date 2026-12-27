@@ -104,6 +104,7 @@
 - [Ditto](https://github.com/sabrogden/Ditto) - Windows 剪贴板管理器，保存历史记录并支持检索。 `Windows` `GPL-3.0`
 - [QuickClipboard](https://github.com/mosheng1/QuickClipboard) - 剪贴板增强工具，支持截图贴图。 `Windows` `Apache-2.0`
 - [ClipboardX](https://github.com/GXSZone/ClipboardX) - 纯本地运行的加密剪贴板管理器与账号保险箱，支持全局热键、离线 OCR、桌面贴图与端到端加密同步。 `跨平台` `MIT`
+- [PastePlus](https://github.com/k7airos/PastePlus) - 原生跨平台剪贴板管理器，集成历史记录、截图与滚动长截图、录屏、贴图、OCR、待办与二维码工具，数据本地存储并支持设备间加密同步。 `跨平台` `GPL-3.0`
 
 ### [文件搜索与启动](lists/search-launch.md)
 
@@ -120,6 +121,8 @@
 - [Lumen](https://github.com/Surfire/Lumen) - macOS 与 Windows 上的毫秒级全盘文件搜索工具，支持中文搜索、打开/保存对话框快速切换与内置本地 AI 助手。 `Windows` `macOS` `MIT`
 - [Qx](https://github.com/mcxen/qx) - 基于 Tauri 的轻量应用启动器，可快速检索并启动程序。 `跨平台` `Source-Available`
 - [Listary](https://www.listary.com/) - 搜索文件、快速跳转。 `Windows`
+- [DigUp](https://github.com/ARahim3/DigUp) - 本地语义文件搜索工具，基于 EmbeddingGemma 2 离线检索图片、PDF、文档、音视频与代码内容，支持多语言描述搜索。 `跨平台` `MIT`
+- [Pane](https://github.com/LBEILC/Pane) - Windows 11 磨砂玻璃效率工具，集成应用启动器、文件搜索、剪贴板历史、截图、鼠标手势、翻译与 AI 助手。 `Windows` `GPL-3.0`
 
 ### [识别与翻译](lists/recognition-translation.md)
 
@@ -201,6 +204,7 @@
 - [openFences](https://github.com/weiweigogo/openFrence) - 轻量级 Windows 桌面图标分组管理工具，Stardock Fences 的开源替代。 `Windows` `MIT`
 - [Cursors](https://github.com/rohzzn/cursors) - Windows 鼠标指针切换工具，内置 60 套方案，支持导入本地光标包与社区光标库。 `Windows` `MIT`
 - [DeskBox](https://github.com/Tianyu199509/DeskBox) - Windows 桌面整理与 WinUI 3 小组件工具，支持文件分组、剪贴板历史、全局搜索、待办笔记、天气与音乐组件，可作为 Stardock Fences 的开源替代。 `Windows` `GPL-3.0`
+- [DotIsle](https://github.com/Heiamer/DotIsle) - Windows 桌面灵动岛与小组件工具，提供实时歌词、音乐控制、专注计时、待办提醒、硬件监控与桌面组件。 `Windows` `MIT`
 #### [窗口与桌面工具](lists/desktop-input.md#窗口与桌面工具)
 
 - [deskflow](https://github.com/deskflow/deskflow) - 局域网共享鼠标和键盘。 `跨平台` `GPL-2.0`
@@ -347,6 +351,7 @@
 - [Varia](https://github.com/giantpinkrobots/varia) - aria2 与 yt-dlp 的图形前端下载管理器，支持普通文件、BT 种子与视频/音频流下载。 `跨平台` `MPL-2.0`
 - [Hydra](https://github.com/ja7ad/hydra) - 跨平台下载管理器，通过多连接与多镜像分片加速下载，支持 HTTP/FTP/Metalink 并提供命令行、TUI 与桌面 GUI。 `跨平台` `GPL-3.0`
 - [SwiftDL](https://github.com/harshsinghsv/swiftdl) - 用 Rust 与 Tauri 编写的跨平台下载管理器，支持多连接分片、断点续传与浏览器扩展。 `跨平台` `MIT`
+- [GeZi-downloader](https://github.com/huaotem-bot/GeZi-downloader) - Windows 四网盘下载器，支持夸克、UC、阿里云盘与迅雷云盘分享链接解析、多连接并发、断点续传与边下边播。 `Windows` `AGPL-3.0`
 #### [视频与流媒体下载](lists/download.md#视频与流媒体下载)
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - 命令行视频下载器（youtube-dl 分支）。 `跨平台` `AGPL-3.0`
@@ -361,6 +366,7 @@
 - [BILIBILIAS](https://github.com/1250422131/bilibilias) - 哔哩哔哩视频解析工具。 `Android`
 - [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf) - youtube-dl 与 yt-dlp 的 WPF 图形界面。 `Windows` `GPL-3.0`
 - [Vividl](https://github.com/Bluegrams/Vividl) - yt-dlp 的 Windows 图形界面。 `Windows` `BSD-3-Clause`
+- [musicdl](https://github.com/CharlesPikachu/musicdl) - 纯 Python 编写的轻量级音乐下载器，支持网易云音乐、QQ 音乐、酷狗、酷我、汽水音乐、Bilibili、YouTube、Spotify 等数十个音乐与有声读物平台。 `跨平台` `PolyForm-Noncommercial-1.0.0`
 
 ### [开发工具](lists/development.md)
 
@@ -586,6 +592,7 @@
 - [Weavon](https://github.com/weavon/weavon) - 用 Rust 编写的 Pandoc 3.14 替代品，支持 56 种输入与 83 种输出格式、Lua 5.4、citeproc、内置 PDF 引擎、RAG 分块与 MCP。 `跨平台` `Apache-2.0`
 - [pdf24](https://www.pdf24.org/zh/) - 免费 PDF 工具箱，支持创建、编辑与转换。 `跨平台`
 - [pdfgear](https://www.pdfgear.com/zh/) - 免费 PDF 阅读与编辑器。 `跨平台`
+- [Filee](https://github.com/KnifeLemon/Filee) - 开源离线文件格式转换工具，拖拽文件即可在光标处选择目标格式，支持图片、PDF、Office、电子书、音视频与压缩包等数百种格式。 `跨平台` `MIT`
 #### [笔记与 Markdown](lists/documents.md#笔记与-markdown)
 
 - [AFFiNE](https://github.com/toeverything/AFFiNE) - 集文档、白板画布与数据库于一体的本地优先开源知识库，可作为 Notion 与 Miro 的替代，支持多端同步与自托管。 `跨平台` `MIT`
@@ -602,6 +609,8 @@
 - [Glim](https://github.com/glimapp/glim) - macOS 文件查看器，支持 Markdown、源代码、Git 差异、PDF 与电子书阅读。 `macOS` `MIT`
 - [Typora](https://typora.io/) - 跨平台 Markdown 编辑器，所见即所得。 `跨平台`
 - [AutumnMark](https://github.com/Autumn-one/autumnmark) - 开源桌面 Markdown 编辑器，支持单文件内嵌图片与 Excalidraw 绘图、内容标签页、KaTeX 公式、Mermaid 图表与交互动效主题。 `跨平台` `MIT`
+- [Plinth](https://github.com/DEEIX-AI/plinth) - 用 Rust 编写的原生 Markdown 编辑器，支持实时排版、源码与分屏编辑、离线 LaTeX 公式与 Mermaid 图表、多格式导出及本地文件管理。 `跨平台` `GPL-3.0-or-later`
+- [Wiwme](https://github.com/qytwyw/wiwme) - 轻量级本地 Markdown 编辑器，基于 Tauri，支持所见即所得、双面板编辑、多主题与自定义 CSS、多格式导出。 `Windows`
 
 ### [健康](lists/health.md)
 
