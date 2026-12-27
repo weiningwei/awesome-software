@@ -24,6 +24,7 @@
 | [Weavon](https://github.com/weavon/weavon) | ![GitHub Repo stars](https://img.shields.io/github/stars/weavon/weavon?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/weavon/weavon?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--22-1a7f37) | 用 Rust 编写的 Pandoc 3.14 替代品，支持 56 种输入与 83 种输出格式、Lua 5.4、citeproc、内置 PDF 引擎、RAG 分块与 MCP。 `跨平台` `Apache-2.0` |
 | [pdf24](https://www.pdf24.org/zh/) |  |  |  | 免费 PDF 工具箱，支持创建、编辑与转换。 `跨平台` |
 | [pdfgear](https://www.pdfgear.com/zh/) |  |  |  | 免费 PDF 阅读与编辑器。 `跨平台` |
+| [Filee](https://github.com/KnifeLemon/Filee) | ![GitHub Repo stars](https://img.shields.io/github/stars/KnifeLemon/Filee?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/KnifeLemon/Filee?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--23-1a7f37) | 开源离线文件格式转换工具，拖拽文件即可在光标处选择目标格式，支持图片、PDF、Office、电子书、音视频与压缩包等数百种格式。 `跨平台` `MIT` |
 
 ## 笔记与 Markdown
 
