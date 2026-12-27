@@ -176,6 +176,7 @@
 - [ClashMi](https://github.com/KaringX/clashmi) - 基于 mihomo 内核的跨平台 Clash 客户端，覆盖 Windows、macOS、Linux、Android 与 iOS。 `跨平台` `Android` `GPL-3.0`
 - [GUI.for.Clash](https://github.com/GUI-for-Cores/GUI.for.Clash) - 基于 Wails 与 Vue 3 的 mihomo 图形客户端，支持插件与自定义规则配置。 `跨平台` `GPL-3.0`
 - [Pandora Box](https://github.com/snakem982/Pandora-Box) - 基于 mihomo 内核的跨平台代理客户端，支持订阅管理、配置切换与系统代理。 `跨平台` `GPL-3.0`
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - 免费 VPN 和免费代理二合一，自动寻找公开服务器、逐个检测并连接能用的。 `跨平台` `Android` `AGPL-3.0`
 #### [网络加速](lists/network-proxy.md#网络加速)
 
 - [Watt Toolkit](https://github.com/BeyondDimension/SteamTools) - 开源跨平台工具箱，可加速 Steam 社区与 GitHub 等服务的访问。 `跨平台` `GPL-3.0`
