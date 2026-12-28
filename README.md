@@ -206,6 +206,7 @@
 - [DotIsle](https://github.com/Heiamer/DotIsle) - Windows 桌面灵动岛与小组件工具，提供实时歌词、音乐控制、专注计时、待办提醒、硬件监控与桌面组件。 `Windows` `MIT`
 - [openFences](https://github.com/weiweigogo/openFrence) - 轻量级 Windows 桌面图标分组管理工具，Stardock Fences 的开源替代。 `Windows` `MIT`
 - [Cursors](https://github.com/rohzzn/cursors) - Windows 鼠标指针切换工具，内置 60 套方案，支持导入本地光标包与社区光标库。 `Windows` `MIT`
+- [Smooth](https://github.com/fursonek/smooth) - 用 Rust 编写的 Windows 11 Shell 替代工具，以悬浮玻璃岛栏取代任务栏，并集成开始菜单、窗口切换、剪贴板历史、快捷设置与桌面小组件。 `Windows` `GPL-3.0`
 #### [窗口与桌面工具](lists/desktop-input.md#窗口与桌面工具)
 
 - [deskflow](https://github.com/deskflow/deskflow) - 局域网共享鼠标和键盘。 `跨平台` `GPL-2.0`
