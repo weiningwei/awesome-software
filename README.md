@@ -2,7 +2,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；条目格式见 [贡献指南](CONTRIBUTING.md)。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-28 09:52:48 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-29 09:40:54 UTC。
 
 **怎么用**
 
@@ -114,8 +114,8 @@
 - [Rubick](https://github.com/rubickCenter/rubick) - 基于 Electron 的插件化效率工具箱。 `跨平台` `MIT`
 - [DigUp](https://github.com/ARahim3/DigUp) - 本地语义文件搜索工具，基于 EmbeddingGemma 2 离线检索图片、PDF、文档、音视频与代码内容，支持多语言描述搜索。 `跨平台` `MIT`
 - [GeekDesk](https://github.com/BookerLiu/GeekDesk) - 桌面快速启动工具。 `Windows` `Apache-2.0`
-- [Win顺（WinShun）](https://github.com/LingCore/WinShun) - Windows 快速搜索启动器，支持拼音搜索文件、Word/Excel/PDF 全文搜索、剪贴板历史与插件。 `Windows` `MIT`
 - [Tools3000](https://github.com/yuan278501381/Tools3000) - 原生 C++/Rust 编写的 Windows 效率工具箱，以即时文件与内容搜索为核心，另含剪贴板历史、窗口管理、离线 OCR、录屏与鼠标手势等。 `Windows` `GPL-3.0`
+- [Win顺（WinShun）](https://github.com/LingCore/WinShun) - Windows 快速搜索启动器，支持拼音搜索文件、Word/Excel/PDF 全文搜索、剪贴板历史与插件。 `Windows` `MIT`
 - [Lertaro](https://github.com/Lertaro/Lertaro) - 全局文件搜索与生产力启动器，Listary 和 Everything 的开源替代。 `Windows` `MIT`
 - [SwiftList](https://github.com/SwiftList/SwiftList) - 毫秒级本地文件搜索与启动工具。 `Windows` `MIT`
 - [PopDrop](https://github.com/hiforrest/PopDrop) - 按快捷键呼出置顶文件面板，集中查看、打开和拖放多个目录中的最新文件。 `Windows`
@@ -194,6 +194,7 @@
 - [Lively Wallpaper](https://github.com/rocksdanister/lively) - Windows 动态壁纸引擎，支持视频与网页壁纸。 `Windows` `GPL-3.0`
 - [WinRust](https://github.com/Lemxy/WinRust) - 用 Rust 编写的 Windows Shell 替代方案，包含任务栏、文件管理器、NTFS 搜索、任务管理器与磁盘清理。 `Windows` `Apache-2.0`
 - [DeskBox](https://github.com/Tianyu199509/DeskBox) - Windows 桌面整理与 WinUI 3 小组件工具，支持文件分组、剪贴板历史、全局搜索、待办笔记、天气与音乐组件，可作为 Stardock Fences 的开源替代。 `Windows` `GPL-3.0`
+- [Smooth](https://github.com/fursonek/smooth) - 用 Rust 编写的 Windows 11 Shell 替代工具，以悬浮玻璃岛栏取代任务栏，并集成开始菜单、窗口切换、剪贴板历史、快捷设置与桌面小组件。 `Windows` `GPL-3.0`
 - [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) - 将 macOS 动态壁纸移植到 Windows。 `Windows` `MPL-2.0`
 - [BongoCat (vladelaina)](https://github.com/vladelaina/BongoCat) - 桌面宠物猫，按键和鼠标操作时显示猫爪敲击动画，支持自定义模型。 `跨平台` `AGPL-3.0`
 - [Lume Desktop](https://github.com/HloongDev/Lumedesktop) - Windows 桌面美化客户端，提供壁纸、Dock、任务栏美化、桌面组件、灵动岛与音乐组件。 `Windows` `AGPL-3.0`
@@ -206,7 +207,6 @@
 - [DotIsle](https://github.com/Heiamer/DotIsle) - Windows 桌面灵动岛与小组件工具，提供实时歌词、音乐控制、专注计时、待办提醒、硬件监控与桌面组件。 `Windows` `MIT`
 - [openFences](https://github.com/weiweigogo/openFrence) - 轻量级 Windows 桌面图标分组管理工具，Stardock Fences 的开源替代。 `Windows` `MIT`
 - [Cursors](https://github.com/rohzzn/cursors) - Windows 鼠标指针切换工具，内置 60 套方案，支持导入本地光标包与社区光标库。 `Windows` `MIT`
-- [Smooth](https://github.com/fursonek/smooth) - 用 Rust 编写的 Windows 11 Shell 替代工具，以悬浮玻璃岛栏取代任务栏，并集成开始菜单、窗口切换、剪贴板历史、快捷设置与桌面小组件。 `Windows` `GPL-3.0`
 #### [窗口与桌面工具](lists/desktop-input.md#窗口与桌面工具)
 
 - [deskflow](https://github.com/deskflow/deskflow) - 局域网共享鼠标和键盘。 `跨平台` `GPL-2.0`
@@ -315,8 +315,8 @@
 - [Dism++](https://github.com/Chuyu-Team/Dism-Multi-language) - 基于 DISM 的 Windows 系统优化与清理工具。 `Windows` `MIT`
 - [DriverStore Explorer](https://github.com/lostindark/DriverStoreExplorer) - Windows 驱动仓库管理工具，可枚举、导出并删除已安装的驱动包。 `Windows` `GPL-2.0`
 - [FluentCleaner](https://github.com/builtbybel/FluentCleaner) - 基于 WinUI 3 的 Windows 系统清理工具（支持终端控制和多数据库）。 `Windows` `MIT`
-- [BleachBit](https://github.com/bleachbit/bleachbit) - 跨平台系统清理与磁盘空间释放工具。 `跨平台` `GPL-3.0`
 - [MangoDisk](https://github.com/harry0703/MangoDisk) - 以安全为首要考量的磁盘清理与磁盘空间分析工具。 `跨平台` `GPL-3.0`
+- [BleachBit](https://github.com/bleachbit/bleachbit) - 跨平台系统清理与磁盘空间释放工具。 `跨平台` `GPL-3.0`
 - [WindowsCleaner](https://github.com/darkmatter2048/WindowsCleaner) - Windows C 盘清理工具，扫描并清理系统垃圾与缓存文件以释放磁盘空间。 `Windows` `CC BY-NC-SA 4.0`
 - [LightC](https://github.com/Chunyu33/light-c) - C 盘清理工具，快速定位并删除冗余文件。 `Windows` `Source-Available`
 - [WindirStat](https://github.com/windirstat/windirstat) - 磁盘空间使用统计查看与清理工具。 `Windows` `GPL-2.0`
