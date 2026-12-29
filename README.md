@@ -207,6 +207,7 @@
 - [DotIsle](https://github.com/Heiamer/DotIsle) - Windows 桌面灵动岛与小组件工具，提供实时歌词、音乐控制、专注计时、待办提醒、硬件监控与桌面组件。 `Windows` `MIT`
 - [openFences](https://github.com/weiweigogo/openFrence) - 轻量级 Windows 桌面图标分组管理工具，Stardock Fences 的开源替代。 `Windows` `MIT`
 - [Cursors](https://github.com/rohzzn/cursors) - Windows 鼠标指针切换工具，内置 60 套方案，支持导入本地光标包与社区光标库。 `Windows` `MIT`
+- [frame-rust](https://github.com/aliumutidiz/frame-rust) - 用 Rust 编写的动态壁纸与桌面小组件工具，兼容 Wallpaper Engine 场景，支持视频、网页、Live2D 壁纸与百余款桌面组件。 `Windows` `Linux` `GPL-3.0`
 #### [窗口与桌面工具](lists/desktop-input.md#窗口与桌面工具)
 
 - [deskflow](https://github.com/deskflow/deskflow) - 局域网共享鼠标和键盘。 `跨平台` `GPL-2.0`
