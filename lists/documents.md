@@ -25,6 +25,7 @@
 | [Weavon](https://github.com/weavon/weavon) | ![GitHub Repo stars](https://img.shields.io/github/stars/weavon/weavon?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/weavon/weavon?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--27-1a7f37) | 用 Rust 编写的 Pandoc 3.14 替代品，支持 56 种输入与 83 种输出格式、Lua 5.4、citeproc、内置 PDF 引擎、RAG 分块与 MCP。 `跨平台` `Apache-2.0` |
 | [pdf24](https://www.pdf24.org/zh/) |  |  |  | 免费 PDF 工具箱，支持创建、编辑与转换。 `跨平台` |
 | [pdfgear](https://www.pdfgear.com/zh/) |  |  |  | 免费 PDF 阅读与编辑器。 `跨平台` |
+| [GenOffice](https://github.com/genspark-ai/genoffice) | ![GitHub Repo stars](https://img.shields.io/github/stars/genspark-ai/genoffice?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/genspark-ai/genoffice?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--26-1a7f37) | 开源 AI 办公套件，内置文档、表格、幻灯片、PDF、Markdown 与 HTML 编辑器及 AI 智能体，提供 CLI 与 agent skill 在本地创建和编辑 Office 文件。 `跨平台` `Apache-2.0` |
 
 ## 笔记与 Markdown
 

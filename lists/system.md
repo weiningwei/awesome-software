@@ -19,6 +19,7 @@
 | [rustyfiles](https://github.com/gelenmedya/rustyfiles) | ![GitHub Repo stars](https://img.shields.io/github/stars/gelenmedya/rustyfiles?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/gelenmedya/rustyfiles?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--28-1a7f37) | 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、把压缩包当文件夹浏览与快速预览。 `Windows` `macOS` `MIT` |
 | [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) | ![GitHub Repo stars](https://img.shields.io/github/stars/aleksey-hoffman/sigma-file-manager?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/aleksey-hoffman/sigma-file-manager?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--29-1a7f37) | 现代化的开源文件管理器，支持标签、分屏与扩展。 `跨平台` `GPL-3.0` |
 | [Pulse](https://github.com/jimmgreen/pulse) | ![GitHub Repo stars](https://img.shields.io/github/stars/jimmgreen/pulse?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/jimmgreen/pulse?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--15-1a7f37) | Windows 文件管理器，支持多窗格与可保存工作区、索引与拼音搜索、快速预览和批量重命名。 `Windows` `Apache-2.0` |
+| [QuickLook](https://github.com/QL-Win/QuickLook) | ![GitHub Repo stars](https://img.shields.io/github/stars/QL-Win/QuickLook?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/QL-Win/QuickLook?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--30-1a7f37) | 为 Windows 带来 macOS「快速查看」功能，选中文件按空格键即可快速预览。 `Windows` `GPL-3.0` |
 
 ## 包管理与应用商店
 
