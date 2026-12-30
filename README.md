@@ -555,6 +555,7 @@
 - [KugouMusic.NET](https://github.com/Linsxyx/KugouMusic.NET) - 轻量级跨平台酷狗音乐概念版播放器（.NET 10 + Avalonia）。 `跨平台` `MIT`
 - [FuoEvolve](https://github.com/feeluown/FuoEvolve) - 基于 FeelUOwn 的跨平台音乐播放器。 `跨平台` `GPL-3.0`
 - [Folia-rust](https://github.com/Techuouo520/Folia-rust) - Folia 歌词可视化音乐播放器的原生 Rust 重写，使用 iced 与 wgpu 绘制界面与歌词动画。 `跨平台` `AGPL-3.0`
+- [LenoMusic](https://github.com/cheng8214/LenoMusic) - 多音源音乐搜索与下载工具，支持酷我、网易云、酷狗、QQ 音乐等平台的无损下载、边下边播与歌单导入。 `跨平台` `Apache-2.0`
 
 ### [图片](lists/images.md)
 
