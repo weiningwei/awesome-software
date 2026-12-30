@@ -245,6 +245,7 @@
 - [rustyfiles](https://github.com/gelenmedya/rustyfiles) - 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、把压缩包当文件夹浏览与快速预览。 `Windows` `macOS` `MIT`
 - [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - 现代化的开源文件管理器，支持标签、分屏与扩展。 `跨平台` `GPL-3.0`
 - [Pulse](https://github.com/jimmgreen/pulse) - Windows 文件管理器，支持多窗格与可保存工作区、索引与拼音搜索、快速预览和批量重命名。 `Windows` `Apache-2.0`
+- [QuickLook](https://github.com/QL-Win/QuickLook) - 为 Windows 带来 macOS「快速查看」功能，选中文件按空格键即可快速预览。 `Windows` `GPL-3.0`
 #### [包管理与应用商店](lists/system.md#包管理与应用商店)
 
 - [mise](https://github.com/jdx/mise) - 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT`
@@ -596,6 +597,7 @@
 - [Weavon](https://github.com/weavon/weavon) - 用 Rust 编写的 Pandoc 3.14 替代品，支持 56 种输入与 83 种输出格式、Lua 5.4、citeproc、内置 PDF 引擎、RAG 分块与 MCP。 `跨平台` `Apache-2.0`
 - [pdf24](https://www.pdf24.org/zh/) - 免费 PDF 工具箱，支持创建、编辑与转换。 `跨平台`
 - [pdfgear](https://www.pdfgear.com/zh/) - 免费 PDF 阅读与编辑器。 `跨平台`
+- [GenOffice](https://github.com/genspark-ai/genoffice) - 开源 AI 办公套件，内置文档、表格、幻灯片、PDF、Markdown 与 HTML 编辑器及 AI 智能体，提供 CLI 与 agent skill 在本地创建和编辑 Office 文件。 `跨平台` `Apache-2.0`
 #### [笔记与 Markdown](lists/documents.md#笔记与-markdown)
 
 - [AFFiNE](https://github.com/toeverything/AFFiNE) - 集文档、白板画布与数据库于一体的本地优先开源知识库，可作为 Notion 与 Miro 的替代，支持多端同步与自托管。 `跨平台` `MIT`
