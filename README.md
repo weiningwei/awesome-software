@@ -2,7 +2,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；条目格式见 [贡献指南](CONTRIBUTING.md)。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-29 09:40:54 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-30 09:24:14 UTC。
 
 **怎么用**
 
@@ -113,8 +113,8 @@
 - [Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) - 快速文件搜索和应用启动工具。 `Windows` `MIT`
 - [Rubick](https://github.com/rubickCenter/rubick) - 基于 Electron 的插件化效率工具箱。 `跨平台` `MIT`
 - [DigUp](https://github.com/ARahim3/DigUp) - 本地语义文件搜索工具，基于 EmbeddingGemma 2 离线检索图片、PDF、文档、音视频与代码内容，支持多语言描述搜索。 `跨平台` `MIT`
-- [GeekDesk](https://github.com/BookerLiu/GeekDesk) - 桌面快速启动工具。 `Windows` `Apache-2.0`
 - [Tools3000](https://github.com/yuan278501381/Tools3000) - 原生 C++/Rust 编写的 Windows 效率工具箱，以即时文件与内容搜索为核心，另含剪贴板历史、窗口管理、离线 OCR、录屏与鼠标手势等。 `Windows` `GPL-3.0`
+- [GeekDesk](https://github.com/BookerLiu/GeekDesk) - 桌面快速启动工具。 `Windows` `Apache-2.0`
 - [Win顺（WinShun）](https://github.com/LingCore/WinShun) - Windows 快速搜索启动器，支持拼音搜索文件、Word/Excel/PDF 全文搜索、剪贴板历史与插件。 `Windows` `MIT`
 - [Lertaro](https://github.com/Lertaro/Lertaro) - 全局文件搜索与生产力启动器，Listary 和 Everything 的开源替代。 `Windows` `MIT`
 - [SwiftList](https://github.com/SwiftList/SwiftList) - 毫秒级本地文件搜索与启动工具。 `Windows` `MIT`
@@ -193,11 +193,12 @@
 - [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) - Windows 任务栏透明与模糊效果工具。 `Windows` `GPL-3.0`
 - [Lively Wallpaper](https://github.com/rocksdanister/lively) - Windows 动态壁纸引擎，支持视频与网页壁纸。 `Windows` `GPL-3.0`
 - [WinRust](https://github.com/Lemxy/WinRust) - 用 Rust 编写的 Windows Shell 替代方案，包含任务栏、文件管理器、NTFS 搜索、任务管理器与磁盘清理。 `Windows` `Apache-2.0`
-- [DeskBox](https://github.com/Tianyu199509/DeskBox) - Windows 桌面整理与 WinUI 3 小组件工具，支持文件分组、剪贴板历史、全局搜索、待办笔记、天气与音乐组件，可作为 Stardock Fences 的开源替代。 `Windows` `GPL-3.0`
 - [Smooth](https://github.com/fursonek/smooth) - 用 Rust 编写的 Windows 11 Shell 替代工具，以悬浮玻璃岛栏取代任务栏，并集成开始菜单、窗口切换、剪贴板历史、快捷设置与桌面小组件。 `Windows` `GPL-3.0`
+- [DeskBox](https://github.com/Tianyu199509/DeskBox) - Windows 桌面整理与 WinUI 3 小组件工具，支持文件分组、剪贴板历史、全局搜索、待办笔记、天气与音乐组件，可作为 Stardock Fences 的开源替代。 `Windows` `GPL-3.0`
 - [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) - 将 macOS 动态壁纸移植到 Windows。 `Windows` `MPL-2.0`
 - [BongoCat (vladelaina)](https://github.com/vladelaina/BongoCat) - 桌面宠物猫，按键和鼠标操作时显示猫爪敲击动画，支持自定义模型。 `跨平台` `AGPL-3.0`
 - [Lume Desktop](https://github.com/HloongDev/Lumedesktop) - Windows 桌面美化客户端，提供壁纸、Dock、任务栏美化、桌面组件、灵动岛与音乐组件。 `Windows` `AGPL-3.0`
+- [frame-rust](https://github.com/aliumutidiz/frame-rust) - 用 Rust 编写的动态壁纸与桌面小组件工具，兼容 Wallpaper Engine 场景，支持视频、网页、Live2D 壁纸与百余款桌面组件。 `Windows` `Linux` `GPL-3.0`
 - [Muelle](https://github.com/crafter-station/Muelle) - 仿 macOS 风格的 Windows 11 Dock 栏，支持毛玻璃效果、图标悬停放大与精灵动画。 `Windows` `MIT`
 - [Sucrose](https://github.com/Taiizor/Sucrose) - 动态壁纸引擎，支持多种交互式动态壁纸。 `Windows` `GPL-3.0`
 - [fly-island](https://github.com/flyl1u/fly-island) - Windows 轻量灵动岛工具，可查看 AI Agent 会话与额度、接收微信与邮件提醒，并集成同步歌词、文件中转、剪贴板历史与快捷翻译。 `Windows` `GPL-3.0`
@@ -207,7 +208,6 @@
 - [DotIsle](https://github.com/Heiamer/DotIsle) - Windows 桌面灵动岛与小组件工具，提供实时歌词、音乐控制、专注计时、待办提醒、硬件监控与桌面组件。 `Windows` `MIT`
 - [openFences](https://github.com/weiweigogo/openFrence) - 轻量级 Windows 桌面图标分组管理工具，Stardock Fences 的开源替代。 `Windows` `MIT`
 - [Cursors](https://github.com/rohzzn/cursors) - Windows 鼠标指针切换工具，内置 60 套方案，支持导入本地光标包与社区光标库。 `Windows` `MIT`
-- [frame-rust](https://github.com/aliumutidiz/frame-rust) - 用 Rust 编写的动态壁纸与桌面小组件工具，兼容 Wallpaper Engine 场景，支持视频、网页、Live2D 壁纸与百余款桌面组件。 `Windows` `Linux` `GPL-3.0`
 #### [窗口与桌面工具](lists/desktop-input.md#窗口与桌面工具)
 
 - [deskflow](https://github.com/deskflow/deskflow) - 局域网共享鼠标和键盘。 `跨平台` `GPL-2.0`
@@ -248,8 +248,8 @@
 #### [包管理与应用商店](lists/system.md#包管理与应用商店)
 
 - [mise](https://github.com/jdx/mise) - 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT`
-- [UniGetUI](https://github.com/marticliment/UniGetUI) - 统一管理 winget/Chocolatey/Scoop 等多种包管理器的图形界面。 `Windows` `MIT`
 - [Komi Store](https://github.com/komi-store/komi-store) - 应用商店，可浏览并一键安装 GitHub、Codeberg 与 Forgejo 上发布的软件。 `跨平台` `Apache-2.0`
+- [UniGetUI](https://github.com/marticliment/UniGetUI) - 统一管理 winget/Chocolatey/Scoop 等多种包管理器的图形界面。 `Windows` `MIT`
 - [WinGet](https://github.com/microsoft/winget-cli) - 微软官方 Windows 包管理器。 `Windows` `MIT`
 - [Scoop](https://github.com/ScoopInstaller/Scoop) - Windows 命令行包管理器，免管理员权限安装开发工具。 `Windows` `Unlicense OR MIT`
 - [Chocolatey](https://github.com/chocolatey/choco) - Windows 命令行包管理器。 `Windows` `Apache-2.0`
@@ -318,8 +318,8 @@
 - [FluentCleaner](https://github.com/builtbybel/FluentCleaner) - 基于 WinUI 3 的 Windows 系统清理工具（支持终端控制和多数据库）。 `Windows` `MIT`
 - [MangoDisk](https://github.com/harry0703/MangoDisk) - 以安全为首要考量的磁盘清理与磁盘空间分析工具。 `跨平台` `GPL-3.0`
 - [BleachBit](https://github.com/bleachbit/bleachbit) - 跨平台系统清理与磁盘空间释放工具。 `跨平台` `GPL-3.0`
-- [WindowsCleaner](https://github.com/darkmatter2048/WindowsCleaner) - Windows C 盘清理工具，扫描并清理系统垃圾与缓存文件以释放磁盘空间。 `Windows` `CC BY-NC-SA 4.0`
 - [LightC](https://github.com/Chunyu33/light-c) - C 盘清理工具，快速定位并删除冗余文件。 `Windows` `Source-Available`
+- [WindowsCleaner](https://github.com/darkmatter2048/WindowsCleaner) - Windows C 盘清理工具，扫描并清理系统垃圾与缓存文件以释放磁盘空间。 `Windows` `CC BY-NC-SA 4.0`
 - [WindirStat](https://github.com/windirstat/windirstat) - 磁盘空间使用统计查看与清理工具。 `Windows` `GPL-2.0`
 - [Kudu](https://github.com/AdventDevInc/kudu) - Windows、macOS 与 Linux 系统清理与扫描工具。 `跨平台` `MIT`
 - [disktree](https://github.com/tobi/disktree) - 跨平台磁盘空间分析工具，以矩形树图展示占用并支持标记后安全删除。 `跨平台` `MIT`
@@ -493,8 +493,8 @@
 
 - [NewPipe](https://github.com/TeamNewPipe/NewPipe) - 轻量级开源 Android 流媒体前端，无需 Google 服务即可观看 YouTube 等平台的视频与音频。 `Android` `GPL-3.0`
 - [mpv](https://github.com/mpv-player/mpv) - 命令行媒体播放器。 `跨平台` `GPL-2.0`
-- [animeko](https://github.com/open-ani/animeko) - 集找番、追番、看番的一站式弹幕追番平台。 `跨平台` `AGPL-3.0`
 - [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) - 基于 Flutter 的第三方哔哩哔哩客户端。 `跨平台` `GPL-3.0`
+- [animeko](https://github.com/open-ani/animeko) - 集找番、追番、看番的一站式弹幕追番平台。 `跨平台` `AGPL-3.0`
 - [BBLL](https://github.com/xiaye13579/BBLL) - 第三方哔哩哔哩 Android 客户端。 `Android`
 - [MyDouyin](https://github.com/margbug01/MyDouyin) - 开源的抖音桌面客户端，采用原生解码播放，支持弹幕与评论。 `Windows` `macOS` `Apache-2.0`
 - [wiliwili](https://github.com/xfangfang/wiliwili) - 全平台第三方哔哩哔哩客户端，支持手柄操作。 `跨平台` `GPL-3.0`
@@ -508,8 +508,8 @@
 - [红果短剧 TV](https://github.com/aston314/hongguo-tv-releases) - 第三方红果短剧客户端，支持 Android TV、webOS、macOS、Windows 与 Linux。 `跨平台`
 - [KikoPlay](https://github.com/KikoPlayProject/KikoPlay) - 全功能弹幕播放器。 `Windows` `GPL-3.0`
 - [Transub Player](https://github.com/dlsandy/Transub-Player) - Windows 视频播放器，内置语音识别实时生成字幕，并翻译为双语对照显示。 `Windows`
-- [mpv-winbuild-cmake](https://github.com/shinchiro/mpv-winbuild-cmake) - mpv 播放器的 Windows 预编译构建。 `跨平台`
 - [TVBox Desktop](https://github.com/hgtuj5688/tvbox-desktop) - Windows 影视聚合客户端，兼容 TVBox 配置订阅格式，支持聚合搜索、电视直播与多线路播放。 `Windows` `MIT`
+- [mpv-winbuild-cmake](https://github.com/shinchiro/mpv-winbuild-cmake) - mpv 播放器的 Windows 预编译构建。 `跨平台`
 - [MPV-EASY Player](https://github.com/422658476/MPV-EASY-Player) - 基于 mpv 的现代化、易于使用的视频播放器。 `Windows` `GPL-3.0`
 - [BiliSail（哔帆）](https://github.com/CKopoer/BiliSail) - 支持视频、直播和离线播放的第三方哔哩哔哩客户端。 `跨平台` `GPL-3.0`
 - [弹弹play](https://github.com/kaedei/dandanplay) - 全功能本地视频+弹幕播放器。 `Windows` `Apache-2.0`
@@ -591,8 +591,8 @@
 - [PDFPatcher](https://github.com/wmjordan/PDFPatcher) - PDF 补丁丁，支持书签编辑、页面裁剪与文档合并。 `Windows`
 - [pdfarranger](https://github.com/pdfarranger/pdfarranger) - 合并、拆分、旋转与裁剪 PDF 页面的图形工具。 `跨平台` `GPL-3.0`
 - [ColorTxt](https://github.com/ssnangua/ColorTxt) - 本地 TXT 小说阅读器，支持内容上色、AI 阅读辅助与多格式电子书导入。 `跨平台` `MPL-2.0`
-- [Okular](https://github.com/KDE/okular) - KDE 出品的跨平台文档查看器。 `跨平台` `GPL-2.0`
 - [Open PDF Studio](https://github.com/OpenAEC-Foundation/open-pdf-studio) - PDF 查看与编辑器，支持标注、测量、OCR 与 DWG/DXF 导入。 `跨平台` `LGPL-3.0`
+- [Okular](https://github.com/KDE/okular) - KDE 出品的跨平台文档查看器。 `跨平台` `GPL-2.0`
 - [Weavon](https://github.com/weavon/weavon) - 用 Rust 编写的 Pandoc 3.14 替代品，支持 56 种输入与 83 种输出格式、Lua 5.4、citeproc、内置 PDF 引擎、RAG 分块与 MCP。 `跨平台` `Apache-2.0`
 - [pdf24](https://www.pdf24.org/zh/) - 免费 PDF 工具箱，支持创建、编辑与转换。 `跨平台`
 - [pdfgear](https://www.pdfgear.com/zh/) - 免费 PDF 阅读与编辑器。 `跨平台`
@@ -608,11 +608,11 @@
 - [NextTodo](https://github.com/JunieXD/NextTodo) - 以先后关系为核心的待办应用，聚焦当下可做的事项，支持自行部署与多端同步。 `跨平台` `MIT`
 - [Tinta](https://github.com/oipoistar/tinta) - 轻量的 Windows Markdown 阅读与编辑器，原生 C++ 与 Direct2D 渲染，支持目录导航、标签页、Mermaid 图表与 HTML/PDF/DOCX 导出。 `Windows` `MIT`
 - [AutumnMark](https://github.com/Autumn-one/autumnmark) - 开源桌面 Markdown 编辑器，支持单文件内嵌图片与 Excalidraw 绘图、内容标签页、KaTeX 公式、Mermaid 图表与交互动效主题。 `跨平台` `MIT`
-- [Wiwme](https://github.com/qytwyw/wiwme) - 轻量级本地 Markdown 编辑器，基于 Tauri，支持所见即所得、双面板编辑、多主题与自定义 CSS、多格式导出。 `Windows`
 - [Plinth](https://github.com/DEEIX-AI/plinth) - 用 Rust 编写的原生 Markdown 编辑器，支持实时排版、源码与分屏编辑、离线 LaTeX 公式与 Mermaid 图表、多格式导出及本地文件管理。 `跨平台` `GPL-3.0-or-later`
+- [Wiwme](https://github.com/qytwyw/wiwme) - 轻量级本地 Markdown 编辑器，基于 Tauri，支持所见即所得、双面板编辑、多主题与自定义 CSS、多格式导出。 `Windows`
 - [Typora Next](https://github.com/konghaojie-k2/typora-next) - 面向技术文档的 Markdown 预览器，基于 Rust 与 Tauri，支持 KaTeX 公式、Mermaid 图表、代码高亮、划线批注、段落翻译与幻灯片放映。 `Windows` `macOS` `MIT`
-- [Vellora](https://github.com/mirad-tech/vellora) - 原生 Markdown 所见即所得编辑器，基于 C++/Qt 6 与 Rust，支持 F6 切换源码、双向链接、文件树、搜索替换与自动保存，默认不联网，另有 macOS 预览版。 `Windows` `Linux` `macOS` `MIT`
 - [Glim](https://github.com/glimapp/glim) - macOS 文件查看器，支持 Markdown、源代码、Git 差异、PDF 与电子书阅读。 `macOS` `MIT`
+- [Vellora](https://github.com/mirad-tech/vellora) - 原生 Markdown 所见即所得编辑器，基于 C++/Qt 6 与 Rust，支持 F6 切换源码、双向链接、文件树、搜索替换与自动保存，默认不联网，另有 macOS 预览版。 `Windows` `Linux` `macOS` `MIT`
 - [Typora](https://typora.io/) - 跨平台 Markdown 编辑器，所见即所得。 `跨平台`
 
 ### [健康](lists/health.md)
