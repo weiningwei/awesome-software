@@ -2,7 +2,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；条目格式见 [贡献指南](CONTRIBUTING.md)。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-30 09:24:14 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2026-12-31 09:30:17 UTC。
 
 **怎么用**
 
@@ -190,9 +190,9 @@
 #### [桌面美化](lists/desktop-input.md#桌面美化)
 
 - [BongoCat (ayangweb)](https://github.com/ayangweb/BongoCat) - 跨平台互动桌宠，根据键盘、鼠标或手柄操作同步猫咪动作，支持导入自定义模型。 `跨平台` `MIT`
+- [WinRust](https://github.com/Lemxy/WinRust) - 用 Rust 编写的 Windows Shell 替代方案，包含任务栏、文件管理器、NTFS 搜索、任务管理器与磁盘清理。 `Windows` `Apache-2.0`
 - [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) - Windows 任务栏透明与模糊效果工具。 `Windows` `GPL-3.0`
 - [Lively Wallpaper](https://github.com/rocksdanister/lively) - Windows 动态壁纸引擎，支持视频与网页壁纸。 `Windows` `GPL-3.0`
-- [WinRust](https://github.com/Lemxy/WinRust) - 用 Rust 编写的 Windows Shell 替代方案，包含任务栏、文件管理器、NTFS 搜索、任务管理器与磁盘清理。 `Windows` `Apache-2.0`
 - [Smooth](https://github.com/fursonek/smooth) - 用 Rust 编写的 Windows 11 Shell 替代工具，以悬浮玻璃岛栏取代任务栏，并集成开始菜单、窗口切换、剪贴板历史、快捷设置与桌面小组件。 `Windows` `GPL-3.0`
 - [DeskBox](https://github.com/Tianyu199509/DeskBox) - Windows 桌面整理与 WinUI 3 小组件工具，支持文件分组、剪贴板历史、全局搜索、待办笔记、天气与音乐组件，可作为 Stardock Fences 的开源替代。 `Windows` `GPL-3.0`
 - [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) - 将 macOS 动态壁纸移植到 Windows。 `Windows` `MPL-2.0`
@@ -243,9 +243,9 @@
 - [Files](https://github.com/files-community/Files) - Windows 现代化文件管理器，支持标签页、多窗格与云盘集成。 `Windows` `MIT`
 - [Arke](https://github.com/Koimsurai/Arke) - 用 Rust 与 GPUI 开发的 Windows 文件管理器，界面由 GPU 渲染，支持标签页、双窗格、快速预览与文件名索引搜索。 `Windows` `AGPL-3.0`
 - [rustyfiles](https://github.com/gelenmedya/rustyfiles) - 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、把压缩包当文件夹浏览与快速预览。 `Windows` `macOS` `MIT`
+- [QuickLook](https://github.com/QL-Win/QuickLook) - 为 Windows 带来 macOS「快速查看」功能，选中文件按空格键即可快速预览。 `Windows` `GPL-3.0`
 - [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - 现代化的开源文件管理器，支持标签、分屏与扩展。 `跨平台` `GPL-3.0`
 - [Pulse](https://github.com/jimmgreen/pulse) - Windows 文件管理器，支持多窗格与可保存工作区、索引与拼音搜索、快速预览和批量重命名。 `Windows` `Apache-2.0`
-- [QuickLook](https://github.com/QL-Win/QuickLook) - 为 Windows 带来 macOS「快速查看」功能，选中文件按空格键即可快速预览。 `Windows` `GPL-3.0`
 #### [包管理与应用商店](lists/system.md#包管理与应用商店)
 
 - [mise](https://github.com/jdx/mise) - 开发工具版本管理器，统一安装并锁定 Node、Python、Go 等运行时版本，同时提供环境变量与任务运行功能。 `跨平台` `MIT`
@@ -549,13 +549,13 @@
 - [MusicPlayer2](https://github.com/zhongyang219/MusicPlayer2) - 常见音频格式的音频播放器。 `跨平台` `GPL-3.0`
 - [biu](https://github.com/wood3n/biu) - 基于 B 站公开接口的跨平台桌面音乐播放器。 `跨平台` `PolyForm-Noncommercial-1.0.0`
 - [TTKMusicplayer](https://github.com/Greedysky/TTKMusicplayer) - 音乐播放器模仿酷狗。 `跨平台` `GPL-3.0`
+- [LenoMusic](https://github.com/cheng8214/LenoMusic) - 多音源音乐搜索与下载工具，支持酷我、网易云、酷狗、QQ 音乐等平台的无损下载、边下边播与歌单导入。 `跨平台` `Apache-2.0`
 - [CeruMusic](https://github.com/timeshiftsauce/CeruMusic) - 基于 Electron 与 Vue 的插件化桌面音乐播放器，通过自选合规插件接入音源。 `跨平台` `AGPL-3.0`
 - [musicxx](https://github.com/coolight7/musicxx) - 拟声，全格式本地/云盘/NAS 音视频播放器。 `跨平台` `MIT`
 - [VutronMusic](https://github.com/stark81/VutronMusic) - 高颜值的第三方网易云播放器，支持流媒体（navidrome/jellyfin/emby）与本地音乐。 `跨平台` `MIT`
 - [KugouMusic.NET](https://github.com/Linsxyx/KugouMusic.NET) - 轻量级跨平台酷狗音乐概念版播放器（.NET 10 + Avalonia）。 `跨平台` `MIT`
 - [FuoEvolve](https://github.com/feeluown/FuoEvolve) - 基于 FeelUOwn 的跨平台音乐播放器。 `跨平台` `GPL-3.0`
 - [Folia-rust](https://github.com/Techuouo520/Folia-rust) - Folia 歌词可视化音乐播放器的原生 Rust 重写，使用 iced 与 wgpu 绘制界面与歌词动画。 `跨平台` `AGPL-3.0`
-- [LenoMusic](https://github.com/cheng8214/LenoMusic) - 多音源音乐搜索与下载工具，支持酷我、网易云、酷狗、QQ 音乐等平台的无损下载、边下边播与歌单导入。 `跨平台` `Apache-2.0`
 
 ### [图片](lists/images.md)
 
@@ -589,6 +589,7 @@
 - [PdfCraft](https://github.com/storytold/pdfcraft) - 纯 Rust 编写的开源 PDF 阅读与编辑器，支持页面重组、合并拆分与加密保护。 `跨平台` `MIT OR Apache-2.0`
 - [WordCraft](https://github.com/storytold/wordcraft) - 纯 Rust 编写的开源文字处理软件，可直接在桌面与浏览器中使用。 `跨平台` `MIT OR Apache-2.0`
 - [SumatraPDF](https://github.com/sumatrapdfreader/sumatrapdf) - 轻量的 PDF 阅读器，支持 PDF、EPUB 与 CBZ 等格式。 `Windows` `GPL-3.0`
+- [GenOffice](https://github.com/genspark-ai/genoffice) - 开源 AI 办公套件，内置文档、表格、幻灯片、PDF、Markdown 与 HTML 编辑器及 AI 智能体，提供 CLI 与 agent skill 在本地创建和编辑 Office 文件。 `跨平台` `Apache-2.0`
 - [FileConverter](https://github.com/Tichau/FileConverter) - 通过资源管理器右键菜单转换与压缩文件。 `Windows` `GPL-3.0`
 - [PDFPatcher](https://github.com/wmjordan/PDFPatcher) - PDF 补丁丁，支持书签编辑、页面裁剪与文档合并。 `Windows`
 - [pdfarranger](https://github.com/pdfarranger/pdfarranger) - 合并、拆分、旋转与裁剪 PDF 页面的图形工具。 `跨平台` `GPL-3.0`
@@ -598,7 +599,6 @@
 - [Weavon](https://github.com/weavon/weavon) - 用 Rust 编写的 Pandoc 3.14 替代品，支持 56 种输入与 83 种输出格式、Lua 5.4、citeproc、内置 PDF 引擎、RAG 分块与 MCP。 `跨平台` `Apache-2.0`
 - [pdf24](https://www.pdf24.org/zh/) - 免费 PDF 工具箱，支持创建、编辑与转换。 `跨平台`
 - [pdfgear](https://www.pdfgear.com/zh/) - 免费 PDF 阅读与编辑器。 `跨平台`
-- [GenOffice](https://github.com/genspark-ai/genoffice) - 开源 AI 办公套件，内置文档、表格、幻灯片、PDF、Markdown 与 HTML 编辑器及 AI 智能体，提供 CLI 与 agent skill 在本地创建和编辑 Office 文件。 `跨平台` `Apache-2.0`
 #### [笔记与 Markdown](lists/documents.md#笔记与-markdown)
 
 - [AFFiNE](https://github.com/toeverything/AFFiNE) - 集文档、白板画布与数据库于一体的本地优先开源知识库，可作为 Notion 与 Miro 的替代，支持多端同步与自托管。 `跨平台` `MIT`
