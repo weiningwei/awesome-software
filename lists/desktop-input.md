@@ -25,6 +25,7 @@
 | [DotIsle](https://github.com/Heiamer/DotIsle) | ![GitHub Repo stars](https://img.shields.io/github/stars/Heiamer/DotIsle?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/Heiamer/DotIsle?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--30-1a7f37) | Windows 桌面灵动岛与小组件工具，提供实时歌词、音乐控制、专注计时、待办提醒、硬件监控与桌面组件。 `Windows` `MIT` |
 | [openFences](https://github.com/weiweigogo/openFrence) | ![GitHub Repo stars](https://img.shields.io/github/stars/weiweigogo/openFrence?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/weiweigogo/openFrence?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--08--17-1a7f37) | 轻量级 Windows 桌面图标分组管理工具，Stardock Fences 的开源替代。 `Windows` `MIT` |
 | [Cursors](https://github.com/rohzzn/cursors) | ![GitHub Repo stars](https://img.shields.io/github/stars/rohzzn/cursors?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/rohzzn/cursors?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--29-1a7f37) | Windows 鼠标指针切换工具，内置 60 套方案，支持导入本地光标包与社区光标库。 `Windows` `MIT` |
+| [Monit](https://github.com/fzf404/Monit) | ![GitHub Repo stars](https://img.shields.io/github/stars/fzf404/Monit?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/fzf404/Monit?label=&style=flat) | ![Date](https://img.shields.io/badge/2023--07--01-1a7f37) | 可自定义的 macOS 桌面小组件。 `macOS` `MIT` |
 
 ## 窗口与桌面工具
 

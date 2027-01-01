@@ -47,16 +47,21 @@
 | [红果短剧桌面版](https://github.com/jackotom/hongguo-drama) | ![GitHub Repo stars](https://img.shields.io/github/stars/jackotom/hongguo-drama?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/jackotom/hongguo-drama?label=&style=flat) | ![Date](https://img.shields.io/badge/2027--01--01-1a7f37) | 第三方红果短剧桌面客户端，支持多来源搜索、播放、下载、追剧与多集合并播放。 `跨平台` `GPL-3.0` |
 | [短剧播放器（hongguo-player）](https://github.com/yangbin1322/hongguo-player) | ![GitHub Repo stars](https://img.shields.io/github/stars/yangbin1322/hongguo-player?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/yangbin1322/hongguo-player?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--25-1a7f37) | 第三方红果短剧电脑客户端，无需安卓模拟器即可刷剧，支持自动连播、弹幕评论、追更提醒与画质增强。 `Windows` `macOS` |
 
-## 视频剪辑与转码
+## 视频剪辑
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | ![GitHub Repo stars](https://img.shields.io/github/stars/OpenCut-app/OpenCut?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/OpenCut-app/OpenCut?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--04--15-1a7f37) | 跨平台开源视频剪辑器。 `跨平台` `MIT` |
 | [LosslessCut](https://github.com/mifi/lossless-cut) | ![GitHub Repo stars](https://img.shields.io/github/stars/mifi/lossless-cut?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/mifi/lossless-cut?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--10--28-1a7f37) | 跨平台无损视频剪辑工具。 `跨平台` `GPL-2.0` |
 | [Concat](https://github.com/jub0t/concat) | ![GitHub Repo stars](https://img.shields.io/github/stars/jub0t/concat?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/jub0t/concat?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--27-1a7f37) | 本地优先的跨平台视频剪辑器，支持通过 JSON-RPC API 与 MCP 脚本化操作。 `跨平台` `AGPL-3.0` |
+| [FilmCraft](https://github.com/storytold/filmcraft) | ![GitHub Repo stars](https://img.shields.io/github/stars/storytold/filmcraft?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/storytold/filmcraft?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--07-1a7f37) | 纯 Rust 编写的开源非线性视频剪辑器，集剪辑、调色与音频处理于一体。 `跨平台` `MIT OR Apache-2.0` |
+
+## 视频转码与增强
+
+| 软件 | Stars | 版本 | 发布日期 | 简介 |
+| --- | --- | --- | --- | --- |
 | [HandBrake](https://github.com/HandBrake/HandBrake) | ![GitHub Repo stars](https://img.shields.io/github/stars/HandBrake/HandBrake?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/HandBrake/HandBrake?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--20-1a7f37) | 跨平台视频转码软件。 `跨平台` `GPL-2.0` |
 | [Video2X](https://github.com/k4yt3x/video2x) | ![GitHub Repo stars](https://img.shields.io/github/stars/k4yt3x/video2x?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/k4yt3x/video2x?label=&style=flat) | ![Date](https://img.shields.io/badge/2025--01--24-1a7f37) | 基于机器学习的视频超分辨率与帧插值工具，支持视频/图片放大与补帧。 `跨平台` `AGPL-3.0` |
-| [FilmCraft](https://github.com/storytold/filmcraft) | ![GitHub Repo stars](https://img.shields.io/github/stars/storytold/filmcraft?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/storytold/filmcraft?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--07-1a7f37) | 纯 Rust 编写的开源非线性视频剪辑器，集剪辑、调色与音频处理于一体。 `跨平台` `MIT OR Apache-2.0` |
 | [CompressO](https://github.com/codeforreal1/compressO) | ![GitHub Repo stars](https://img.shields.io/github/stars/codeforreal1/compressO?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/codeforreal1/compressO?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--26-1a7f37) | 基于 FFmpeg 的离线视频与图片压缩工具，支持批量压缩与字幕嵌入。 `跨平台` `AGPL-3.0` |
 
 ## 直播

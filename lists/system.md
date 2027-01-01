@@ -51,7 +51,7 @@
 | [云萌](https://github.com/TGSAN/CMWTAT_Digital_Edition) | ![GitHub Repo stars](https://img.shields.io/github/stars/TGSAN/CMWTAT_Digital_Edition?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/TGSAN/CMWTAT_Digital_Edition?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--08--03-1a7f37) | Windows 数字权利激活工具。 `Windows` `GPL-2.0` |
 | [DragonKMS](http://www.yishimei.cn/network/319.html) |  |  |  | Windows KMS 激活工具。 `Windows` |
 
-## 安卓应用运行
+## 跨平台应用运行
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@
 | [Waydroid](https://github.com/waydroid/waydroid) | ![GitHub Repo stars](https://img.shields.io/github/stars/waydroid/waydroid?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/waydroid/waydroid?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--05--28-1a7f37) | 基于容器在 Linux 上启动完整 Android 系统，并以桌面窗口运行安卓应用。 `Linux` `GPL-3.0` |
 | [Reims-Go](https://github.com/Nwflower/Reims-Go) | ![GitHub Repo stars](https://img.shields.io/github/stars/Nwflower/Reims-Go?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/Nwflower/Reims-Go?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--22-1a7f37) | 在 Windows 10/11 x64 上运行带 GPU 图形加速的 macOS 虚拟机，便携开箱即用。 `Windows` `Apache-2.0` |
 
-## 手机投屏
+## 手机投屏与联动
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
