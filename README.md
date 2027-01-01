@@ -7,7 +7,7 @@
 **怎么用**
 
 - 点击下方目录的分类或子分类标题，查看 Stars、版本与发布日期；也可直接 `Ctrl+F` 搜索。
-- 简介末尾的反引号标签是平台与源码协议；协议留空表示仓库未声明或为专有软件。
+- 简介末尾的反引号标签是平台与源码协议；`无源码` 表示仓库仅发布安装包或成品、不含源码；协议留空表示仓库未声明或为专有软件。
 
 ## 分类
 
@@ -236,7 +236,7 @@
 - [Keyviz](https://github.com/zetaloop/keyviz) - 免费开源按键可视化工具，可实时显示按键和鼠标操作。 `跨平台` `GPL-3.0`
 - [PeekDesktop](https://github.com/shanselman/PeekDesktop) - 点击桌面或任务栏空白处即可显示桌面，将 macOS Sonoma 的这一特性带到 Windows。 `Windows` `MIT`
 - [BetterTrumpet](https://github.com/xammen/BetterTrumpet) - Windows 音量控制工具，EarTrumpet 的增强分支，支持主题、媒体控制、音频配置档案与命令行。 `Windows` `MIT`
-- [RedDot](https://github.com/Autumn-one/RedDot) - 光标处显示中英文状态。 `Windows`
+- [RedDot](https://github.com/Autumn-one/RedDot) - 光标处显示中英文状态。 `Windows` `无源码`
 - [InputTip](https://github.com/abgox/InputTip) - 输入法状态管理工具。 `Windows` `AGPL-3.0`
 #### [输入法](lists/desktop-input.md#输入法)
 
@@ -282,7 +282,7 @@
 #### [激活](lists/system.md#激活)
 
 - [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) - Windows/Office 激活脚本（HWID/KMS38）。 `Windows` `GPL-3.0`
-- [HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) - Windows/Office KMS 激活工具。 `Windows`
+- [HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) - Windows/Office KMS 激活工具。 `Windows` `无源码`
 - [云萌](https://github.com/TGSAN/CMWTAT_Digital_Edition) - Windows 数字权利激活工具。 `Windows` `GPL-2.0`
 - [DragonKMS](http://www.yishimei.cn/network/319.html) - Windows KMS 激活工具。 `Windows`
 #### [跨平台应用运行](lists/system.md#跨平台应用运行)
@@ -379,7 +379,7 @@
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - 命令行视频下载器（youtube-dl 分支）。 `跨平台` `AGPL-3.0`
 - [lux](https://github.com/iawia002/lux) - 跨平台视频下载命令行工具。 `跨平台` `MIT`
-- [DownKyi](https://github.com/leiurayer/downkyi) - 哔哩哔哩视频下载工具，支持批量下载与弹幕保存。 `Windows` `GPL-3.0`
+- [DownKyi](https://github.com/leiurayer/downkyi) - 哔哩哔哩视频下载工具，支持批量下载与弹幕保存。 `Windows` `无源码`
 - [N_m3u8DL-CLI](https://github.com/nilaoda/N_m3u8DL-CLI) - 命令行 m3u8 下载工具，支持多线程与自动合并。 `Windows` `MIT`
 - [musicdl](https://github.com/CharlesPikachu/musicdl) - 纯 Python 编写的轻量级音乐下载器，支持网易云音乐、QQ 音乐、酷狗、酷我、汽水音乐、Bilibili、YouTube、Spotify 等数十个音乐与有声读物平台。 `跨平台` `PolyForm-Noncommercial-1.0.0`
 - [N_m3u8DL-RE](https://github.com/nilaoda/N_m3u8DL-RE) - 跨平台 m3u8/DASH 流媒体下载命令行工具。 `跨平台` `MIT`
@@ -419,7 +419,7 @@
 - [Wave Terminal](https://github.com/wavetermdev/waveterm) - 跨平台开源终端，支持图形化块与工作流。 `跨平台` `Apache-2.0`
 - [electerm](https://github.com/electerm/electerm) - 跨平台终端与 SSH/SFTP 客户端。 `跨平台` `MIT`
 - [Netcatty](https://github.com/binaricat/Netcatty) - 集 SSH 工作区、SFTP 文件管理与终端会话于一体的桌面客户端。 `跨平台` `GPL-3.0`
-- [MobaXterm-Chinese-Simplified](https://github.com/RipplePiam/MobaXterm-Chinese-Simplified) - MobaXterm 简体中文汉化版。 `Windows`
+- [MobaXterm-Chinese-Simplified](https://github.com/RipplePiam/MobaXterm-Chinese-Simplified) - MobaXterm 简体中文汉化版。 `Windows` `无源码`
 - [Motty](https://github.com/t8y2/motty) - 跨平台 SSH/SFTP 客户端，集成端口转发、VNC/RDP 连接与 AI 助手。 `跨平台` `Apache-2.0`
 - [Pebrel](https://github.com/Kuddev/pebrel) - AI 原生、GPU 加速的 Windows 终端模拟器，支持 SSH、持久会话与分屏。 `Windows` `GPL-3.0`
 - [Termora](https://github.com/TermoraDev/termora) - 跨平台 SSH/Telnet 终端客户端。 `跨平台` `AGPL-3.0`
@@ -501,10 +501,10 @@
 #### [配置与技能管理](lists/ai.md#配置与技能管理)
 
 - [CC Switch](https://github.com/farion1231/cc-switch) - 跨平台的 Claude Code、Codex 等 AI 编程工具配置与切换管理器。 `跨平台` `MIT`
+- [Magpie](https://github.com/yetone/magpie) - 统一管理 Claude Code、Codex 等 AI 编程工具的模型与供应商，支持本地网关和故障切换。 `跨平台` `MIT`
 - [Codex++](https://github.com/BigPizzaV3/CodexPlusPlus) - 面向 OpenAI Codex / ChatGPT 桌面应用的外部启动器与管理工具，支持供应商切换、会话管理和界面增强。 `Windows` `macOS` `AGPL-3.0`
 - [Skills Manager (xingkongliang)](https://github.com/xingkongliang/skills-manager) - 统一管理、同步和部署 AI 编程工具技能的桌面应用，支持 50+ 工具。 `跨平台` `MIT`
 - [Skills Manager (jiweiyeah)](https://github.com/jiweiyeah/Skills-Manager) - 通过符号链接将 AI 技能同步到 32 个 AI 编程工具的开源桌面管理器。 `跨平台` `MIT`
-- [Magpie](https://github.com/yetone/magpie-releases) - 统一管理 Claude Code、Codex 等 AI 编程工具的模型与供应商，支持本地网关和故障切换。 `跨平台` `MIT`
 - [AI Skills Buddy](https://github.com/konnga/skill-buddy) - 管理与同步 AI 编程工具技能及 MCP 服务器的桌面工作台。 `跨平台` `MIT`
 
 ### [视频与直播](lists/video-live.md)
@@ -521,13 +521,13 @@
 - [Transub Player](https://github.com/dlsandy/Transub-Player) - Windows 视频播放器，内置语音识别实时生成字幕，并翻译为双语对照显示。 `Windows`
 - [mpv-winbuild-cmake](https://github.com/shinchiro/mpv-winbuild-cmake) - mpv 播放器的 Windows 预编译构建。 `跨平台`
 - [MPV-EASY Player](https://github.com/422658476/MPV-EASY-Player) - 基于 mpv 的现代化、易于使用的视频播放器。 `Windows` `GPL-3.0`
-- [弹弹play](https://github.com/kaedei/dandanplay) - 全功能本地视频+弹幕播放器。 `Windows` `Apache-2.0`
+- [弹弹play](https://github.com/kaedei/dandanplay) - 全功能本地视频+弹幕播放器。 `Windows` `无源码`
 - [Potplayer](https://potplayer.daum.net/) - Windows 视频播放器，支持硬件解码与多种字幕格式。 `Windows`
 #### [第三方视频客户端](lists/video-live.md#第三方视频客户端)
 
 - [NewPipe](https://github.com/TeamNewPipe/NewPipe) - 轻量级开源 Android 流媒体前端，无需 Google 服务即可观看 YouTube 等平台的视频与音频。 `Android` `GPL-3.0`
 - [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) - 基于 Flutter 的第三方哔哩哔哩客户端。 `跨平台` `GPL-3.0`
-- [BBLL](https://github.com/xiaye13579/BBLL) - 第三方哔哩哔哩 Android 客户端。 `Android`
+- [BBLL](https://github.com/xiaye13579/BBLL) - 第三方哔哩哔哩 Android 客户端。 `Android` `无源码`
 - [MyDouyin](https://github.com/margbug01/MyDouyin) - 开源的抖音桌面客户端，采用原生解码播放，支持弹幕与评论。 `Windows` `macOS` `Apache-2.0`
 - [wiliwili](https://github.com/xfangfang/wiliwili) - 全平台第三方哔哩哔哩客户端，支持手柄操作。 `跨平台` `GPL-3.0`
 - [Bili.Copilot](https://github.com/Richasy/Bili.Copilot) - B站第三方 Windows 桌面客户端。 `Windows` `GPL-3.0`
@@ -537,13 +537,13 @@
 #### [追番客户端](lists/video-live.md#追番客户端)
 
 - [animeko](https://github.com/open-ani/animeko) - 集找番、追番、看番的一站式弹幕追番平台。 `跨平台` `AGPL-3.0`
-- [AfuseKt-release](https://github.com/AttemptD/AfuseKt-release) - AfuseKt 移动端动漫追番应用。 `Android`
+- [AfuseKt-release](https://github.com/AttemptD/AfuseKt-release) - AfuseKt 移动端动漫追番应用。 `Android` `无源码`
 - [EasyBangumi](https://github.com/easybangumiorg/EasyBangumi) - 追番看番的 Android 客户端。 `Android` `Apache-2.0`
 #### [短剧客户端](lists/video-live.md#短剧客户端)
 
-- [短剧播放器（hongguo-player）](https://github.com/yangbin1322/hongguo-player) - 第三方红果短剧电脑客户端，无需安卓模拟器即可刷剧，支持自动连播、弹幕评论、追更提醒与画质增强。 `Windows` `macOS`
+- [短剧播放器（hongguo-player）](https://github.com/yangbin1322/hongguo-player) - 第三方红果短剧电脑客户端，无需安卓模拟器即可刷剧，支持自动连播、弹幕评论、追更提醒与画质增强。 `Windows` `macOS` `无源码`
 - [红果短剧桌面版](https://github.com/jackotom/hongguo-drama) - 第三方红果短剧桌面客户端，支持多来源搜索、播放、下载、追剧与多集合并播放。 `跨平台` `GPL-3.0`
-- [红果短剧 TV](https://github.com/aston314/hongguo-tv-releases) - 第三方红果短剧客户端，支持 Android TV、webOS、macOS、Windows 与 Linux。 `跨平台`
+- [红果短剧 TV](https://github.com/aston314/hongguo-tv-releases) - 第三方红果短剧客户端，支持 Android TV、webOS、macOS、Windows 与 Linux。 `跨平台` `无源码`
 #### [视频剪辑](lists/video-live.md#视频剪辑)
 
 - [OpenCut](https://github.com/OpenCut-app/OpenCut) - 跨平台开源视频剪辑器。 `跨平台` `MIT`
