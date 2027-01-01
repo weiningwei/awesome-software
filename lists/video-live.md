@@ -29,7 +29,7 @@
 | [Bili.Copilot](https://github.com/Richasy/Bili.Copilot) | ![GitHub Repo stars](https://img.shields.io/github/stars/Richasy/Bili.Copilot?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/Richasy/Bili.Copilot?label=&style=flat) | ![Date](https://img.shields.io/badge/2025--05--30-1a7f37) | B站第三方 Windows 桌面客户端。 `Windows` `GPL-3.0` |
 | [BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | ![GitHub Repo stars](https://img.shields.io/github/stars/chen310/BilibiliPotPlayer?label=&style=flat) |  |  | PotPlayer 哔哩哔哩插件。 `Windows` |
 | [TVBox Desktop](https://github.com/hgtuj5688/tvbox-desktop) | ![GitHub Repo stars](https://img.shields.io/github/stars/hgtuj5688/tvbox-desktop?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/hgtuj5688/tvbox-desktop?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--12-1a7f37) | Windows 影视聚合客户端，兼容 TVBox 配置订阅格式，支持聚合搜索、电视直播与多线路播放。 `Windows` `MIT` |
-| [BiliSail（哔帆）](https://github.com/CKopoer/BiliSail) | ![GitHub Repo stars](https://img.shields.io/github/stars/CKopoer/BiliSail?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/CKopoer/BiliSail?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--30-1a7f37) | 支持视频、直播和离线播放的第三方哔哩哔哩客户端。 `跨平台` `GPL-3.0` |
+| [BiliSail（哔帆）](https://github.com/CKopoer/BiliSail) | ![GitHub Repo stars](https://img.shields.io/github/stars/CKopoer/BiliSail?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/CKopoer/BiliSail?label=&style=flat) | ![Date](https://img.shields.io/badge/2027--01--01-1a7f37) | 支持视频、直播和离线播放的第三方哔哩哔哩客户端。 `跨平台` `GPL-3.0` |
 
 ## 追番客户端
 
@@ -43,9 +43,9 @@
 
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
-| [红果短剧 TV](https://github.com/aston314/hongguo-tv-releases) | ![GitHub Repo stars](https://img.shields.io/github/stars/aston314/hongguo-tv-releases?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/aston314/hongguo-tv-releases?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--31-1a7f37) | 第三方红果短剧客户端，支持 Android TV、webOS、macOS、Windows 与 Linux。 `跨平台` |
-| [红果短剧桌面版](https://github.com/jackotom/hongguo-drama) | ![GitHub Repo stars](https://img.shields.io/github/stars/jackotom/hongguo-drama?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/jackotom/hongguo-drama?label=&style=flat) | ![Date](https://img.shields.io/badge/2027--01--01-1a7f37) | 第三方红果短剧桌面客户端，支持多来源搜索、播放、下载、追剧与多集合并播放。 `跨平台` `GPL-3.0` |
 | [短剧播放器（hongguo-player）](https://github.com/yangbin1322/hongguo-player) | ![GitHub Repo stars](https://img.shields.io/github/stars/yangbin1322/hongguo-player?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/yangbin1322/hongguo-player?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--25-1a7f37) | 第三方红果短剧电脑客户端，无需安卓模拟器即可刷剧，支持自动连播、弹幕评论、追更提醒与画质增强。 `Windows` `macOS` |
+| [红果短剧桌面版](https://github.com/jackotom/hongguo-drama) | ![GitHub Repo stars](https://img.shields.io/github/stars/jackotom/hongguo-drama?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/jackotom/hongguo-drama?label=&style=flat) | ![Date](https://img.shields.io/badge/2027--01--01-1a7f37) | 第三方红果短剧桌面客户端，支持多来源搜索、播放、下载、追剧与多集合并播放。 `跨平台` `GPL-3.0` |
+| [红果短剧 TV](https://github.com/aston314/hongguo-tv-releases) | ![GitHub Repo stars](https://img.shields.io/github/stars/aston314/hongguo-tv-releases?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/aston314/hongguo-tv-releases?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--31-1a7f37) | 第三方红果短剧客户端，支持 Android TV、webOS、macOS、Windows 与 Linux。 `跨平台` |
 
 ## 视频剪辑
 
