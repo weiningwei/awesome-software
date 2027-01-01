@@ -47,7 +47,7 @@
 | 软件 | Stars | 版本 | 发布日期 | 简介 |
 | --- | --- | --- | --- | --- |
 | [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | ![GitHub Repo stars](https://img.shields.io/github/stars/massgravel/Microsoft-Activation-Scripts?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/massgravel/Microsoft-Activation-Scripts?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--11--11-1a7f37) | Windows/Office 激活脚本（HWID/KMS38）。 `Windows` `GPL-3.0` |
-| [HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) | ![GitHub Repo stars](https://img.shields.io/github/stars/zbezj/HEU_KMS_Activator?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/zbezj/HEU_KMS_Activator?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--27-1a7f37) | Windows/Office KMS 激活工具。 `Windows` |
+| [HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) | ![GitHub Repo stars](https://img.shields.io/github/stars/zbezj/HEU_KMS_Activator?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/zbezj/HEU_KMS_Activator?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--12--27-1a7f37) | Windows/Office KMS 激活工具。 `Windows` `无源码` |
 | [云萌](https://github.com/TGSAN/CMWTAT_Digital_Edition) | ![GitHub Repo stars](https://img.shields.io/github/stars/TGSAN/CMWTAT_Digital_Edition?label=&style=flat) | ![GitHub Release](https://img.shields.io/github/v/release/TGSAN/CMWTAT_Digital_Edition?label=&style=flat) | ![Date](https://img.shields.io/badge/2026--08--03-1a7f37) | Windows 数字权利激活工具。 `Windows` `GPL-2.0` |
 | [DragonKMS](http://www.yishimei.cn/network/319.html) |  |  |  | Windows KMS 激活工具。 `Windows` |
 
