@@ -2,7 +2,7 @@
 
 > 本文件由 `scripts/build_readme.py` 从 `lists/*.md` 生成，请勿直接编辑；条目格式见 [贡献指南](CONTRIBUTING.md)。
 
-> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2027-01-01 09:51:05 UTC。
+> 星标、版本与发布日期由每日 CI 自动刷新，最近一次刷新：2027-01-02 09:13:48 UTC。
 
 **怎么用**
 
@@ -282,8 +282,8 @@
 #### [激活](lists/system.md#激活)
 
 - [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) - Windows/Office 激活脚本（HWID/KMS38）。 `Windows` `GPL-3.0`
-- [HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) - Windows/Office KMS 激活工具。 `Windows` `无源码`
 - [云萌](https://github.com/TGSAN/CMWTAT_Digital_Edition) - Windows 数字权利激活工具。 `Windows` `GPL-2.0`
+- [HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) - Windows/Office KMS 激活工具。 `Windows` `无源码`
 - [DragonKMS](http://www.yishimei.cn/network/319.html) - Windows KMS 激活工具。 `Windows`
 #### [跨平台应用运行](lists/system.md#跨平台应用运行)
 
