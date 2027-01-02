@@ -52,10 +52,20 @@ jobs:
       - name: Sort every list by stars
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/sort_entries.py
+        run: python3 scripts/sort_entries.py --log "$RUNNER_TEMP/sort-stars.log"
+
+      - name: Verify list formatting after sort
+        run: python3 scripts/check_lists.py
 
       - name: Regenerate README.md
         run: python3 scripts/build_readme.py
+
+      - name: Append sort log to the run summary
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/sort-stars.log" ]; then
+            cat "$RUNNER_TEMP/sort-stars.log" >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Commit sorted lists and regenerated README.md
         run: |

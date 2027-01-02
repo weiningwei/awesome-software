@@ -32,6 +32,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/sort_entries.py --log "$RUNNER_TEMP/sort-stars.log"
 
+      - name: Verify list formatting after refresh and sort
+        run: python3 scripts/check_lists.py
+
       - name: Regenerate README.md with new dates and star order
         run: python3 scripts/build_readme.py
 
