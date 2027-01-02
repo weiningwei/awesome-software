@@ -297,6 +297,7 @@
 - [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - 通过 USB 或 Wi-Fi 在电脑上实时显示并控制 Android 设备，支持键鼠映射与多设备管理。 `跨平台` `Apache-2.0`
 - [PhoneBox](https://github.com/ersinkoc/phonebox) - 把旧 Android 手机变成桌面控制面板，支持系统监控、AI 编程会话、媒体控制与自动化等小组件，通过 USB 或局域网连接且无需云端。 `Android` `Windows` `Linux` `macOS` `MIT`
 - [GameScrcpy](https://github.com/NuoRan/GameScrcpy) - 在 Windows 上用键盘、鼠标与手柄玩 Android 游戏，支持按键映射与 TypeScript 逻辑脚本。 `Windows` `Apache-2.0`
+- [MirroLeap](https://github.com/slobys/MirroLeap) - 将 Android、iPhone 与 iPad 画面投到 Windows 的投屏工具，支持画笔、聚光灯与放大镜标注，安卓投屏基于 scrcpy。 `Windows` `MIT`
 
 ### [系统维护](lists/maintenance.md)
 
