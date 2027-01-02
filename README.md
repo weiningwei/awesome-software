@@ -243,8 +243,8 @@
 - [雾凇拼音](https://github.com/iDvel/rime-ice) - Rime 输入法配置方案，提供全拼与双拼方案及长期维护的简体中文词库。 `跨平台` `GPL-3.0`
 - [青简](https://github.com/qingjian-team/qingjian) - 用 Rust 开发的拼音输入法，在候选词旁显示所学习语言的译词。 `跨平台` `GPL-3.0`
 - [白霜拼音](https://github.com/gaboolic/rime-frost) - Rime 输入方案与简体中文词库，在雾凇拼音配置基础上重建字频与词频，支持全拼与双拼。 `跨平台` `GPL-3.0`
-- [水杉输入法](https://github.com/metasequoiaime/msime-windows) - 面向 Windows 10/11 的开源中文输入法，采用 TSF 框架实现。 `Windows` `GPL-3.0`
 - [语燕输入法](https://github.com/gurecn/YuyanIme) - 基于 Rime 引擎的 Android 中文输入法，支持九宫格、全键、双拼、手写与悬浮键盘。 `Android` `BSD-3-Clause`
+- [水杉输入法](https://github.com/metasequoiaime/msime-windows) - 面向 Windows 10/11 的开源中文输入法，采用 TSF 框架实现。 `Windows` `GPL-3.0`
 - [WindInput](https://github.com/huanfeng/WindInput) - 轻量、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼和双拼。 `跨平台` `MIT`
 
 ### [系统工具](lists/system.md)
@@ -304,8 +304,8 @@
 
 #### [系统监控](lists/maintenance.md#系统监控)
 
-- [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) - 桌面悬浮窗，显示网速、CPU 与内存占用。 `Windows`
 - [Argus](https://github.com/Ray-lea/Argus) - 使用 Rust 与 GPUI 构建的 Windows 任务管理器，提供进程、性能与资源占用的实时视图。 `Windows` `AGPL-3.0`
+- [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) - 桌面悬浮窗，显示网速、CPU 与内存占用。 `Windows`
 - [memreduct](https://github.com/henrypp/memreduct) - 内存监视和清理工具。 `Windows` `GPL-3.0`
 - [NexBox](https://github.com/MuLiuSaMa/NexBox) - 面向 PC 玩家的性能工具箱，集成硬件与帧率监控、游戏内叠加显示、系统优化和准心等辅助功能。 `Windows` `GPL-3.0`
 - [Voltide](https://github.com/sdparklab/Voltide) - Windows 托盘工具，显示 2.4G 无线键鼠、耳机与手柄的电量，无需安装厂商软件。 `Windows` `MIT`
@@ -578,8 +578,8 @@
 - [Feishin](https://github.com/jeffvli/feishin) - 自托管音乐服务器桌面客户端，支持 Navidrome、Jellyfin 与 Subsonic 兼容服务。 `跨平台` `GPL-3.0`
 - [MusicFreeDesktop](https://github.com/maotoumao/MusicFreeDesktop) - 插件化、定制化、无广告的免费音乐播放器。 `跨平台` `AGPL-3.0`
 - [MusicPlayer2](https://github.com/zhongyang219/MusicPlayer2) - 常见音频格式的音频播放器。 `跨平台` `GPL-3.0`
-- [biu](https://github.com/wood3n/biu) - 基于 B 站公开接口的跨平台桌面音乐播放器。 `跨平台` `PolyForm-Noncommercial-1.0.0`
 - [LenoMusic](https://github.com/cheng8214/LenoMusic) - 多音源音乐搜索与下载工具，支持酷我、网易云、酷狗、QQ 音乐等平台的无损下载、边下边播与歌单导入。 `跨平台` `Apache-2.0`
+- [biu](https://github.com/wood3n/biu) - 基于 B 站公开接口的跨平台桌面音乐播放器。 `跨平台` `PolyForm-Noncommercial-1.0.0`
 - [TTKMusicplayer](https://github.com/Greedysky/TTKMusicplayer) - 音乐播放器模仿酷狗。 `跨平台` `GPL-3.0`
 - [CeruMusic](https://github.com/timeshiftsauce/CeruMusic) - 基于 Electron 与 Vue 的插件化桌面音乐播放器，通过自选合规插件接入音源。 `跨平台` `AGPL-3.0`
 - [musicxx](https://github.com/coolight7/musicxx) - 拟声，全格式本地/云盘/NAS 音视频播放器。 `跨平台` `MIT`
